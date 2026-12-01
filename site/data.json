@@ -11,10 +11,10 @@
   "min_excess_return": 0.0,
   "min_history_days": 365,
   "min_portfolio_usd": 1000000.0,
-  "min_trades_12m": 10,
+  "min_trades_12m": 5,
   "start_date": "2020-01-01"
  },
- "generated_at": "2026-12-01T12:53+00:00",
+ "generated_at": "2026-12-01T14:10+00:00",
  "members": [
   {
    "chamber": "house",
@@ -39416,7 +39416,7 @@
   {
    "chamber": "senate",
    "checks": {
-    "active": false,
+    "active": true,
     "beats_index": true,
     "copyable": false,
     "history": true,
@@ -42333,7 +42333,7 @@
   {
    "chamber": "house",
    "checks": {
-    "active": false,
+    "active": true,
     "beats_index": true,
     "copyable": true,
     "history": true,
@@ -42773,14 +42773,14 @@
     "excess_delayed": 0.1441,
     "invested": 4048457,
     "ret": 0.5684,
-    "ret_delayed": 0.5633,
+    "ret_delayed": 0.5634,
     "trades": 458
    },
    "last_disclosure": "2025-12-03",
    "name": "Marjorie Taylor Greene",
    "overlap_pct_12m": null,
    "party": "R",
-   "portfolio_usd": 6341410,
+   "portfolio_usd": 6341486,
    "recent_trades": [
     {
      "amountLabel": "$1,001 - $15,000",
@@ -46580,7 +46580,7 @@
   {
    "chamber": "senate",
    "checks": {
-    "active": false,
+    "active": true,
     "beats_index": true,
     "copyable": true,
     "history": true,
@@ -48927,7 +48927,7 @@
     "excess": 0.0745,
     "excess_delayed": 0.0694,
     "invested": 2802240,
-    "ret": 0.0352,
+    "ret": 0.0353,
     "ret_delayed": 0.0428,
     "trades": 291
    },
@@ -48935,7 +48935,7 @@
    "name": "Ro Khanna",
    "overlap_pct_12m": 0.201,
    "party": "D",
-   "portfolio_usd": 2392553,
+   "portfolio_usd": 2392608,
    "recent_trades": [
     {
      "amountLabel": "$1,001 - $15,000",
@@ -49354,7 +49354,7 @@
     "excess_delayed": 0.0694,
     "gap": 0.0075,
     "median_lag_days": 23,
-    "ret": 0.0352,
+    "ret": 0.0353,
     "ret_delayed": 0.0428,
     "trades": 291
    }
@@ -55063,18 +55063,18 @@
    "district": "OK",
    "global": {
     "bench": 0.1632,
-    "excess": -0.0088,
-    "excess_delayed": 0.035,
+    "excess": -0.0093,
+    "excess_delayed": 0.0348,
     "invested": 956592,
-    "ret": 0.1544,
-    "ret_delayed": 0.0171,
+    "ret": 0.1539,
+    "ret_delayed": 0.0169,
     "trades": 92
    },
    "last_disclosure": "2026-10-22",
    "name": "Alan Armstrong",
    "overlap_pct_12m": 0.0,
    "party": "R",
-   "portfolio_usd": 1104302,
+   "portfolio_usd": 1103827,
    "recent_trades": [
     {
      "amountLabel": "$250,001 - $500,000",
@@ -55469,19 +55469,19 @@
    "watched_sectors": [],
    "year": {
     "bench": 0.1632,
-    "excess": -0.0088,
-    "excess_delayed": 0.035,
-    "gap": 0.1374,
+    "excess": -0.0093,
+    "excess_delayed": 0.0348,
+    "gap": 0.1371,
     "median_lag_days": 116,
-    "ret": 0.1544,
-    "ret_delayed": 0.0171,
+    "ret": 0.1539,
+    "ret_delayed": 0.0169,
     "trades": 92
    }
   },
   {
    "chamber": "senate",
    "checks": {
-    "active": false,
+    "active": true,
     "beats_index": false,
     "copyable": false,
     "history": true,
@@ -57763,7 +57763,7 @@
   {
    "chamber": "house",
    "checks": {
-    "active": false,
+    "active": true,
     "beats_index": false,
     "copyable": true,
     "history": true,
@@ -64777,18 +64777,18 @@
    "district": "NJ05",
    "global": {
     "bench": 0.1487,
-    "excess": -0.0759,
-    "excess_delayed": -0.0698,
+    "excess": -0.0763,
+    "excess_delayed": -0.07,
     "invested": 1163137,
-    "ret": 0.0728,
-    "ret_delayed": 0.0479,
+    "ret": 0.0724,
+    "ret_delayed": 0.0476,
     "trades": 186
    },
    "last_disclosure": "2026-11-05",
    "name": "Josh Gottheimer",
    "overlap_pct_12m": 0.464,
    "party": "D",
-   "portfolio_usd": 906651,
+   "portfolio_usd": 906214,
    "recent_trades": [
     {
      "amountLabel": "$1,001 - $15,000",
@@ -65217,12 +65217,12 @@
    ],
    "year": {
     "bench": 0.0354,
-    "excess": -0.0458,
-    "excess_delayed": -0.0813,
-    "gap": 0.0582,
+    "excess": -0.0467,
+    "excess_delayed": -0.082,
+    "gap": 0.058,
     "median_lag_days": 32,
-    "ret": -0.0104,
-    "ret_delayed": -0.0686,
+    "ret": -0.0113,
+    "ret_delayed": -0.0693,
     "trades": 66
    }
   },
@@ -70729,7 +70729,7 @@
   {
    "chamber": "house",
    "checks": {
-    "active": false,
+    "active": true,
     "beats_index": false,
     "copyable": false,
     "history": true,
@@ -71176,17 +71176,17 @@
    "global": {
     "bench": 1.0573,
     "excess": -0.1136,
-    "excess_delayed": -0.0318,
+    "excess_delayed": -0.0317,
     "invested": 336042,
     "ret": 0.9437,
-    "ret_delayed": 1.0449,
+    "ret_delayed": 1.045,
     "trades": 56
    },
    "last_disclosure": "2026-06-25",
    "name": "Dwight Evans",
    "overlap_pct_12m": 0.0,
    "party": "D",
-   "portfolio_usd": 793035,
+   "portfolio_usd": 793055,
    "recent_trades": [
     {
      "amountLabel": "$1,001 - $15,000",
@@ -74495,7 +74495,7 @@
   {
    "chamber": "senate",
    "checks": {
-    "active": false,
+    "active": true,
     "beats_index": false,
     "copyable": true,
     "history": true,
@@ -77532,7 +77532,7 @@
   {
    "chamber": "house",
    "checks": {
-    "active": false,
+    "active": true,
     "beats_index": false,
     "copyable": true,
     "history": true,
@@ -85051,7 +85051,7 @@
    "name": "Donald S. Beyer, Jr.",
    "overlap_pct_12m": null,
    "party": "D",
-   "portfolio_usd": 3181420,
+   "portfolio_usd": 3181440,
    "recent_trades": [
     {
      "amountLabel": "$1,001 - $15,000",
@@ -87691,18 +87691,18 @@
    "district": "NJ11",
    "global": {
     "bench": 1.4456,
-    "excess": -0.3716,
-    "excess_delayed": -0.3203,
+    "excess": -0.3715,
+    "excess_delayed": -0.3202,
     "invested": 152019,
-    "ret": 1.074,
-    "ret_delayed": 1.067,
+    "ret": 1.0741,
+    "ret_delayed": 1.0671,
     "trades": 19
    },
    "last_disclosure": "2025-03-10",
    "name": "Mikie Sherrill",
    "overlap_pct_12m": null,
    "party": "D",
-   "portfolio_usd": 404432,
+   "portfolio_usd": 404454,
    "recent_trades": [
     {
      "amountLabel": "$250,001 - $500,000",
@@ -92088,18 +92088,18 @@
    "district": "FL04",
    "global": {
     "bench": 0.7005,
-    "excess": -0.5408,
-    "excess_delayed": -0.5122,
+    "excess": -0.5404,
+    "excess_delayed": -0.512,
     "invested": 280532,
-    "ret": 0.1597,
-    "ret_delayed": 0.1223,
+    "ret": 0.16,
+    "ret_delayed": 0.1225,
     "trades": 55
    },
    "last_disclosure": "2023-08-02",
    "name": "John H. Rutherford",
    "overlap_pct_12m": null,
    "party": "R",
-   "portfolio_usd": 296461,
+   "portfolio_usd": 296549,
    "recent_trades": [
     {
      "amountLabel": "$1,001 - $15,000",
@@ -92481,7 +92481,7 @@
     },
     {
      "ticker": "SFTBY",
-     "value": 20673
+     "value": 20759
     },
     {
      "ticker": "SGAPY",
@@ -93435,7 +93435,7 @@
    "name": "Greg Gianforte",
    "overlap_pct_12m": null,
    "party": "R",
-   "portfolio_usd": 23867731,
+   "portfolio_usd": 23867888,
    "recent_trades": [
     {
      "amountLabel": "$100,001 - $250,000",
@@ -95785,7 +95785,7 @@
   {
    "chamber": "house",
    "checks": {
-    "active": false,
+    "active": true,
     "beats_index": false,
     "copyable": true,
     "history": true,
@@ -106587,7 +106587,7 @@
    "name": "Donna E. Shalala",
    "overlap_pct_12m": null,
    "party": "D",
-   "portfolio_usd": 2095070,
+   "portfolio_usd": 2095126,
    "recent_trades": [
     {
      "amountLabel": "$1,001 - $15,000",
@@ -112989,7 +112989,7 @@
    "name": "Joseph D. Morelle",
    "overlap_pct_12m": null,
    "party": "D",
-   "portfolio_usd": 36522,
+   "portfolio_usd": 36580,
    "recent_trades": [
     {
      "amountLabel": "$1,001 - $15,000",
@@ -113272,7 +113272,7 @@
     },
     {
      "ticker": "SFTBY",
-     "value": 14029
+     "value": 14087
     }
    ],
    "tracefour_url": "https://tracefour.com/congress/joseph-morelle",
@@ -121245,7 +121245,7 @@
    "name": "Thomas MacArthur",
    "overlap_pct_12m": null,
    "party": "R",
-   "portfolio_usd": 176134,
+   "portfolio_usd": 176161,
    "recent_trades": [
     {
      "amountLabel": "$15,001 - $50,000",
@@ -121595,7 +121595,7 @@
    "top_positions": [
     {
      "ticker": "BAESY",
-     "value": 34260
+     "value": 34288
     },
     {
      "ticker": "BASFY",
