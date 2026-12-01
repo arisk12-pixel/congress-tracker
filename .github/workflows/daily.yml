@@ -48,6 +48,7 @@ jobs:
         env:
           TRACEFOUR_API_KEY: ${{ secrets.TRACEFOUR_API_KEY }}
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
         run: python -m tracker run ${{ inputs.budget && format('--budget {0}', inputs.budget) || '' }}
 
       - name: Commiter les caches et data.json

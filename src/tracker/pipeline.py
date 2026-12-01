@@ -36,7 +36,10 @@ def run(members: list[str] | None = None, *, offline: bool = False, budget: int 
 
     # 1. Récupération
     if not offline:
-        committees.update()
+        try:
+            committees.update()
+        except Exception as exc:  # non bloquant : on garde la dernière version en cache
+            log.warning("Commissions non mises à jour : %s", exc)
         tracefour.refresh(members, priority=_previously_selected(), budget=budget)
     slugs = members or tracefour.cached_slugs()
     raw = {s: d for s in slugs if (d := tracefour.load_member(s))}

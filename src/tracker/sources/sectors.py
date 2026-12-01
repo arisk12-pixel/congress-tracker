@@ -8,6 +8,7 @@ peut appartenir à plusieurs secteurs (ex. assurance santé : finance et santé)
 from __future__ import annotations
 
 import logging
+import os
 import time
 
 from tracker import DATA
@@ -17,7 +18,9 @@ from .http import get_json, read_json, write_json
 log = logging.getLogger(__name__)
 
 CACHE = DATA / "sectors.json"
-SEC_HEADERS = {"User-Agent": "congress-tracker/0.1 research"}
+# La SEC exige un User-Agent avec un email de contact et bloque souvent les serveurs cloud sans.
+# Dans GitHub Actions, le définir via le secret SEC_USER_AGENT, ex. « congress-tracker vous@exemple.com ».
+SEC_HEADERS = {"User-Agent": os.environ.get("SEC_USER_AGENT") or "congress-tracker/0.1 research"}
 
 # Secteur → plages de codes SIC (bornes incluses).
 SECTORS: dict[str, list[tuple[int, int]]] = {
@@ -49,7 +52,12 @@ def update(tickers: list[str], *, pause: float = 0.15) -> dict[str, dict]:
     missing = sorted({t.upper() for t in tickers} - set(cache))
     if not missing:
         return cache
-    table = get_json("https://www.sec.gov/files/company_tickers_exchange.json", headers=SEC_HEADERS)
+    try:
+        table = get_json("https://www.sec.gov/files/company_tickers_exchange.json", headers=SEC_HEADERS)
+    except Exception as exc:  # non bloquant : on garde le cache, les secteurs manquants seront vides
+        log.warning("SEC indisponible (%s) : %d tickers sans secteur pour ce passage. "
+                    "Définir SEC_USER_AGENT avec un email de contact.", exc, len(missing))
+        return cache
     fields = table["fields"]
     by_ticker = {row[fields.index("ticker")].upper(): row for row in table["data"]}
     for i, ticker in enumerate(missing, 1):
