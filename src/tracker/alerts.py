@@ -10,6 +10,7 @@ from __future__ import annotations
 
 import logging
 import os
+from datetime import date, timedelta
 
 import requests
 
@@ -49,11 +50,20 @@ def send(title: str, body: str, link: str = "") -> bool:
     return True
 
 
-def notify_new(members: list[dict], trades_by_slug: dict[str, list[dict]]) -> int:
-    """Envoie une alerte par nouveau trade des élus suivis. Renvoie le nombre d'alertes envoyées."""
+MAX_AGE_DAYS = 7  # au-delà, une déclaration n'est plus une « nouvelle »
+
+
+def notify_new(members: list[dict], trades_by_slug: dict[str, list[dict]],
+               today: date | None = None) -> int:
+    """Envoie une alerte par nouveau trade des élus suivis. Renvoie le nombre d'alertes envoyées.
+
+    N'alerte que pour les déclarations publiées depuis moins de MAX_AGE_DAYS jours : un élu qui devient
+    « retenu » ne déclenche pas une alerte pour chacun de ses anciens trades.
+    """
     state = read_json(STATE)
     first_run = state is None
     seen: set[str] = set(state or [])
+    cutoff = ((today or date.today()) - timedelta(days=MAX_AGE_DAYS)).isoformat()
     sent = 0
     for member in members:
         for t in trades_by_slug.get(member["slug"], []):
@@ -61,7 +71,7 @@ def notify_new(members: list[dict], trades_by_slug: dict[str, list[dict]]) -> in
             if tid in seen:
                 continue
             seen.add(tid)
-            if first_run:
+            if first_run or (t.get("disclosureDate") or "") < cutoff:
                 continue
             try:
                 sent += send(*_message(member, t))
