@@ -1,0 +1,36 @@
+{
+ "member": {
+  "chamber": "house",
+  "district": "TN02",
+  "firstSeen": "2020-02-26",
+  "lastSeen": "2020-02-26",
+  "lifetimeFilings": 1,
+  "memberName": "Tim Burchett",
+  "party": "R",
+  "slug": "timothy-burchett"
+ },
+ "trades": [
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "amountMax": 15000,
+   "amountMid": 8001,
+   "amountMin": 1001,
+   "assetDescription": "Denny's Corporation",
+   "assetType": "Stock",
+   "chamber": "house",
+   "disclosureDate": "2020-02-26",
+   "district": "TN02",
+   "filingId": "timothy-burchett|DENN|2020-02-12|Sale (Full)|$1,001 - $15,000||Stock",
+   "ingestedAt": "2026-09-05T19:24:19.682Z",
+   "memberName": "Timothy Burchett",
+   "memberSlug": "timothy-burchett",
+   "owner": "Other",
+   "party": "R",
+   "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2020/20016116.pdf",
+   "ticker": "DENN",
+   "transactionDate": "2020-02-12",
+   "type": "Other"
+  }
+ ],
+ "truncated": false
+}

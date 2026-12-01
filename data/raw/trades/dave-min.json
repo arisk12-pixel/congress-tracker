@@ -1,0 +1,57 @@
+{
+ "member": {
+  "chamber": "house",
+  "district": "CA47",
+  "firstSeen": "2025-04-15",
+  "lastSeen": "2025-04-15",
+  "lifetimeFilings": 2,
+  "memberName": "Dave Min",
+  "party": "D",
+  "slug": "dave-min"
+ },
+ "trades": [
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "amountMax": 15000,
+   "amountMid": 8001,
+   "amountMin": 1001,
+   "assetDescription": "First Solar Inc",
+   "assetType": "Stock",
+   "chamber": "house",
+   "disclosureDate": "2025-04-15",
+   "district": "CA47",
+   "filingId": "dave-min|FSLR|2025-03-19|Sale|$1,001 - $15,000||Stock",
+   "ingestedAt": "2026-09-05T19:14:02.536Z",
+   "memberName": "Dave Min",
+   "memberSlug": "dave-min",
+   "owner": "Other",
+   "party": "D",
+   "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20029100.pdf",
+   "ticker": "FSLR",
+   "transactionDate": "2025-03-19",
+   "type": "Sale"
+  },
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "amountMax": 15000,
+   "amountMid": 8001,
+   "amountMin": 1001,
+   "assetDescription": "Zoom Technologies Inc",
+   "assetType": "Stock",
+   "chamber": "house",
+   "disclosureDate": "2025-04-15",
+   "district": "CA47",
+   "filingId": "dave-min|ZTNO|2025-03-19|Sale|$1,001 - $15,000||Stock",
+   "ingestedAt": "2026-09-05T19:14:02.536Z",
+   "memberName": "Dave Min",
+   "memberSlug": "dave-min",
+   "owner": "Other",
+   "party": "D",
+   "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20029100.pdf",
+   "ticker": "ZTNO",
+   "transactionDate": "2025-03-19",
+   "type": "Sale"
+  }
+ ],
+ "truncated": false
+}

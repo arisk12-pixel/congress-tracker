@@ -1,0 +1,36 @@
+{
+ "member": {
+  "chamber": "house",
+  "district": "AL-05",
+  "firstSeen": "2026-01-29",
+  "lastSeen": "2026-01-29",
+  "lifetimeFilings": 1,
+  "memberName": "Dale W. Strong",
+  "party": "R",
+  "slug": "dale-strong"
+ },
+ "trades": [
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "amountMax": 15000,
+   "amountMid": 8001,
+   "amountMin": 1001,
+   "assetDescription": "IREN LIMITED",
+   "assetType": "Stock",
+   "chamber": "house",
+   "disclosureDate": "2026-01-29",
+   "district": "AL-05",
+   "filingId": "dale-strong|IREN|2026-01-28|Purchase|$1,001 - $15,000|Joint|Stock",
+   "ingestedAt": "2026-09-05T19:14:02.536Z",
+   "memberName": "Dale Strong",
+   "memberSlug": "dale-strong",
+   "owner": "Joint",
+   "party": "R",
+   "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033877.pdf",
+   "ticker": "IREN",
+   "transactionDate": "2026-01-28",
+   "type": "Purchase"
+  }
+ ],
+ "truncated": false
+}

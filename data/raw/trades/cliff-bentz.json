@@ -1,0 +1,57 @@
+{
+ "member": {
+  "chamber": "house",
+  "district": "OR02",
+  "firstSeen": "2025-07-10",
+  "lastSeen": "2025-07-10",
+  "lifetimeFilings": 2,
+  "memberName": "Cliff Bentz",
+  "party": "R",
+  "slug": "cliff-bentz"
+ },
+ "trades": [
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "amountMax": 15000,
+   "amountMid": 8001,
+   "amountMin": 1001,
+   "assetDescription": "Amgen Inc",
+   "assetType": "Stock",
+   "chamber": "house",
+   "disclosureDate": "2025-07-10",
+   "district": "OR02",
+   "filingId": "cliff-bentz|AMGN|2025-06-06|Purchase|$1,001 - $15,000|Spouse|Stock",
+   "ingestedAt": "2026-09-05T19:14:02.536Z",
+   "memberName": "Cliff Bentz",
+   "memberSlug": "cliff-bentz",
+   "owner": "Spouse",
+   "party": "R",
+   "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030646.pdf",
+   "ticker": "AMGN",
+   "transactionDate": "2025-06-06",
+   "type": "Purchase"
+  },
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "amountMax": 15000,
+   "amountMid": 8001,
+   "amountMin": 1001,
+   "assetDescription": "The Procter & Gamble Co",
+   "assetType": "Stock",
+   "chamber": "house",
+   "disclosureDate": "2025-07-10",
+   "district": "OR02",
+   "filingId": "cliff-bentz|PG|2025-06-06|Purchase|$1,001 - $15,000|Spouse|Stock",
+   "ingestedAt": "2026-09-05T19:14:02.536Z",
+   "memberName": "Cliff Bentz",
+   "memberSlug": "cliff-bentz",
+   "owner": "Spouse",
+   "party": "R",
+   "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030646.pdf",
+   "ticker": "PG",
+   "transactionDate": "2025-06-06",
+   "type": "Purchase"
+  }
+ ],
+ "truncated": false
+}

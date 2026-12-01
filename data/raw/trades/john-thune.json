@@ -1,0 +1,57 @@
+{
+ "member": {
+  "chamber": "senate",
+  "district": "SD",
+  "firstSeen": "2022-01-13",
+  "lastSeen": "2022-05-11",
+  "lifetimeFilings": 2,
+  "memberName": "John Thune",
+  "party": "R",
+  "slug": "john-thune"
+ },
+ "trades": [
+  {
+   "amountLabel": "$15,001 - $50,000",
+   "amountMax": 50000,
+   "amountMid": 32501,
+   "amountMin": 15001,
+   "assetDescription": "Independence Realty Trust, Inc. Common Stock",
+   "assetType": "Stock",
+   "chamber": "senate",
+   "disclosureDate": "2022-05-11",
+   "district": "SD",
+   "filingId": "john-thune|IRT|2022-05-05|Sale (Full)|$15,001 - $50,000|Self|Stock",
+   "ingestedAt": "2026-09-05T19:13:11.546Z",
+   "memberName": "John Thune",
+   "memberSlug": "john-thune",
+   "owner": "Self",
+   "party": "R",
+   "sourceLink": "https://efdsearch.senate.gov/search/view/ptr/de8c4e8a-36e6-4f7d-aec6-e6b5a8732e9a/",
+   "ticker": "IRT",
+   "transactionDate": "2022-05-05",
+   "type": "Other"
+  },
+  {
+   "amountLabel": "$15,001 - $50,000",
+   "amountMax": 50000,
+   "amountMid": 32501,
+   "amountMin": 15001,
+   "assetDescription": "Steadfast Income REIT (Exchanged) Independence Realty Trust, Inc. Common Stock (Received)",
+   "assetType": "Stock",
+   "chamber": "senate",
+   "disclosureDate": "2022-01-13",
+   "district": "SD",
+   "filingId": "john-thune|IRT|2021-12-16|Exchange|$15,001 - $50,000|Self|Stock",
+   "ingestedAt": "2026-09-05T19:13:11.546Z",
+   "memberName": "John Thune",
+   "memberSlug": "john-thune",
+   "owner": "Self",
+   "party": "R",
+   "sourceLink": "https://efdsearch.senate.gov/search/view/ptr/ef1c990c-0eda-434f-ab4d-987550fa9738/",
+   "ticker": "IRT",
+   "transactionDate": "2021-12-16",
+   "type": "Exchange"
+  }
+ ],
+ "truncated": false
+}

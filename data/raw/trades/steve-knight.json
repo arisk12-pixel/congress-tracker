@@ -1,0 +1,36 @@
+{
+ "member": {
+  "chamber": "house",
+  "district": "CA25",
+  "firstSeen": "2018-09-11",
+  "lastSeen": "2018-09-11",
+  "lifetimeFilings": 1,
+  "memberName": "Stephen Knight",
+  "party": "R",
+  "slug": "steve-knight"
+ },
+ "trades": [
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "amountMax": 15000,
+   "amountMid": 8001,
+   "amountMin": 1001,
+   "assetDescription": "Federal National Mortgage association",
+   "assetType": "Stock",
+   "chamber": "house",
+   "disclosureDate": "2018-09-11",
+   "district": "CA25",
+   "filingId": "steve-knight|FNMA|2018-08-03|Sale (Full)|$1,001 - $15,000||Stock",
+   "ingestedAt": "2026-09-05T19:26:28.167Z",
+   "memberName": "Steve Knight",
+   "memberSlug": "steve-knight",
+   "owner": "Other",
+   "party": "R",
+   "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2018/20010268.pdf",
+   "ticker": "FNMA",
+   "transactionDate": "2018-08-03",
+   "type": "Other"
+  }
+ ],
+ "truncated": false
+}

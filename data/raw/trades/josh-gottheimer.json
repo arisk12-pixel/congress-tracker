@@ -10510,5 +10510,6 @@
    "transactionDate": "2025-02-12",
    "type": "Purchase"
   }
- ]
+ ],
+ "truncated": true
 }

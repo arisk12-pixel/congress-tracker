@@ -1,0 +1,36 @@
+{
+ "member": {
+  "chamber": "house",
+  "district": "MN01",
+  "firstSeen": "2020-11-20",
+  "lastSeen": "2020-11-20",
+  "lifetimeFilings": 1,
+  "memberName": "Jim Hagedorn",
+  "party": "R",
+  "slug": "jim-hagedorn"
+ },
+ "trades": [
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "amountMax": 15000,
+   "amountMid": 8001,
+   "amountMin": 1001,
+   "assetDescription": "Exact Sciences Corporation",
+   "assetType": "Stock",
+   "chamber": "house",
+   "disclosureDate": "2020-11-20",
+   "district": "MN01",
+   "filingId": "jim-hagedorn|EXAS|2020-07-08|Sale (Full)|$1,001 - $15,000||Stock",
+   "ingestedAt": "2026-09-05T19:25:51.668Z",
+   "memberName": "Jim Hagedorn",
+   "memberSlug": "jim-hagedorn",
+   "owner": "Other",
+   "party": "R",
+   "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2020/8217738.pdf",
+   "ticker": "EXAS",
+   "transactionDate": "2020-07-08",
+   "type": "Other"
+  }
+ ],
+ "truncated": false
+}

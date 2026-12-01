@@ -1,0 +1,36 @@
+{
+ "member": {
+  "chamber": "house",
+  "district": "OK05",
+  "firstSeen": "2021-08-12",
+  "lastSeen": "2021-08-12",
+  "lifetimeFilings": 1,
+  "memberName": "Stephanie I. Bice",
+  "party": "R",
+  "slug": "stephanie-i-bice"
+ },
+ "trades": [
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "amountMax": 15000,
+   "amountMid": 8001,
+   "amountMin": 1001,
+   "assetDescription": "Wells Fargo & Company",
+   "assetType": "Stock",
+   "chamber": "house",
+   "disclosureDate": "2021-08-12",
+   "district": "OK05",
+   "filingId": "stephanie-i-bice|WFC|2021-08-06|Sale (Full)|$1,001 - $15,000|Joint|Stock",
+   "ingestedAt": "2026-09-05T19:24:05.190Z",
+   "memberName": "Stephanie I. Bice",
+   "memberSlug": "stephanie-i-bice",
+   "owner": "Joint",
+   "party": "R",
+   "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2021/20019292.pdf",
+   "ticker": "WFC",
+   "transactionDate": "2021-08-06",
+   "type": "Other"
+  }
+ ],
+ "truncated": false
+}

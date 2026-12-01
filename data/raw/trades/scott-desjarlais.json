@@ -1,0 +1,57 @@
+{
+ "member": {
+  "chamber": "house",
+  "district": "TN-04",
+  "firstSeen": "2025-11-19",
+  "lastSeen": "2025-11-19",
+  "lifetimeFilings": 2,
+  "memberName": "Scott DesJarlais",
+  "party": "R",
+  "slug": "scott-desjarlais"
+ },
+ "trades": [
+  {
+   "amountLabel": "$15,001 - $50,000",
+   "amountMax": 50000,
+   "amountMid": 32501,
+   "amountMin": 15001,
+   "assetDescription": "United Parcel Service Inc",
+   "assetType": "Stock",
+   "chamber": "house",
+   "disclosureDate": "2025-11-19",
+   "district": "TN-04",
+   "filingId": "scott-desjarlais|UPS|2025-10-28|Sale|$15,001 - $50,000||Stock",
+   "ingestedAt": "2026-09-05T19:14:02.536Z",
+   "memberName": "Scott DesJarlais",
+   "memberSlug": "scott-desjarlais",
+   "owner": "Other",
+   "party": "R",
+   "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033490.pdf",
+   "ticker": "UPS",
+   "transactionDate": "2025-10-28",
+   "type": "Sale"
+  },
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "amountMax": 15000,
+   "amountMid": 8001,
+   "amountMin": 1001,
+   "assetDescription": "PepsiCo Inc",
+   "assetType": "Stock",
+   "chamber": "house",
+   "disclosureDate": "2025-11-19",
+   "district": "TN-04",
+   "filingId": "scott-desjarlais|PEP|2025-10-28|Sale|$1,001 - $15,000||Stock",
+   "ingestedAt": "2026-09-05T19:14:02.536Z",
+   "memberName": "Scott DesJarlais",
+   "memberSlug": "scott-desjarlais",
+   "owner": "Other",
+   "party": "R",
+   "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033490.pdf",
+   "ticker": "PEP",
+   "transactionDate": "2025-10-28",
+   "type": "Sale"
+  }
+ ],
+ "truncated": false
+}

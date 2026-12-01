@@ -1,0 +1,36 @@
+{
+ "member": {
+  "chamber": "house",
+  "district": "CA16",
+  "firstSeen": "2022-03-30",
+  "lastSeen": "2022-03-30",
+  "lifetimeFilings": 1,
+  "memberName": "Jim Costa",
+  "party": "D",
+  "slug": "jim-costa"
+ },
+ "trades": [
+  {
+   "amountLabel": "$15,001 - $50,000",
+   "amountMax": 50000,
+   "amountMid": 32501,
+   "amountMin": 15001,
+   "assetDescription": "West American Bank Stock",
+   "assetType": "Stock",
+   "chamber": "house",
+   "disclosureDate": "2022-03-30",
+   "district": "CA16",
+   "filingId": "jim-costa|WABC|2022-03-16|Sale (Full)|$15,001 - $50,000||Stock",
+   "ingestedAt": "2026-09-05T19:24:45.794Z",
+   "memberName": "Jim Costa",
+   "memberSlug": "jim-costa",
+   "owner": "Other",
+   "party": "D",
+   "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/8218624.pdf",
+   "ticker": "WABC",
+   "transactionDate": "2022-03-16",
+   "type": "Other"
+  }
+ ],
+ "truncated": false
+}

@@ -1,0 +1,36 @@
+{
+ "member": {
+  "chamber": "senate",
+  "district": "OH",
+  "firstSeen": "2023-10-22",
+  "lastSeen": "2023-10-22",
+  "lifetimeFilings": 1,
+  "memberName": "J.D. Vance",
+  "party": "R",
+  "slug": "james-david-vance"
+ },
+ "trades": [
+  {
+   "amountLabel": "$50,001 - $100,000",
+   "amountMax": 100000,
+   "amountMid": 75001,
+   "amountMin": 50001,
+   "assetDescription": "Walmart Inc",
+   "assetType": "Stock",
+   "chamber": "senate",
+   "disclosureDate": "2023-10-22",
+   "district": "OH",
+   "filingId": "james-david-vance|WMT|2023-10-03|Sale (Full)|$50,001 - $100,000|Self|Stock",
+   "ingestedAt": "2026-09-05T19:13:11.546Z",
+   "memberName": "James David Vance",
+   "memberSlug": "james-david-vance",
+   "owner": "Self",
+   "party": "R",
+   "sourceLink": "https://efdsearch.senate.gov/search/view/ptr/cd1ffa0c-c7cb-4581-b1eb-9d07ed60a76e/",
+   "ticker": "WMT",
+   "transactionDate": "2023-10-03",
+   "type": "Other"
+  }
+ ],
+ "truncated": false
+}

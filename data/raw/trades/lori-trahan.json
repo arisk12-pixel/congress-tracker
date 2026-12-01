@@ -1,0 +1,36 @@
+{
+ "member": {
+  "chamber": "house",
+  "district": "MA03",
+  "firstSeen": "2022-01-11",
+  "lastSeen": "2022-01-11",
+  "lifetimeFilings": 1,
+  "memberName": "Lori Trahan",
+  "party": "D",
+  "slug": "lori-trahan"
+ },
+ "trades": [
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "amountMax": 15000,
+   "amountMid": 8001,
+   "amountMin": 1001,
+   "assetDescription": "general Electric Company",
+   "assetType": "Stock",
+   "chamber": "house",
+   "disclosureDate": "2022-01-11",
+   "district": "MA03",
+   "filingId": "lori-trahan|GE|2021-12-27|Sale (Full)|$1,001 - $15,000|Spouse|Stock",
+   "ingestedAt": "2026-09-05T19:28:43.076Z",
+   "memberName": "Lori Trahan",
+   "memberSlug": "lori-trahan",
+   "owner": "Spouse",
+   "party": "D",
+   "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20020161.pdf",
+   "ticker": "GE",
+   "transactionDate": "2021-12-27",
+   "type": "Other"
+  }
+ ],
+ "truncated": false
+}

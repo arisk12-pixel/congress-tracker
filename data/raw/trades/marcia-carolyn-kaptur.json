@@ -1,0 +1,57 @@
+{
+ "member": {
+  "chamber": "house",
+  "district": "OH09",
+  "firstSeen": "2023-05-15",
+  "lastSeen": "2023-05-15",
+  "lifetimeFilings": 2,
+  "memberName": "Marcy Kaptur",
+  "party": "D",
+  "slug": "marcia-carolyn-kaptur"
+ },
+ "trades": [
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "amountMax": 15000,
+   "amountMid": 8001,
+   "amountMin": 1001,
+   "assetDescription": "The Andersons Inc",
+   "assetType": "Stock",
+   "chamber": "house",
+   "disclosureDate": "2023-05-15",
+   "district": "OH09",
+   "filingId": "marcia-carolyn-kaptur|ANDE|2022-10-21|Sale|$1,001 - $15,000||Stock",
+   "ingestedAt": "2026-09-05T19:26:21.671Z",
+   "memberName": "Marcia Carolyn Kaptur",
+   "memberSlug": "marcia-carolyn-kaptur",
+   "owner": "Other",
+   "party": "D",
+   "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2023/20022886.pdf",
+   "ticker": "ANDE",
+   "transactionDate": "2022-10-21",
+   "type": "Sale"
+  },
+  {
+   "amountLabel": "$1280.03",
+   "amountMax": 1280,
+   "amountMid": 642,
+   "amountMin": 3,
+   "assetDescription": "The Andersons, Inc.",
+   "assetType": "Stock",
+   "chamber": "house",
+   "disclosureDate": "2023-05-15",
+   "district": "OH09",
+   "filingId": "marcia-carolyn-kaptur|ANDE|2022-10-21|Sale (Full)|$1280.03||Stock",
+   "ingestedAt": "2026-09-05T19:26:21.671Z",
+   "memberName": "Marcia Carolyn Kaptur",
+   "memberSlug": "marcia-carolyn-kaptur",
+   "owner": "Other",
+   "party": "D",
+   "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2023/20022886.pdf",
+   "ticker": "ANDE",
+   "transactionDate": "2022-10-21",
+   "type": "Other"
+  }
+ ],
+ "truncated": false
+}

@@ -1,0 +1,57 @@
+{
+ "member": {
+  "chamber": "senate",
+  "district": "WV",
+  "firstSeen": "2025-10-09",
+  "lastSeen": "2025-10-10",
+  "lifetimeFilings": 2,
+  "memberName": "James C. Justice",
+  "party": "R",
+  "slug": "james-conley-justice"
+ },
+ "trades": [
+  {
+   "amountLabel": "$250,001 - $500,000",
+   "amountMax": 500000,
+   "amountMid": 375001,
+   "amountMin": 250001,
+   "assetDescription": "PEOPLES BANCORP INC/DE",
+   "assetType": "Stock",
+   "chamber": "senate",
+   "disclosureDate": "2025-10-10",
+   "district": "WV",
+   "filingId": "james-conley-justice|PEBO|2025-08-28|Sale|$250,001 - $500,000|Self|Stock",
+   "ingestedAt": "2026-09-05T19:13:11.546Z",
+   "memberName": "James Conley Justice",
+   "memberSlug": "james-conley-justice",
+   "owner": "Self",
+   "party": "R",
+   "sourceLink": "https://efdsearch.senate.gov/search/view/ptr/8ee74188-75a9-4289-b6bd-5ccb94fd6b18/",
+   "ticker": "PEBO",
+   "transactionDate": "2025-08-28",
+   "type": "Sale"
+  },
+  {
+   "amountLabel": "$250,001 - $500,000",
+   "amountMax": 500000,
+   "amountMid": 375001,
+   "amountMin": 250001,
+   "assetDescription": "Peoples Bancorp Inc. - Common Stock",
+   "assetType": "Stock",
+   "chamber": "senate",
+   "disclosureDate": "2025-10-09",
+   "district": "WV",
+   "filingId": "james-conley-justice|PEBO|2025-08-28|Sale (Full)|$250,001 - $500,000|Self|Stock",
+   "ingestedAt": "2026-09-05T19:13:11.546Z",
+   "memberName": "James Conley Justice",
+   "memberSlug": "james-conley-justice",
+   "owner": "Self",
+   "party": "R",
+   "sourceLink": "https://efdsearch.senate.gov/search/view/ptr/8ee74188-75a9-4289-b6bd-5ccb94fd6b18/",
+   "ticker": "PEBO",
+   "transactionDate": "2025-08-28",
+   "type": "Other"
+  }
+ ],
+ "truncated": false
+}

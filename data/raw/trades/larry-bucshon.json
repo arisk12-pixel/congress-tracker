@@ -1,0 +1,36 @@
+{
+ "member": {
+  "chamber": "house",
+  "district": "IN08",
+  "firstSeen": "2021-11-01",
+  "lastSeen": "2021-11-01",
+  "lifetimeFilings": 1,
+  "memberName": "Larry Bucshon",
+  "party": "R",
+  "slug": "larry-bucshon"
+ },
+ "trades": [
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "amountMax": 15000,
+   "amountMid": 8001,
+   "amountMin": 1001,
+   "assetDescription": "Digital World Acquisition Corp. - Class A",
+   "assetType": "Stock",
+   "chamber": "house",
+   "disclosureDate": "2021-11-01",
+   "district": "IN08",
+   "filingId": "larry-bucshon|DWAC|2021-10-25|Purchase|$1,001 - $15,000||Stock",
+   "ingestedAt": "2026-09-05T19:24:18.184Z",
+   "memberName": "Larry Bucshon",
+   "memberSlug": "larry-bucshon",
+   "owner": "Other",
+   "party": "R",
+   "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2021/20019726.pdf",
+   "ticker": "DWAC",
+   "transactionDate": "2021-10-25",
+   "type": "Purchase"
+  }
+ ],
+ "truncated": false
+}

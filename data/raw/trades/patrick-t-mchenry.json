@@ -1,0 +1,36 @@
+{
+ "member": {
+  "chamber": "house",
+  "district": "NC10",
+  "firstSeen": "2021-01-10",
+  "lastSeen": "2021-01-10",
+  "lifetimeFilings": 1,
+  "memberName": "Patrick T. McHenry",
+  "party": "R",
+  "slug": "patrick-t-mchenry"
+ },
+ "trades": [
+  {
+   "amountLabel": "$15,001 - $50,000",
+   "amountMax": 50000,
+   "amountMid": 32501,
+   "amountMin": 15001,
+   "assetDescription": "Dominion Energy, Inc.",
+   "assetType": "Stock",
+   "chamber": "house",
+   "disclosureDate": "2021-01-10",
+   "district": "NC10",
+   "filingId": "patrick-t-mchenry|D|2020-11-19|Sale (Full)|$15,001 - $50,000||Stock",
+   "ingestedAt": "2026-09-05T19:27:04.809Z",
+   "memberName": "Patrick T. McHenry",
+   "memberSlug": "patrick-t-mchenry",
+   "owner": "Other",
+   "party": "R",
+   "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2021/20018005.pdf",
+   "ticker": "D",
+   "transactionDate": "2020-11-19",
+   "type": "Other"
+  }
+ ],
+ "truncated": false
+}

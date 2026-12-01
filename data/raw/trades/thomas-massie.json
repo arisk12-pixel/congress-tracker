@@ -1,0 +1,36 @@
+{
+ "member": {
+  "chamber": "house",
+  "district": "KY04",
+  "firstSeen": "2020-07-16",
+  "lastSeen": "2020-07-16",
+  "lifetimeFilings": 1,
+  "memberName": "Thomas Massie",
+  "party": "R",
+  "slug": "thomas-massie"
+ },
+ "trades": [
+  {
+   "amountLabel": "$15,001 - $50,000",
+   "amountMax": 50000,
+   "amountMid": 32501,
+   "amountMin": 15001,
+   "assetDescription": "Tesla, Inc.",
+   "assetType": "Stock",
+   "chamber": "house",
+   "disclosureDate": "2020-07-16",
+   "district": "KY04",
+   "filingId": "thomas-massie|TSLA|2020-07-14|Sale (Partial)|$15,001 - $50,000||Stock",
+   "ingestedAt": "2026-09-05T19:26:57.309Z",
+   "memberName": "Thomas Massie",
+   "memberSlug": "thomas-massie",
+   "owner": "Other",
+   "party": "R",
+   "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2020/20016969.pdf",
+   "ticker": "TSLA",
+   "transactionDate": "2020-07-14",
+   "type": "Other"
+  }
+ ],
+ "truncated": false
+}

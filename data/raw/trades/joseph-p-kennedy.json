@@ -1,0 +1,36 @@
+{
+ "member": {
+  "chamber": "house",
+  "district": "MA04",
+  "firstSeen": "2020-09-18",
+  "lastSeen": "2020-09-18",
+  "lifetimeFilings": 1,
+  "memberName": "Joseph P. Kennedy III",
+  "party": "D",
+  "slug": "joseph-p-kennedy"
+ },
+ "trades": [
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "amountMax": 15000,
+   "amountMid": 8001,
+   "amountMin": 1001,
+   "assetDescription": "Marriott International Inc.",
+   "assetType": "Stock",
+   "chamber": "house",
+   "disclosureDate": "2020-09-18",
+   "district": "MA04",
+   "filingId": "joseph-p-kennedy|MAR|2020-09-15|Sale (Full)|$1,001 - $15,000|Joint|Stock",
+   "ingestedAt": "2026-09-05T19:21:51.951Z",
+   "memberName": "Joseph P. Kennedy",
+   "memberSlug": "joseph-p-kennedy",
+   "owner": "Joint",
+   "party": "D",
+   "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2020/8217660.pdf",
+   "ticker": "MAR",
+   "transactionDate": "2020-09-15",
+   "type": "Other"
+  }
+ ],
+ "truncated": false
+}

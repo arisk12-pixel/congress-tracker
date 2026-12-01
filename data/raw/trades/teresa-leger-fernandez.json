@@ -1,0 +1,57 @@
+{
+ "member": {
+  "chamber": "house",
+  "district": "NM03",
+  "firstSeen": "2022-12-07",
+  "lastSeen": "2022-12-07",
+  "lifetimeFilings": 2,
+  "memberName": "Teresa Leger Fernandez",
+  "party": "D",
+  "slug": "teresa-leger-fernandez"
+ },
+ "trades": [
+  {
+   "amountLabel": "$15,001 - $50,000",
+   "amountMax": 50000,
+   "amountMid": 32501,
+   "amountMin": 15001,
+   "assetDescription": "Golub Capital BDC, Inc.",
+   "assetType": "Stock",
+   "chamber": "house",
+   "disclosureDate": "2022-12-07",
+   "district": "NM03",
+   "filingId": "teresa-leger-fernandez|GBDC|2021-01-20|Sale Full|$15,001 - $50,000||Stock",
+   "ingestedAt": "2026-09-05T19:25:22.034Z",
+   "memberName": "Teresa Leger Fernandez",
+   "memberSlug": "teresa-leger-fernandez",
+   "owner": "Other",
+   "party": "D",
+   "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20011775.pdf",
+   "ticker": "GBDC",
+   "transactionDate": "2021-01-20",
+   "type": "Other"
+  },
+  {
+   "amountLabel": "$15,001 - $50,000",
+   "amountMax": 50000,
+   "amountMid": 32501,
+   "amountMin": 15001,
+   "assetDescription": "Golub Capital BDC, Inc.",
+   "assetType": "Stock",
+   "chamber": "house",
+   "disclosureDate": "2022-12-07",
+   "district": "NM03",
+   "filingId": "teresa-leger-fernandez|GBDC|2021-01-20|Sale (Full)|$15,001 - $50,000||Stock",
+   "ingestedAt": "2026-09-05T19:25:22.034Z",
+   "memberName": "Teresa Leger Fernandez",
+   "memberSlug": "teresa-leger-fernandez",
+   "owner": "Other",
+   "party": "D",
+   "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20011775.pdf",
+   "ticker": "GBDC",
+   "transactionDate": "2021-01-20",
+   "type": "Other"
+  }
+ ],
+ "truncated": false
+}

@@ -1,0 +1,57 @@
+{
+ "member": {
+  "chamber": "house",
+  "district": "CA-16",
+  "firstSeen": "2026-07-27",
+  "lastSeen": "2026-07-27",
+  "lifetimeFilings": 1,
+  "memberName": "Sam T. Liccardo",
+  "party": "D",
+  "slug": "sam-liccardo"
+ },
+ "trades": [
+  {
+   "amountLabel": "$15,001 - $50,000",
+   "amountMax": 50000,
+   "amountMid": 32501,
+   "amountMin": 15001,
+   "assetDescription": "NVIDIA Corporation",
+   "assetType": "Stock",
+   "chamber": "house",
+   "disclosureDate": "2026-07-27",
+   "district": "CA-16",
+   "filingId": "sam-liccardo|NVDA|2026-07-21|Sale|$15,001 - $50,000||Stock",
+   "ingestedAt": "2026-07-27T19:05:10.008Z",
+   "memberName": "Sam Liccardo",
+   "memberSlug": "sam-liccardo",
+   "owner": "Other",
+   "party": "D",
+   "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034736.pdf",
+   "ticker": "NVDA",
+   "transactionDate": "2026-07-21",
+   "type": "Sale"
+  },
+  {
+   "amountLabel": "$15,001 - $50,000",
+   "amountMax": 50000,
+   "amountMid": 32501,
+   "amountMin": 15001,
+   "assetDescription": "NVIDIA Corporation",
+   "assetType": "Stock",
+   "chamber": "house",
+   "disclosureDate": "2026-07-27",
+   "district": "CA-16",
+   "filingId": "sam-t-liccardo|NVDA|2026-07-21|Sale|$15,001 - $50,000||Stock",
+   "ingestedAt": "2026-09-05T19:14:02.536Z",
+   "memberName": "Sam T. Liccardo",
+   "memberSlug": "sam-t-liccardo",
+   "owner": "Other",
+   "party": "D",
+   "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034736.pdf",
+   "ticker": "NVDA",
+   "transactionDate": "2026-07-21",
+   "type": "Sale"
+  }
+ ],
+ "truncated": false
+}

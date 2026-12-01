@@ -1,0 +1,36 @@
+{
+ "member": {
+  "chamber": "house",
+  "district": "NC13",
+  "firstSeen": "2025-02-26",
+  "lastSeen": "2025-02-26",
+  "lifetimeFilings": 1,
+  "memberName": "Brad Knott",
+  "party": "R",
+  "slug": "brad-knott"
+ },
+ "trades": [
+  {
+   "amountLabel": "$15,001 - $50,000",
+   "amountMax": 50000,
+   "amountMid": 32501,
+   "amountMin": 15001,
+   "assetDescription": "Oramed Pharmaceuticals Inc",
+   "assetType": "Stock",
+   "chamber": "house",
+   "disclosureDate": "2025-02-26",
+   "district": "NC13",
+   "filingId": "brad-knott|ORMP|2025-01-10|Sale|$15,001 - $50,000||Stock",
+   "ingestedAt": "2026-09-05T19:26:28.667Z",
+   "memberName": "Brad Knott",
+   "memberSlug": "brad-knott",
+   "owner": "Other",
+   "party": "R",
+   "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20027846.pdf",
+   "ticker": "ORMP",
+   "transactionDate": "2025-01-10",
+   "type": "Sale"
+  }
+ ],
+ "truncated": false
+}

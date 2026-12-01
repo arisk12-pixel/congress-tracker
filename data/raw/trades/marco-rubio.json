@@ -1,0 +1,57 @@
+{
+ "member": {
+  "chamber": "senate",
+  "district": "FL",
+  "firstSeen": "2025-02-05",
+  "lastSeen": "2025-02-05",
+  "lifetimeFilings": 2,
+  "memberName": "Marco Rubio",
+  "party": "R",
+  "slug": "marco-rubio"
+ },
+ "trades": [
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "amountMax": 15000,
+   "amountMid": 8001,
+   "amountMin": 1001,
+   "assetDescription": "Coca-Cola Company",
+   "assetType": "Stock",
+   "chamber": "senate",
+   "disclosureDate": "2025-02-05",
+   "district": "FL",
+   "filingId": "marco-rubio|KO|2025-01-07|Sale (Full)|$1,001 - $15,000|Self|Stock",
+   "ingestedAt": "2026-09-05T19:13:11.546Z",
+   "memberName": "Marco Rubio",
+   "memberSlug": "marco-rubio",
+   "owner": "Self",
+   "party": "R",
+   "sourceLink": "https://efdsearch.senate.gov/search/view/ptr/6488d95a-18fe-4753-8b42-094a070935e6/",
+   "ticker": "KO",
+   "transactionDate": "2025-01-07",
+   "type": "Other"
+  },
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "amountMax": 15000,
+   "amountMid": 8001,
+   "amountMin": 1001,
+   "assetDescription": "Cisco Systems Inc",
+   "assetType": "Stock",
+   "chamber": "senate",
+   "disclosureDate": "2025-02-05",
+   "district": "FL",
+   "filingId": "marco-rubio|CSCO|2025-01-07|Sale (Full)|$1,001 - $15,000|Self|Stock",
+   "ingestedAt": "2026-09-05T19:13:11.546Z",
+   "memberName": "Marco Rubio",
+   "memberSlug": "marco-rubio",
+   "owner": "Self",
+   "party": "R",
+   "sourceLink": "https://efdsearch.senate.gov/search/view/ptr/6488d95a-18fe-4753-8b42-094a070935e6/",
+   "ticker": "CSCO",
+   "transactionDate": "2025-01-07",
+   "type": "Other"
+  }
+ ],
+ "truncated": false
+}

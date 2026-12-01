@@ -1,0 +1,36 @@
+{
+ "member": {
+  "chamber": "house",
+  "district": "NC11",
+  "firstSeen": "2021-10-17",
+  "lastSeen": "2021-10-17",
+  "lifetimeFilings": 1,
+  "memberName": "Madison Cawthorn",
+  "party": "R",
+  "slug": "madison-cawthorn"
+ },
+ "trades": [
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "amountMax": 15000,
+   "amountMid": 8001,
+   "amountMin": 1001,
+   "assetDescription": "Amazon.com, Inc.",
+   "assetType": "Stock",
+   "chamber": "house",
+   "disclosureDate": "2021-10-17",
+   "district": "NC11",
+   "filingId": "madison-cawthorn|AMZN|2021-09-24|Sale (Full)|$1,001 - $15,000||Stock",
+   "ingestedAt": "2026-09-05T19:24:33.114Z",
+   "memberName": "Madison Cawthorn",
+   "memberSlug": "madison-cawthorn",
+   "owner": "Other",
+   "party": "R",
+   "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2021/20019640.pdf",
+   "ticker": "AMZN",
+   "transactionDate": "2021-09-24",
+   "type": "Other"
+  }
+ ],
+ "truncated": false
+}

@@ -1,0 +1,57 @@
+{
+ "member": {
+  "chamber": "senate",
+  "district": "CA-38",
+  "firstSeen": "2026-01-12",
+  "lastSeen": "2026-01-12",
+  "lifetimeFilings": 2,
+  "memberName": "Linda T. Sánchez",
+  "party": "D",
+  "slug": "linda-t-snchez"
+ },
+ "trades": [
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "amountMax": 15000,
+   "amountMid": 8001,
+   "amountMin": 1001,
+   "assetDescription": "Cisco Systems Inc",
+   "assetType": "Stock",
+   "chamber": "senate",
+   "disclosureDate": "2026-01-12",
+   "district": "CA-38",
+   "filingId": "linda-t-snchez|CSCO|2025-10-28|Sale|$1,001 - $15,000||Stock",
+   "ingestedAt": "2026-09-05T19:13:11.546Z",
+   "memberName": "Linda T. Sánchez",
+   "memberSlug": "linda-t-snchez",
+   "owner": "Other",
+   "party": "D",
+   "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033755.pdf",
+   "ticker": "CSCO",
+   "transactionDate": "2025-10-28",
+   "type": "Sale"
+  },
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "amountMax": 15000,
+   "amountMid": 8001,
+   "amountMin": 1001,
+   "assetDescription": "Cisco Systems Inc",
+   "assetType": "Stock",
+   "chamber": "senate",
+   "disclosureDate": "2026-01-12",
+   "district": "CA-38",
+   "filingId": "linda-t-snchez|CSCO|2025-10-28|Sale|$1,001 - $15,000||Stock|2",
+   "ingestedAt": "2026-09-05T19:13:11.546Z",
+   "memberName": "Linda T. Sánchez",
+   "memberSlug": "linda-t-snchez",
+   "owner": "Other",
+   "party": "D",
+   "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033755.pdf",
+   "ticker": "CSCO",
+   "transactionDate": "2025-10-28",
+   "type": "Sale"
+  }
+ ],
+ "truncated": false
+}

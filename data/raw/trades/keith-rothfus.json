@@ -1,0 +1,36 @@
+{
+ "member": {
+  "chamber": "house",
+  "district": "PA12",
+  "firstSeen": "2019-02-04",
+  "lastSeen": "2019-02-04",
+  "lifetimeFilings": 1,
+  "memberName": "Keith J. Rothfus",
+  "party": "R",
+  "slug": "keith-rothfus"
+ },
+ "trades": [
+  {
+   "amountLabel": "$0 - $1,000",
+   "amountMax": 1000,
+   "amountMid": 500,
+   "amountMin": 0,
+   "assetDescription": "Express Scripts Holding Company",
+   "assetType": "Stock",
+   "chamber": "house",
+   "disclosureDate": "2019-02-04",
+   "district": "PA12",
+   "filingId": "keith-rothfus|ESRX|2018-12-21|Exchange|$0 - $1,000|Spouse|Stock",
+   "ingestedAt": "2026-09-05T19:28:02.356Z",
+   "memberName": "Keith Rothfus",
+   "memberSlug": "keith-rothfus",
+   "owner": "Spouse",
+   "party": "R",
+   "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2019/20011095.pdf",
+   "ticker": "ESRX",
+   "transactionDate": "2018-12-21",
+   "type": "Exchange"
+  }
+ ],
+ "truncated": false
+}

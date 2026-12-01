@@ -1,0 +1,57 @@
+{
+ "member": {
+  "chamber": "house",
+  "district": "MO01",
+  "firstSeen": "2020-08-10",
+  "lastSeen": "2020-08-10",
+  "lifetimeFilings": 2,
+  "memberName": "Wm. Lacy Clay",
+  "party": "D",
+  "slug": "william-lacy-clay"
+ },
+ "trades": [
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "amountMax": 15000,
+   "amountMid": 8001,
+   "amountMin": 1001,
+   "assetDescription": "ConocoPhillips",
+   "assetType": "Stock",
+   "chamber": "house",
+   "disclosureDate": "2020-08-10",
+   "district": "MO01",
+   "filingId": "william-lacy-clay|COP|2020-07-21|Sale (Full)|$1,001 - $15,000||Stock",
+   "ingestedAt": "2026-09-05T19:21:16.957Z",
+   "memberName": "William Lacy Clay",
+   "memberSlug": "william-lacy-clay",
+   "owner": "Other",
+   "party": "D",
+   "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2020/8217474.pdf",
+   "ticker": "COP",
+   "transactionDate": "2020-07-21",
+   "type": "Other"
+  },
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "amountMax": 15000,
+   "amountMid": 8001,
+   "amountMin": 1001,
+   "assetDescription": "Philip Morris International",
+   "assetType": "Stock",
+   "chamber": "house",
+   "disclosureDate": "2020-08-10",
+   "district": "MO01",
+   "filingId": "william-lacy-clay|PM|2020-07-21|Sale (Full)|$1,001 - $15,000||Stock",
+   "ingestedAt": "2026-09-05T19:21:16.957Z",
+   "memberName": "William Lacy Clay",
+   "memberSlug": "william-lacy-clay",
+   "owner": "Other",
+   "party": "D",
+   "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2020/8217474.pdf",
+   "ticker": "PM",
+   "transactionDate": "2020-07-21",
+   "type": "Other"
+  }
+ ],
+ "truncated": false
+}

@@ -1,0 +1,57 @@
+{
+ "member": {
+  "chamber": "house",
+  "district": "MO02",
+  "firstSeen": "2023-04-21",
+  "lastSeen": "2023-07-06",
+  "lifetimeFilings": 2,
+  "memberName": "Ann Wagner",
+  "party": "R",
+  "slug": "ann-wagner"
+ },
+ "trades": [
+  {
+   "amountLabel": "$100,001 - $250,000",
+   "amountMax": 250000,
+   "amountMid": 175001,
+   "amountMin": 100001,
+   "assetDescription": "BOW RIVER CAPITAL EVERGREEN FUND",
+   "assetType": "ETF",
+   "chamber": "house",
+   "disclosureDate": "2023-07-06",
+   "district": "MO02",
+   "filingId": "ann-wagner|EVERX|2023-06-01|Purchase|$100,001 - $250,000||ETF",
+   "ingestedAt": "2026-09-05T19:28:50.576Z",
+   "memberName": "Ann Wagner",
+   "memberSlug": "ann-wagner",
+   "owner": "Other",
+   "party": "R",
+   "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2023/8219814.pdf",
+   "ticker": "EVERX",
+   "transactionDate": "2023-06-01",
+   "type": "Purchase"
+  },
+  {
+   "amountLabel": "$100,001 - $250,000",
+   "amountMax": 250000,
+   "amountMid": 175001,
+   "amountMin": 100001,
+   "assetDescription": "Synchrony Bank",
+   "assetType": "Stock",
+   "chamber": "house",
+   "disclosureDate": "2023-04-21",
+   "district": "MO02",
+   "filingId": "ann-wagner|SYF|2023-03-23|Purchase|$100,001 - $250,000|Joint|Stock",
+   "ingestedAt": "2026-09-05T19:28:50.576Z",
+   "memberName": "Ann Wagner",
+   "memberSlug": "ann-wagner",
+   "owner": "Joint",
+   "party": "R",
+   "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2023/8219470.pdf",
+   "ticker": "SYF",
+   "transactionDate": "2023-03-23",
+   "type": "Purchase"
+  }
+ ],
+ "truncated": false
+}

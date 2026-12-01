@@ -1,0 +1,36 @@
+{
+ "member": {
+  "chamber": "senate",
+  "district": "LA",
+  "firstSeen": "2019-12-18",
+  "lastSeen": "2019-12-18",
+  "lifetimeFilings": 1,
+  "memberName": "John Kennedy",
+  "party": "R",
+  "slug": "john-neely-kennedy"
+ },
+ "trades": [
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "amountMax": 15000,
+   "amountMid": 8001,
+   "amountMin": 1001,
+   "assetDescription": "iShares Edge MSCI USA Momentum Factor ETF",
+   "assetType": "Stock",
+   "chamber": "senate",
+   "disclosureDate": "2019-12-18",
+   "district": "LA",
+   "filingId": "john-neely-kennedy|MTUM|2018-10-11|Purchase|$1,001 - $15,000|Self|Stock",
+   "ingestedAt": "2026-09-05T19:13:11.546Z",
+   "memberName": "John Neely Kennedy",
+   "memberSlug": "john-neely-kennedy",
+   "owner": "Self",
+   "party": "R",
+   "sourceLink": "https://efdsearch.senate.gov/search/view/ptr/e9f2d5d8-0d9f-4894-ac58-55e9afdea159/",
+   "ticker": "MTUM",
+   "transactionDate": "2018-10-11",
+   "type": "Purchase"
+  }
+ ],
+ "truncated": false
+}

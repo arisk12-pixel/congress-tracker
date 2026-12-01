@@ -1,0 +1,36 @@
+{
+ "member": {
+  "chamber": "house",
+  "district": "WI01",
+  "firstSeen": "2018-05-11",
+  "lastSeen": "2018-05-11",
+  "lifetimeFilings": 1,
+  "memberName": "Paul D. Ryan",
+  "party": "R",
+  "slug": "paul-d-ryan"
+ },
+ "trades": [
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "amountMax": 15000,
+   "amountMid": 8001,
+   "amountMin": 1001,
+   "assetDescription": "LogMein, Inc.",
+   "assetType": "Stock",
+   "chamber": "house",
+   "disclosureDate": "2018-05-11",
+   "district": "WI01",
+   "filingId": "paul-d-ryan|LOGM|2017-02-01|Exchange|$1,001 - $15,000||Stock",
+   "ingestedAt": "2026-09-05T19:27:34.986Z",
+   "memberName": "Paul D. Ryan",
+   "memberSlug": "paul-d-ryan",
+   "owner": "Other",
+   "party": "R",
+   "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2018/20009497.pdf",
+   "ticker": "LOGM",
+   "transactionDate": "2017-02-01",
+   "type": "Exchange"
+  }
+ ],
+ "truncated": false
+}

@@ -1,0 +1,57 @@
+{
+ "member": {
+  "chamber": "house",
+  "district": "FL01",
+  "firstSeen": "2020-01-03",
+  "lastSeen": "2020-01-03",
+  "lifetimeFilings": 2,
+  "memberName": "Matt Gaetz",
+  "party": "R",
+  "slug": "matthew-l-gaetz"
+ },
+ "trades": [
+  {
+   "amountLabel": "$15,001 - $50,000",
+   "amountMax": 50000,
+   "amountMid": 32501,
+   "amountMin": 15001,
+   "assetDescription": "First Bancshares, Inc.",
+   "assetType": "Stock",
+   "chamber": "house",
+   "disclosureDate": "2020-01-03",
+   "district": "FL01",
+   "filingId": "matthew-l-gaetz|FBSI|2019-10-31|Exchange|$15,001 - $50,000||Stock",
+   "ingestedAt": "2026-09-05T19:25:34.170Z",
+   "memberName": "Matthew L. Gaetz",
+   "memberSlug": "matthew-l-gaetz",
+   "owner": "Other",
+   "party": "R",
+   "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2020/20013811.pdf",
+   "ticker": "FBSI",
+   "transactionDate": "2019-10-31",
+   "type": "Exchange"
+  },
+  {
+   "amountLabel": "$15,001 - $50,000",
+   "amountMax": 50000,
+   "amountMid": 32501,
+   "amountMin": 15001,
+   "assetDescription": "First Bancshares, Inc.",
+   "assetType": "Stock",
+   "chamber": "house",
+   "disclosureDate": "2020-01-03",
+   "district": "FL01",
+   "filingId": "matthew-l-gaetz|FBSI|2019-12-19|Sale (Full)|$15,001 - $50,000||Stock",
+   "ingestedAt": "2026-09-05T19:25:34.170Z",
+   "memberName": "Matthew L. Gaetz",
+   "memberSlug": "matthew-l-gaetz",
+   "owner": "Other",
+   "party": "R",
+   "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2020/20013811.pdf",
+   "ticker": "FBSI",
+   "transactionDate": "2019-12-19",
+   "type": "Other"
+  }
+ ],
+ "truncated": false
+}

@@ -1,0 +1,36 @@
+{
+ "member": {
+  "chamber": "house",
+  "district": "IL16",
+  "firstSeen": "2024-09-27",
+  "lastSeen": "2024-09-27",
+  "lifetimeFilings": 1,
+  "memberName": "Darin LaHood",
+  "party": "R",
+  "slug": "darin-lahood"
+ },
+ "trades": [
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "amountMax": 15000,
+   "amountMid": 8001,
+   "amountMin": 1001,
+   "assetDescription": "West Suburban Bancorp, Inc.",
+   "assetType": "Stock",
+   "chamber": "house",
+   "disclosureDate": "2024-09-27",
+   "district": "IL16",
+   "filingId": "darin-lahood|WNRP|2022-11-17|Sale (Full)|$1,001 - $15,000||Stock",
+   "ingestedAt": "2026-09-05T19:26:31.673Z",
+   "memberName": "Darin LaHood",
+   "memberSlug": "darin-lahood",
+   "owner": "Other",
+   "party": "R",
+   "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2024/20025916.pdf",
+   "ticker": "WNRP",
+   "transactionDate": "2022-11-17",
+   "type": "Other"
+  }
+ ],
+ "truncated": false
+}

@@ -1,0 +1,36 @@
+{
+ "member": {
+  "chamber": "house",
+  "district": "ID01",
+  "firstSeen": "2023-05-12",
+  "lastSeen": "2023-05-12",
+  "lifetimeFilings": 1,
+  "memberName": "Russ Fulcher",
+  "party": "R",
+  "slug": "russell-fulcher"
+ },
+ "trades": [
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "amountMax": 15000,
+   "amountMid": 8001,
+   "amountMin": 1001,
+   "assetDescription": "Banc of California, Inc. Depositary Shares Each Representing a 1/40th Interest in a Share of 7.000% Non- Cumulative Perpetual Preferred Stock, Series E",
+   "assetType": "Stock",
+   "chamber": "house",
+   "disclosureDate": "2023-05-12",
+   "district": "ID01",
+   "filingId": "russell-fulcher|BANC|2022-03-15|Sale (Full)|$1,001 - $15,000||Stock",
+   "ingestedAt": "2026-09-05T19:25:32.670Z",
+   "memberName": "Russell Fulcher",
+   "memberSlug": "russell-fulcher",
+   "owner": "Other",
+   "party": "R",
+   "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2023/20022919.pdf",
+   "ticker": "BANC",
+   "transactionDate": "2022-03-15",
+   "type": "Other"
+  }
+ ],
+ "truncated": false
+}

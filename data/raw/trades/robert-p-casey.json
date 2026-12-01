@@ -1,0 +1,36 @@
+{
+ "member": {
+  "chamber": "senate",
+  "district": "PA",
+  "firstSeen": "2018-05-14",
+  "lastSeen": "2018-05-14",
+  "lifetimeFilings": 1,
+  "memberName": "Robert P. Casey, Jr.",
+  "party": "D",
+  "slug": "robert-p-casey"
+ },
+ "trades": [
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "amountMax": 15000,
+   "amountMid": 8001,
+   "amountMin": 1001,
+   "assetDescription": "FirstEnergy Corp.",
+   "assetType": "Stock",
+   "chamber": "senate",
+   "disclosureDate": "2018-05-14",
+   "district": "PA",
+   "filingId": "robert-p-casey|FE|2017-08-31|Sale (Partial)|$1,001 - $15,000|Child|Stock",
+   "ingestedAt": "2026-09-05T19:13:11.546Z",
+   "memberName": "Robert P. Casey",
+   "memberSlug": "robert-p-casey",
+   "owner": "Other",
+   "party": "D",
+   "sourceLink": "https://efdsearch.senate.gov/search/view/ptr/1dae4e2c-0fe3-46d5-9ab3-78454252da12/",
+   "ticker": "FE",
+   "transactionDate": "2017-08-31",
+   "type": "Other"
+  }
+ ],
+ "truncated": false
+}

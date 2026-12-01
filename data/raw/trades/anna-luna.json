@@ -1,0 +1,36 @@
+{
+ "member": {
+  "chamber": "house",
+  "district": "FL13",
+  "firstSeen": "2024-01-29",
+  "lastSeen": "2024-01-29",
+  "lifetimeFilings": 1,
+  "memberName": "Anna Paulina Luna",
+  "party": "R",
+  "slug": "anna-luna"
+ },
+ "trades": [
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "amountMax": 15000,
+   "amountMid": 8001,
+   "amountMin": 1001,
+   "assetDescription": "Lineage Cell Therapeutics Inc",
+   "assetType": "Stock",
+   "chamber": "house",
+   "disclosureDate": "2024-01-29",
+   "district": "FL13",
+   "filingId": "anna-luna|LCTX|2024-01-02|Sale|$1,001 - $15,000||Stock",
+   "ingestedAt": "2026-09-05T19:26:48.809Z",
+   "memberName": "Anna Luna",
+   "memberSlug": "anna-luna",
+   "owner": "Other",
+   "party": "R",
+   "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2024/8220118.pdf",
+   "ticker": "LCTX",
+   "transactionDate": "2024-01-02",
+   "type": "Sale"
+  }
+ ],
+ "truncated": false
+}

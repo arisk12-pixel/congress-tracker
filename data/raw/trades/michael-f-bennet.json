@@ -1,0 +1,57 @@
+{
+ "member": {
+  "chamber": "senate",
+  "district": "CO",
+  "firstSeen": "2017-04-10",
+  "lastSeen": "2017-12-20",
+  "lifetimeFilings": 2,
+  "memberName": "Michael F. Bennet",
+  "party": "D",
+  "slug": "michael-f-bennet"
+ },
+ "trades": [
+  {
+   "amountLabel": "$500,001 - $1,000,000",
+   "amountMax": 1000000,
+   "amountMid": 750001,
+   "amountMin": 500001,
+   "assetDescription": "Regal Entertainment Group",
+   "assetType": "Stock",
+   "chamber": "senate",
+   "disclosureDate": "2017-12-20",
+   "district": "CO",
+   "filingId": "michael-f-bennet|RGC|2017-12-08|Sale (Full)|$500,001 - $1,000,000|Self|Stock",
+   "ingestedAt": "2026-09-05T19:13:11.546Z",
+   "memberName": "Michael F. Bennet",
+   "memberSlug": "michael-f-bennet",
+   "owner": "Self",
+   "party": "D",
+   "sourceLink": "https://efdsearch.senate.gov/search/view/ptr/cd2add48-f2bc-42bc-acbd-d8f7b502eae1/",
+   "ticker": "RGC",
+   "transactionDate": "2017-12-08",
+   "type": "Other"
+  },
+  {
+   "amountLabel": "$500,001 - $1,000,000",
+   "amountMax": 1000000,
+   "amountMid": 750001,
+   "amountMin": 500001,
+   "assetDescription": "Regal Entertainment Group",
+   "assetType": "Stock",
+   "chamber": "senate",
+   "disclosureDate": "2017-04-10",
+   "district": "CO",
+   "filingId": "michael-f-bennet|RGC|2017-03-28|Sale (Partial)|$500,001 - $1,000,000|Self|Stock",
+   "ingestedAt": "2026-09-05T19:21:53.420Z",
+   "memberName": "Michael F. Bennet",
+   "memberSlug": "michael-f-bennet",
+   "owner": "Self",
+   "party": "D",
+   "sourceLink": "https://efdsearch.senate.gov/search/view/ptr/ca3a419d-76cb-45f4-b6ac-203baf908371/",
+   "ticker": "RGC",
+   "transactionDate": "2017-03-28",
+   "type": "Other"
+  }
+ ],
+ "truncated": false
+}

@@ -1,0 +1,36 @@
+{
+ "member": {
+  "chamber": "house",
+  "district": "GA10",
+  "firstSeen": "2025-02-02",
+  "lastSeen": "2025-02-02",
+  "lifetimeFilings": 1,
+  "memberName": "Mike Collins",
+  "party": "R",
+  "slug": "mike-collins"
+ },
+ "trades": [
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "amountMax": 15000,
+   "amountMid": 8001,
+   "amountMin": 1001,
+   "assetDescription": "Ethereum Crypto currency",
+   "assetType": "ETF",
+   "chamber": "house",
+   "disclosureDate": "2025-02-02",
+   "district": "GA10",
+   "filingId": "mike-collins|ETH|2025-01-03|Purchase|$1,001 - $15,000||ETF",
+   "ingestedAt": "2026-09-05T19:20:19.675Z",
+   "memberName": "Mike Collins",
+   "memberSlug": "mike-collins",
+   "owner": "Other",
+   "party": "R",
+   "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20026696.pdf",
+   "ticker": "ETH",
+   "transactionDate": "2025-01-03",
+   "type": "Purchase"
+  }
+ ],
+ "truncated": false
+}

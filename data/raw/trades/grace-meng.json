@@ -1,0 +1,36 @@
+{
+ "member": {
+  "chamber": "house",
+  "district": "NY06",
+  "firstSeen": "2020-08-11",
+  "lastSeen": "2020-08-11",
+  "lifetimeFilings": 1,
+  "memberName": "Grace Meng",
+  "party": "D",
+  "slug": "grace-meng"
+ },
+ "trades": [
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "amountMax": 15000,
+   "amountMid": 8001,
+   "amountMin": 1001,
+   "assetDescription": "l3Harris Technologies, Inc.",
+   "assetType": "Stock",
+   "chamber": "house",
+   "disclosureDate": "2020-08-11",
+   "district": "NY06",
+   "filingId": "grace-meng|LHX|2019-07-01|Exchange|$1,001 - $15,000|Spouse|Stock",
+   "ingestedAt": "2026-09-05T19:27:09.817Z",
+   "memberName": "Grace Meng",
+   "memberSlug": "grace-meng",
+   "owner": "Spouse",
+   "party": "D",
+   "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2020/20017020.pdf",
+   "ticker": "LHX",
+   "transactionDate": "2019-07-01",
+   "type": "Exchange"
+  }
+ ],
+ "truncated": false
+}

@@ -1,0 +1,36 @@
+{
+ "member": {
+  "chamber": "senate",
+  "district": "WY",
+  "firstSeen": "2021-10-06",
+  "lastSeen": "2021-10-06",
+  "lifetimeFilings": 1,
+  "memberName": "Cynthia M. Lummis",
+  "party": "R",
+  "slug": "cynthia-m-lummis"
+ },
+ "trades": [
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "amountMax": 15000,
+   "amountMid": 8001,
+   "amountMin": 1001,
+   "assetDescription": "Jacobs Engineering Group Inc. Common Stock",
+   "assetType": "Stock",
+   "chamber": "senate",
+   "disclosureDate": "2021-10-06",
+   "district": "WY",
+   "filingId": "cynthia-m-lummis|J|2021-09-03|Purchase|$1,001 - $15,000|Self|Stock",
+   "ingestedAt": "2026-09-05T19:13:11.546Z",
+   "memberName": "Cynthia M. Lummis",
+   "memberSlug": "cynthia-m-lummis",
+   "owner": "Self",
+   "party": "R",
+   "sourceLink": "https://efdsearch.senate.gov/search/view/ptr/e4053f72-b9ad-4642-a996-f250485f4d33/",
+   "ticker": "J",
+   "transactionDate": "2021-09-03",
+   "type": "Purchase"
+  }
+ ],
+ "truncated": false
+}

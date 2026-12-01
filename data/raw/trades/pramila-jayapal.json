@@ -1,0 +1,36 @@
+{
+ "member": {
+  "chamber": "house",
+  "district": "WA-07",
+  "firstSeen": "2026-03-16",
+  "lastSeen": "2026-03-16",
+  "lifetimeFilings": 1,
+  "memberName": "Pramila Jayapal",
+  "party": "D",
+  "slug": "pramila-jayapal"
+ },
+ "trades": [
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "amountMax": 15000,
+   "amountMid": 8001,
+   "amountMin": 1001,
+   "assetDescription": "Newell Brands Inc",
+   "assetType": "Stock",
+   "chamber": "house",
+   "disclosureDate": "2026-03-16",
+   "district": "WA-07",
+   "filingId": "pramila-jayapal|NWL|2023-10-31|Sale|$1,001 - $15,000||Stock",
+   "ingestedAt": "2026-09-05T19:14:02.536Z",
+   "memberName": "Pramila Jayapal",
+   "memberSlug": "pramila-jayapal",
+   "owner": "Other",
+   "party": "D",
+   "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034160.pdf",
+   "ticker": "NWL",
+   "transactionDate": "2023-10-31",
+   "type": "Sale"
+  }
+ ],
+ "truncated": false
+}

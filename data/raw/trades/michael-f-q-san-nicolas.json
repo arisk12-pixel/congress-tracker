@@ -1,0 +1,57 @@
+{
+ "member": {
+  "chamber": "house",
+  "district": "GU00",
+  "firstSeen": "2022-07-18",
+  "lastSeen": "2022-07-18",
+  "lifetimeFilings": 2,
+  "memberName": "Michael F. Q. San Nicolas",
+  "party": "D",
+  "slug": "michael-f-q-san-nicolas"
+ },
+ "trades": [
+  {
+   "amountLabel": "$250,001 - $500,000",
+   "amountMax": 500000,
+   "amountMid": 375001,
+   "amountMin": 250001,
+   "assetDescription": "Shopify Inc",
+   "assetType": "Stock",
+   "chamber": "house",
+   "disclosureDate": "2022-07-18",
+   "district": "GU00",
+   "filingId": "michael-f-q-san-nicolas|SHOP|2022-06-03|Purchase|$250,001 - $500,000||Stock",
+   "ingestedAt": "2026-09-05T19:27:22.308Z",
+   "memberName": "Michael F. Q. San Nicolas",
+   "memberSlug": "michael-f-q-san-nicolas",
+   "owner": "Other",
+   "party": "D",
+   "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/8219092.pdf",
+   "ticker": "SHOP",
+   "transactionDate": "2022-06-03",
+   "type": "Purchase"
+  },
+  {
+   "amountLabel": "$250,001 - $500,000",
+   "amountMax": 500000,
+   "amountMid": 375001,
+   "amountMin": 250001,
+   "assetDescription": "Shopify Inc",
+   "assetType": "Stock",
+   "chamber": "house",
+   "disclosureDate": "2022-07-18",
+   "district": "GU00",
+   "filingId": "michael-f-q-san-nicolas|SHOP|2022-06-03|Sale (Full)|$250,001 - $500,000||Stock",
+   "ingestedAt": "2026-09-05T19:27:22.308Z",
+   "memberName": "Michael F. Q. San Nicolas",
+   "memberSlug": "michael-f-q-san-nicolas",
+   "owner": "Other",
+   "party": "D",
+   "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/8219092.pdf",
+   "ticker": "SHOP",
+   "transactionDate": "2022-06-03",
+   "type": "Other"
+  }
+ ],
+ "truncated": false
+}

@@ -1,0 +1,36 @@
+{
+ "member": {
+  "chamber": "house",
+  "district": "UT03",
+  "firstSeen": "2025-06-23",
+  "lastSeen": "2025-06-23",
+  "lifetimeFilings": 1,
+  "memberName": "Mike Kennedy",
+  "party": "R",
+  "slug": "mike-kennedy"
+ },
+ "trades": [
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "amountMax": 15000,
+   "amountMid": 8001,
+   "amountMin": 1001,
+   "assetDescription": "Berkshire Hathaway Inc",
+   "assetType": "Stock",
+   "chamber": "house",
+   "disclosureDate": "2025-06-23",
+   "district": "UT03",
+   "filingId": "mike-kennedy|BRK-B|2025-05-09|Purchase|$1,001 - $15,000||Stock",
+   "ingestedAt": "2026-09-05T19:14:02.536Z",
+   "memberName": "Mike Kennedy",
+   "memberSlug": "mike-kennedy",
+   "owner": "Other",
+   "party": "R",
+   "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030542.pdf",
+   "ticker": "BRK-B",
+   "transactionDate": "2025-05-09",
+   "type": "Purchase"
+  }
+ ],
+ "truncated": false
+}
