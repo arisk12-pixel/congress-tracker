@@ -1,0 +1,2144 @@
+[
+ {
+  "chamber": "house",
+  "district": "OH02",
+  "name": "David J. Taylor",
+  "slug": "david-taylor",
+  "url": "https://tracefour.com/congress/david-taylor"
+ },
+ {
+  "chamber": "senate",
+  "district": "CO",
+  "name": "John W. Hickenlooper",
+  "slug": "john-w-hickenlooper",
+  "url": "https://tracefour.com/congress/john-w-hickenlooper"
+ },
+ {
+  "chamber": "senate",
+  "district": "KY",
+  "name": "Rand Paul",
+  "slug": "rand-paul",
+  "url": "https://tracefour.com/congress/rand-paul"
+ },
+ {
+  "chamber": "house",
+  "district": "WY-AL",
+  "name": "Harriet M. Hageman",
+  "slug": "harriet-hageman",
+  "url": "https://tracefour.com/congress/harriet-hageman"
+ },
+ {
+  "chamber": "house",
+  "district": "HI01",
+  "name": "Ed Case",
+  "slug": "ed-case",
+  "url": "https://tracefour.com/congress/ed-case"
+ },
+ {
+  "chamber": "senate",
+  "district": "TX",
+  "name": "Ted Cruz",
+  "slug": "ted-cruz",
+  "url": "https://tracefour.com/congress/ted-cruz"
+ },
+ {
+  "chamber": "house",
+  "district": "VA04",
+  "name": "Jennifer L. McClellan",
+  "slug": "jennifer-mcclellan",
+  "url": "https://tracefour.com/congress/jennifer-mcclellan"
+ },
+ {
+  "chamber": "house",
+  "district": "NJ07",
+  "name": "Thomas H. Kean, Jr.",
+  "slug": "thomas-kean",
+  "url": "https://tracefour.com/congress/thomas-kean"
+ },
+ {
+  "chamber": "house",
+  "district": "AL07",
+  "name": "Terri A. Sewell",
+  "slug": "terri-sewell",
+  "url": "https://tracefour.com/congress/terri-sewell"
+ },
+ {
+  "chamber": "house",
+  "district": "OH06",
+  "name": "Michael A. Rulli",
+  "slug": "michael-rulli",
+  "url": "https://tracefour.com/congress/michael-rulli"
+ },
+ {
+  "chamber": "house",
+  "district": "TN09",
+  "name": "Steve Cohen",
+  "slug": "steve-cohen",
+  "url": "https://tracefour.com/congress/steve-cohen"
+ },
+ {
+  "chamber": "senate",
+  "district": "AR",
+  "name": "John Boozman",
+  "slug": "john-boozman",
+  "url": "https://tracefour.com/congress/john-boozman"
+ },
+ {
+  "chamber": "house",
+  "district": "AR02",
+  "name": "J. French Hill",
+  "slug": "french-hill",
+  "url": "https://tracefour.com/congress/french-hill"
+ },
+ {
+  "chamber": "house",
+  "district": "IL01",
+  "name": "Jonathan L. Jackson",
+  "slug": "jonathan-jackson",
+  "url": "https://tracefour.com/congress/jonathan-jackson"
+ },
+ {
+  "chamber": "house",
+  "district": "FL19",
+  "name": "Byron Donalds",
+  "slug": "byron-donalds",
+  "url": "https://tracefour.com/congress/byron-donalds"
+ },
+ {
+  "chamber": "house",
+  "district": "GA12",
+  "name": "Rick W. Allen",
+  "slug": "rick-allen",
+  "url": "https://tracefour.com/congress/rick-allen"
+ },
+ {
+  "chamber": "house",
+  "district": "TX37",
+  "name": "Lloyd Doggett",
+  "slug": "lloyd-doggett",
+  "url": "https://tracefour.com/congress/lloyd-doggett"
+ },
+ {
+  "chamber": "house",
+  "district": "TX32",
+  "name": "Julie Johnson",
+  "slug": "julie-johnson",
+  "url": "https://tracefour.com/congress/julie-johnson"
+ },
+ {
+  "chamber": "house",
+  "district": "TN03",
+  "name": "Charles J. \"Chuck\" Fleischmann",
+  "slug": "chuck-fleischmann",
+  "url": "https://tracefour.com/congress/chuck-fleischmann"
+ },
+ {
+  "chamber": "house",
+  "district": "TN08",
+  "name": "David Kustoff",
+  "slug": "david-kustoff",
+  "url": "https://tracefour.com/congress/david-kustoff"
+ },
+ {
+  "chamber": "house",
+  "district": "CA31",
+  "name": "Gilbert Ray Cisneros, Jr.",
+  "slug": "gilbert-cisneros",
+  "url": "https://tracefour.com/congress/gilbert-cisneros"
+ },
+ {
+  "chamber": "house",
+  "district": "CA11",
+  "name": "Nancy Pelosi",
+  "slug": "nancy-pelosi",
+  "url": "https://tracefour.com/trackers/pelosi"
+ },
+ {
+  "chamber": "house",
+  "district": "VA05",
+  "name": "John J. McGuire III",
+  "slug": "john-mcguire",
+  "url": "https://tracefour.com/congress/john-mcguire"
+ },
+ {
+  "chamber": "house",
+  "district": "CA17",
+  "name": "Ro Khanna",
+  "slug": "ro-khanna",
+  "url": "https://tracefour.com/trackers/khanna"
+ },
+ {
+  "chamber": "house",
+  "district": "PA09",
+  "name": "Daniel Meuser",
+  "slug": "daniel-meuser",
+  "url": "https://tracefour.com/congress/daniel-meuser"
+ },
+ {
+  "chamber": "house",
+  "district": "NJ05",
+  "name": "Josh Gottheimer",
+  "slug": "josh-gottheimer",
+  "url": "https://tracefour.com/congress/josh-gottheimer"
+ },
+ {
+  "chamber": "house",
+  "district": "FL27",
+  "name": "Maria Elvira Salazar",
+  "slug": "maria-elvira-salazar",
+  "url": "https://tracefour.com/congress/maria-elvira-salazar"
+ },
+ {
+  "chamber": "senate",
+  "district": "WV",
+  "name": "Shelley Moore Capito",
+  "slug": "shelley-moore-capito",
+  "url": "https://tracefour.com/congress/shelley-moore-capito"
+ },
+ {
+  "chamber": "house",
+  "district": "OH05",
+  "name": "Robert E. Latta",
+  "slug": "robert-e-latta",
+  "url": "https://tracefour.com/congress/robert-e-latta"
+ },
+ {
+  "chamber": "senate",
+  "district": "RI",
+  "name": "Sheldon Whitehouse",
+  "slug": "sheldon-whitehouse",
+  "url": "https://tracefour.com/congress/sheldon-whitehouse"
+ },
+ {
+  "chamber": "house",
+  "district": "WV01",
+  "name": "Carol D. Miller",
+  "slug": "carol-devine-miller",
+  "url": "https://tracefour.com/congress/carol-devine-miller"
+ },
+ {
+  "chamber": "house",
+  "district": "OK01",
+  "name": "Kevin Hern",
+  "slug": "kevin-hern",
+  "url": "https://tracefour.com/congress/kevin-hern"
+ },
+ {
+  "chamber": "house",
+  "district": "TX17",
+  "name": "Pete Sessions",
+  "slug": "pete-sessions",
+  "url": "https://tracefour.com/congress/pete-sessions"
+ },
+ {
+  "chamber": "senate",
+  "district": "OK",
+  "name": "Alan Armstrong",
+  "slug": "alan-armstrong",
+  "url": "https://tracefour.com/congress/alan-armstrong"
+ },
+ {
+  "chamber": "house",
+  "district": "WI08",
+  "name": "Tony Wied",
+  "slug": "tony-wied",
+  "url": "https://tracefour.com/congress/tony-wied"
+ },
+ {
+  "chamber": "house",
+  "district": "LA06",
+  "name": "Cleo Fields",
+  "slug": "cleo-fields",
+  "url": "https://tracefour.com/congress/cleo-fields"
+ },
+ {
+  "chamber": "house",
+  "district": "KY05",
+  "name": "Harold Rogers",
+  "slug": "harold-dallas-rogers",
+  "url": "https://tracefour.com/congress/harold-dallas-rogers"
+ },
+ {
+  "chamber": "senate",
+  "district": "KY",
+  "name": "Mitch McConnell",
+  "slug": "mitch-mcconnell",
+  "url": "https://tracefour.com/congress/mitch-mcconnell"
+ },
+ {
+  "chamber": "house",
+  "district": "FL18",
+  "name": "Scott Franklin",
+  "slug": "scott-franklin",
+  "url": "https://tracefour.com/congress/scott-franklin"
+ },
+ {
+  "chamber": "house",
+  "district": "TX11",
+  "name": "August Pfluger",
+  "slug": "august-pfluger",
+  "url": "https://tracefour.com/congress/august-pfluger"
+ },
+ {
+  "chamber": "senate",
+  "district": "ME",
+  "name": "Angus S. King, Jr.",
+  "slug": "angus-king",
+  "url": "https://tracefour.com/congress/angus-king"
+ },
+ {
+  "chamber": "house",
+  "district": "TN06",
+  "name": "John W. Rose",
+  "slug": "john-rose",
+  "url": "https://tracefour.com/congress/john-rose"
+ },
+ {
+  "chamber": "house",
+  "district": "TX26",
+  "name": "Brandon Gill",
+  "slug": "brandon-gill",
+  "url": "https://tracefour.com/congress/brandon-gill"
+ },
+ {
+  "chamber": "house",
+  "district": "MD06",
+  "name": "April McClain Delaney",
+  "slug": "april-delaney",
+  "url": "https://tracefour.com/congress/april-delaney"
+ },
+ {
+  "chamber": "senate",
+  "district": "NJ",
+  "name": "Cory A. Booker",
+  "slug": "cory-booker",
+  "url": "https://tracefour.com/congress/cory-booker"
+ },
+ {
+  "chamber": "senate",
+  "district": "CT",
+  "name": "Richard Blumenthal",
+  "slug": "richard-blumenthal",
+  "url": "https://tracefour.com/congress/richard-blumenthal"
+ },
+ {
+  "chamber": "house",
+  "district": "FL23",
+  "name": "Jared Moskowitz",
+  "slug": "jared-moskowitz",
+  "url": "https://tracefour.com/congress/jared-moskowitz"
+ },
+ {
+  "chamber": "house",
+  "district": "MN03",
+  "name": "Kelly Morrison",
+  "slug": "kelly-morrison",
+  "url": "https://tracefour.com/congress/kelly-morrison"
+ },
+ {
+  "chamber": "house",
+  "district": "NC14",
+  "name": "Tim Moore",
+  "slug": "tim-moore",
+  "url": "https://tracefour.com/congress/tim-moore"
+ },
+ {
+  "chamber": "house",
+  "district": "MS03",
+  "name": "Michael Guest",
+  "slug": "michael-guest",
+  "url": "https://tracefour.com/congress/michael-guest"
+ },
+ {
+  "chamber": "house",
+  "district": "GA06",
+  "name": "Richard McCormick",
+  "slug": "rich-mccormick",
+  "url": "https://tracefour.com/congress/rich-mccormick"
+ },
+ {
+  "chamber": "house",
+  "district": "KS01",
+  "name": "Tracey Mann",
+  "slug": "tracey-mann",
+  "url": "https://tracefour.com/congress/tracey-mann"
+ },
+ {
+  "chamber": "house",
+  "district": "MI13",
+  "name": "Shri Thanedar",
+  "slug": "shri-thanedar",
+  "url": "https://tracefour.com/congress/shri-thanedar"
+ },
+ {
+  "chamber": "house",
+  "district": "PA16",
+  "name": "Mike Kelly",
+  "slug": "mike-kelly",
+  "url": "https://tracefour.com/congress/mike-kelly"
+ },
+ {
+  "chamber": "house",
+  "district": "TN01",
+  "name": "Diana Harshbarger",
+  "slug": "diana-harshbarger",
+  "url": "https://tracefour.com/congress/diana-harshbarger"
+ },
+ {
+  "chamber": "senate",
+  "district": "OR",
+  "name": "Ron Wyden",
+  "slug": "ron-wyden",
+  "url": "https://tracefour.com/congress/ron-wyden"
+ },
+ {
+  "chamber": "senate",
+  "district": "AL",
+  "name": "Tommy Tuberville",
+  "slug": "tommy-tuberville",
+  "url": "https://tracefour.com/congress/tommy-tuberville"
+ },
+ {
+  "chamber": "house",
+  "district": "CA-16",
+  "name": "Sam T. Liccardo",
+  "slug": "sam-liccardo",
+  "url": "https://tracefour.com/congress/sam-liccardo"
+ },
+ {
+  "chamber": "house",
+  "district": "CT04",
+  "name": "James A. Himes",
+  "slug": "james-a-himes",
+  "url": "https://tracefour.com/congress/james-a-himes"
+ },
+ {
+  "chamber": "senate",
+  "district": "KS",
+  "name": "Jerry Moran",
+  "slug": "jerry-moran",
+  "url": "https://tracefour.com/congress/jerry-moran"
+ },
+ {
+  "chamber": "house",
+  "district": "SC04",
+  "name": "William R. Timmons IV",
+  "slug": "william-timmons",
+  "url": "https://tracefour.com/congress/william-timmons"
+ },
+ {
+  "chamber": "house",
+  "district": "WA04",
+  "name": "Dan Newhouse",
+  "slug": "dan-newhouse",
+  "url": "https://tracefour.com/congress/dan-newhouse"
+ },
+ {
+  "chamber": "house",
+  "district": "FL15",
+  "name": "Laurel M. Lee",
+  "slug": "laurel-lee",
+  "url": "https://tracefour.com/congress/laurel-lee"
+ },
+ {
+  "chamber": "house",
+  "district": "TX02",
+  "name": "Dan Crenshaw",
+  "slug": "dan-crenshaw",
+  "url": "https://tracefour.com/congress/dan-crenshaw"
+ },
+ {
+  "chamber": "house",
+  "district": "MI12",
+  "name": "Debbie Dingell",
+  "slug": "john-david-dingell",
+  "url": "https://tracefour.com/congress/john-david-dingell"
+ },
+ {
+  "chamber": "house",
+  "district": "FL23",
+  "name": "Debbie Wasserman Schultz",
+  "slug": "debbie-wasserman-schultz",
+  "url": "https://tracefour.com/congress/debbie-wasserman-schultz"
+ },
+ {
+  "chamber": "house",
+  "district": "NC05",
+  "name": "Virginia Foxx",
+  "slug": "virginia-foxx",
+  "url": "https://tracefour.com/congress/virginia-foxx"
+ },
+ {
+  "chamber": "house",
+  "district": "WA02",
+  "name": "Rick Larsen",
+  "slug": "rick-larsen",
+  "url": "https://tracefour.com/congress/rick-larsen"
+ },
+ {
+  "chamber": "house",
+  "district": "TX10",
+  "name": "Michael T. McCaul",
+  "slug": "michael-mccaul",
+  "url": "https://tracefour.com/congress/michael-mccaul"
+ },
+ {
+  "chamber": "house",
+  "district": "NY15",
+  "name": "Ritchie Torres",
+  "slug": "ritchie-torres",
+  "url": "https://tracefour.com/congress/ritchie-torres"
+ },
+ {
+  "chamber": "house",
+  "district": "NV03",
+  "name": "Susie Lee",
+  "slug": "susie-lee",
+  "url": "https://tracefour.com/congress/susie-lee"
+ },
+ {
+  "chamber": "senate",
+  "district": "MI",
+  "name": "Gary C. Peters",
+  "slug": "gary-peters",
+  "url": "https://tracefour.com/congress/gary-peters"
+ },
+ {
+  "chamber": "house",
+  "district": "TX-03",
+  "name": "Keith Self",
+  "slug": "keith-self",
+  "url": "https://tracefour.com/congress/keith-self"
+ },
+ {
+  "chamber": "house",
+  "district": "AZ04",
+  "name": "Greg Stanton",
+  "slug": "greg-stanton",
+  "url": "https://tracefour.com/congress/greg-stanton"
+ },
+ {
+  "chamber": "house",
+  "district": "PA02",
+  "name": "Dwight Evans",
+  "slug": "dwight-evans",
+  "url": "https://tracefour.com/congress/dwight-evans"
+ },
+ {
+  "chamber": "house",
+  "district": "TN-07",
+  "name": "Matt Van Epps",
+  "slug": "matt-van-epps",
+  "url": "https://tracefour.com/congress/matt-van-epps"
+ },
+ {
+  "chamber": "house",
+  "district": "TX21",
+  "name": "Chip Roy",
+  "slug": "chip-roy",
+  "url": "https://tracefour.com/congress/chip-roy"
+ },
+ {
+  "chamber": "senate",
+  "district": "IN03",
+  "name": "Jim Banks",
+  "slug": "james-e-banks",
+  "url": "https://tracefour.com/congress/james-e-banks"
+ },
+ {
+  "chamber": "house",
+  "district": "MI-05",
+  "name": "Tim Walberg",
+  "slug": "tim-walberg",
+  "url": "https://tracefour.com/congress/tim-walberg"
+ },
+ {
+  "chamber": "house",
+  "district": "TX-18",
+  "name": "Christian D. Menefee",
+  "slug": "christian-menefee",
+  "url": "https://tracefour.com/congress/christian-menefee"
+ },
+ {
+  "chamber": "house",
+  "district": "MA04",
+  "name": "Jake Auchincloss",
+  "slug": "jake-auchincloss",
+  "url": "https://tracefour.com/congress/jake-auchincloss"
+ },
+ {
+  "chamber": "senate",
+  "district": "OH",
+  "name": "Bernie Moreno",
+  "slug": "bernie-moreno",
+  "url": "https://tracefour.com/congress/bernie-moreno"
+ },
+ {
+  "chamber": "house",
+  "district": "CA53",
+  "name": "Sara Jacobs",
+  "slug": "sara-jacobs",
+  "url": "https://tracefour.com/congress/sara-jacobs"
+ },
+ {
+  "chamber": "house",
+  "district": "TX36",
+  "name": "Brian Babin",
+  "slug": "brian-babin",
+  "url": "https://tracefour.com/congress/brian-babin"
+ },
+ {
+  "chamber": "house",
+  "district": "OR04",
+  "name": "Val T. Hoyle",
+  "slug": "val-hoyle",
+  "url": "https://tracefour.com/congress/val-hoyle"
+ },
+ {
+  "chamber": "house",
+  "district": "CA-30",
+  "name": "Laura Friedman",
+  "slug": "laura-friedman",
+  "url": "https://tracefour.com/congress/laura-friedman"
+ },
+ {
+  "chamber": "house",
+  "district": "PA11",
+  "name": "Lloyd Smucker",
+  "slug": "lloyd-smucker",
+  "url": "https://tracefour.com/congress/lloyd-smucker"
+ },
+ {
+  "chamber": "house",
+  "district": "TX07",
+  "name": "Lizzie Fletcher",
+  "slug": "lizzie-fletcher",
+  "url": "https://tracefour.com/congress/lizzie-fletcher"
+ },
+ {
+  "chamber": "senate",
+  "district": "VA",
+  "name": "Mark R. Warner",
+  "slug": "mark-warner",
+  "url": "https://tracefour.com/congress/mark-warner"
+ },
+ {
+  "chamber": "house",
+  "district": "SC03",
+  "name": "Sheri Biggs",
+  "slug": "sheri-biggs",
+  "url": "https://tracefour.com/congress/sheri-biggs"
+ },
+ {
+  "chamber": "house",
+  "district": "FL17",
+  "name": "W. Gregory Steube",
+  "slug": "w-greg-steube",
+  "url": "https://tracefour.com/congress/w-greg-steube"
+ },
+ {
+  "chamber": "senate",
+  "district": "PA",
+  "name": "John Fetterman",
+  "slug": "john-karl-fetterman",
+  "url": "https://tracefour.com/congress/john-karl-fetterman"
+ },
+ {
+  "chamber": "senate",
+  "district": "MN",
+  "name": "Tina Smith",
+  "slug": "tina-smith",
+  "url": "https://tracefour.com/congress/tina-smith"
+ },
+ {
+  "chamber": "house",
+  "district": "MO04",
+  "name": "Mark Alford",
+  "slug": "mark-alford",
+  "url": "https://tracefour.com/congress/mark-alford"
+ },
+ {
+  "chamber": "house",
+  "district": "OH08",
+  "name": "Warren Davidson",
+  "slug": "warren-davidson",
+  "url": "https://tracefour.com/congress/warren-davidson"
+ },
+ {
+  "chamber": "house",
+  "district": "FL02",
+  "name": "Neal P. Dunn",
+  "slug": "neal-patrick-dunn",
+  "url": "https://tracefour.com/congress/neal-patrick-dunn"
+ },
+ {
+  "chamber": "house",
+  "district": "NY03",
+  "name": "Thomas R. Suozzi",
+  "slug": "thomas-suozzi",
+  "url": "https://tracefour.com/congress/thomas-suozzi"
+ },
+ {
+  "chamber": "house",
+  "district": "MA09",
+  "name": "William R. Keating",
+  "slug": "william-r-keating",
+  "url": "https://tracefour.com/congress/william-r-keating"
+ },
+ {
+  "chamber": "house",
+  "district": "WA-07",
+  "name": "Pramila Jayapal",
+  "slug": "pramila-jayapal",
+  "url": "https://tracefour.com/congress/pramila-jayapal"
+ },
+ {
+  "chamber": "house",
+  "district": "GA08",
+  "name": "Austin Scott",
+  "slug": "austin-scott",
+  "url": "https://tracefour.com/congress/austin-scott"
+ },
+ {
+  "chamber": "house",
+  "district": "LA05",
+  "name": "Julia Letlow",
+  "slug": "julia-letlow",
+  "url": "https://tracefour.com/congress/julia-letlow"
+ },
+ {
+  "chamber": "senate",
+  "district": "OK",
+  "name": "Markwayne Mullin",
+  "slug": "markwayne-mullin",
+  "url": "https://tracefour.com/congress/markwayne-mullin"
+ },
+ {
+  "chamber": "house",
+  "district": "MI09",
+  "name": "Lisa C. McClain",
+  "slug": "lisa-c-mcclain",
+  "url": "https://tracefour.com/congress/lisa-c-mcclain"
+ },
+ {
+  "chamber": "senate",
+  "district": "PA",
+  "name": "David McCormick",
+  "slug": "david-harold-mccormick",
+  "url": "https://tracefour.com/congress/david-harold-mccormick"
+ },
+ {
+  "chamber": "house",
+  "district": "AL-05",
+  "name": "Dale W. Strong",
+  "slug": "dale-strong",
+  "url": "https://tracefour.com/congress/dale-strong"
+ },
+ {
+  "chamber": "senate",
+  "district": "AL",
+  "name": "Katie Boyd Britt",
+  "slug": "katie-boyd-britt",
+  "url": "https://tracefour.com/congress/katie-boyd-britt"
+ },
+ {
+  "chamber": "house",
+  "district": "TX25",
+  "name": "Roger Williams",
+  "slug": "roger-williams",
+  "url": "https://tracefour.com/congress/roger-williams"
+ },
+ {
+  "chamber": "senate",
+  "district": "CA-38",
+  "name": "Linda T. Sánchez",
+  "slug": "linda-t-snchez",
+  "url": "https://tracefour.com/congress/linda-t-snchez"
+ },
+ {
+  "chamber": "house",
+  "district": "NC07",
+  "name": "David Rouzer",
+  "slug": "david-rouzer",
+  "url": "https://tracefour.com/congress/david-rouzer"
+ },
+ {
+  "chamber": "senate",
+  "district": "SC",
+  "name": "Lindsey Graham",
+  "slug": "lindsey-o-graham",
+  "url": "https://tracefour.com/congress/lindsey-o-graham"
+ },
+ {
+  "chamber": "house",
+  "district": "IN06",
+  "name": "Jefferson Shreve",
+  "slug": "jefferson-shreve",
+  "url": "https://tracefour.com/congress/jefferson-shreve"
+ },
+ {
+  "chamber": "house",
+  "district": "NY11",
+  "name": "Nicole Malliotakis",
+  "slug": "nicole-malliotakis",
+  "url": "https://tracefour.com/congress/nicole-malliotakis"
+ },
+ {
+  "chamber": "house",
+  "district": "PA08",
+  "name": "Robert P. Bresnahan, Jr.",
+  "slug": "robert-p-bresnahan",
+  "url": "https://tracefour.com/congress/robert-p-bresnahan"
+ },
+ {
+  "chamber": "house",
+  "district": "GA14",
+  "name": "Marjorie Taylor Greene",
+  "slug": "marjorie-taylor-greene",
+  "url": "https://tracefour.com/congress/marjorie-taylor-greene"
+ },
+ {
+  "chamber": "house",
+  "district": "MN-08",
+  "name": "Pete Stauber",
+  "slug": "peter-stauber",
+  "url": "https://tracefour.com/congress/peter-stauber"
+ },
+ {
+  "chamber": "house",
+  "district": "TN-04",
+  "name": "Scott DesJarlais",
+  "slug": "scott-desjarlais",
+  "url": "https://tracefour.com/congress/scott-desjarlais"
+ },
+ {
+  "chamber": "house",
+  "district": "OH07",
+  "name": "Max L. Miller",
+  "slug": "max-miller",
+  "url": "https://tracefour.com/congress/max-miller"
+ },
+ {
+  "chamber": "house",
+  "district": "DC00",
+  "name": "Eleanor Holmes Norton",
+  "slug": "eleanor-holmes-norton",
+  "url": "https://tracefour.com/congress/eleanor-holmes-norton"
+ },
+ {
+  "chamber": "senate",
+  "district": "WV",
+  "name": "James C. Justice",
+  "slug": "james-conley-justice",
+  "url": "https://tracefour.com/congress/james-conley-justice"
+ },
+ {
+  "chamber": "house",
+  "district": "MA05",
+  "name": "Katherine M. Clark",
+  "slug": "katherine-m-clark",
+  "url": "https://tracefour.com/congress/katherine-m-clark"
+ },
+ {
+  "chamber": "senate",
+  "district": "CA28",
+  "name": "Adam B. Schiff",
+  "slug": "adam-schiff",
+  "url": "https://tracefour.com/congress/adam-schiff"
+ },
+ {
+  "chamber": "house",
+  "district": "AL04",
+  "name": "Robert B. Aderholt",
+  "slug": "robert-aderholt",
+  "url": "https://tracefour.com/congress/robert-aderholt"
+ },
+ {
+  "chamber": "house",
+  "district": "NJ-01",
+  "name": "Donald Norcross",
+  "slug": "donald-norcross",
+  "url": "https://tracefour.com/congress/donald-norcross"
+ },
+ {
+  "chamber": "house",
+  "district": "CA27",
+  "name": "Judy Chu",
+  "slug": "judy-chu",
+  "url": "https://tracefour.com/congress/judy-chu"
+ },
+ {
+  "chamber": "house",
+  "district": "NY02",
+  "name": "Andrew R. Garbarino",
+  "slug": "andrew-r-garbarino",
+  "url": "https://tracefour.com/congress/andrew-r-garbarino"
+ },
+ {
+  "chamber": "house",
+  "district": "CA27",
+  "name": "George Whitesides",
+  "slug": "george-whitesides",
+  "url": "https://tracefour.com/congress/george-whitesides"
+ },
+ {
+  "chamber": "house",
+  "district": "KY01",
+  "name": "James Comer",
+  "slug": "james-comer",
+  "url": "https://tracefour.com/congress/james-comer"
+ },
+ {
+  "chamber": "senate",
+  "district": "TN",
+  "name": "Bill Hagerty",
+  "slug": "william-francis-hagerty",
+  "url": "https://tracefour.com/congress/william-francis-hagerty"
+ },
+ {
+  "chamber": "house",
+  "district": "WA09",
+  "name": "Adam Smith",
+  "slug": "adam-smith",
+  "url": "https://tracefour.com/congress/adam-smith"
+ },
+ {
+  "chamber": "house",
+  "district": "OR02",
+  "name": "Cliff Bentz",
+  "slug": "cliff-bentz",
+  "url": "https://tracefour.com/congress/cliff-bentz"
+ },
+ {
+  "chamber": "house",
+  "district": "UT03",
+  "name": "Mike Kennedy",
+  "slug": "mike-kennedy",
+  "url": "https://tracefour.com/congress/mike-kennedy"
+ },
+ {
+  "chamber": "house",
+  "district": "VA11",
+  "name": "Gerald E. Connolly",
+  "slug": "gerald-e-connolly",
+  "url": "https://tracefour.com/congress/gerald-e-connolly"
+ },
+ {
+  "chamber": "house",
+  "district": "OH01",
+  "name": "Greg Landsman",
+  "slug": "greg-landsman",
+  "url": "https://tracefour.com/congress/greg-landsman"
+ },
+ {
+  "chamber": "house",
+  "district": "AR04",
+  "name": "Bruce Westerman",
+  "slug": "bruce-westerman",
+  "url": "https://tracefour.com/congress/bruce-westerman"
+ },
+ {
+  "chamber": "senate",
+  "district": "FL",
+  "name": "Ashley Moody",
+  "slug": "ashley-brooke-moody",
+  "url": "https://tracefour.com/congress/ashley-brooke-moody"
+ },
+ {
+  "chamber": "house",
+  "district": "TX15",
+  "name": "Vicente Gonzalez",
+  "slug": "charles-a-gonzalez",
+  "url": "https://tracefour.com/congress/charles-a-gonzalez"
+ },
+ {
+  "chamber": "house",
+  "district": "CA47",
+  "name": "Dave Min",
+  "slug": "dave-min",
+  "url": "https://tracefour.com/congress/dave-min"
+ },
+ {
+  "chamber": "house",
+  "district": "MD08",
+  "name": "Jamie Raskin",
+  "slug": "jamie-ben-raskin",
+  "url": "https://tracefour.com/congress/jamie-ben-raskin"
+ },
+ {
+  "chamber": "house",
+  "district": "MD06",
+  "name": "John K. Delaney",
+  "slug": "john-delaney",
+  "url": "https://tracefour.com/congress/john-delaney"
+ },
+ {
+  "chamber": "house",
+  "district": "NY10",
+  "name": "Daniel S. Goldman",
+  "slug": "daniel-goldman",
+  "url": "https://tracefour.com/congress/daniel-goldman"
+ },
+ {
+  "chamber": "house",
+  "district": "NJ11",
+  "name": "Mikie Sherrill",
+  "slug": "mikie-sherrill",
+  "url": "https://tracefour.com/congress/mikie-sherrill"
+ },
+ {
+  "chamber": "house",
+  "district": "TN07",
+  "name": "Mark E. Green",
+  "slug": "mark-e-green",
+  "url": "https://tracefour.com/congress/mark-e-green"
+ },
+ {
+  "chamber": "house",
+  "district": "NC13",
+  "name": "Brad Knott",
+  "slug": "brad-knott",
+  "url": "https://tracefour.com/congress/brad-knott"
+ },
+ {
+  "chamber": "house",
+  "district": "WA06",
+  "name": "Emily Randall",
+  "slug": "emily-randall",
+  "url": "https://tracefour.com/congress/emily-randall"
+ },
+ {
+  "chamber": "house",
+  "district": "IN05",
+  "name": "Victoria Spartz",
+  "slug": "victoria-spartz",
+  "url": "https://tracefour.com/congress/victoria-spartz"
+ },
+ {
+  "chamber": "house",
+  "district": "FL12",
+  "name": "Gus M. Bilirakis",
+  "slug": "gus-bilirakis",
+  "url": "https://tracefour.com/congress/gus-bilirakis"
+ },
+ {
+  "chamber": "senate",
+  "district": "FL",
+  "name": "Marco Rubio",
+  "slug": "marco-rubio",
+  "url": "https://tracefour.com/congress/marco-rubio"
+ },
+ {
+  "chamber": "house",
+  "district": "GA10",
+  "name": "Mike Collins",
+  "slug": "mike-collins",
+  "url": "https://tracefour.com/congress/mike-collins"
+ },
+ {
+  "chamber": "senate",
+  "district": "DE",
+  "name": "Thomas R. Carper",
+  "slug": "thomas-richard-carper",
+  "url": "https://tracefour.com/congress/thomas-richard-carper"
+ },
+ {
+  "chamber": "house",
+  "district": "TX05",
+  "name": "Lance Gooden",
+  "slug": "lance-gooden",
+  "url": "https://tracefour.com/congress/lance-gooden"
+ },
+ {
+  "chamber": "house",
+  "district": "KY03",
+  "name": "Morgan McGarvey",
+  "slug": "morgan-mcgarvey",
+  "url": "https://tracefour.com/congress/morgan-mcgarvey"
+ },
+ {
+  "chamber": "house",
+  "district": "OR03",
+  "name": "Earl Blumenauer",
+  "slug": "earl-blumenauer",
+  "url": "https://tracefour.com/congress/earl-blumenauer"
+ },
+ {
+  "chamber": "house",
+  "district": "CO05",
+  "name": "Doug Lamborn",
+  "slug": "doug-lamborn",
+  "url": "https://tracefour.com/congress/doug-lamborn"
+ },
+ {
+  "chamber": "house",
+  "district": "TX26",
+  "name": "Michael C. Burgess",
+  "slug": "michael-c-burgess",
+  "url": "https://tracefour.com/congress/michael-c-burgess"
+ },
+ {
+  "chamber": "house",
+  "district": "IL16",
+  "name": "Darin LaHood",
+  "slug": "darin-lahood",
+  "url": "https://tracefour.com/congress/darin-lahood"
+ },
+ {
+  "chamber": "senate",
+  "district": "ME",
+  "name": "Susan M. Collins",
+  "slug": "susan-margaret-collins",
+  "url": "https://tracefour.com/congress/susan-margaret-collins"
+ },
+ {
+  "chamber": "house",
+  "district": "WA01",
+  "name": "Suzan K. DelBene",
+  "slug": "suzan-k-delbene",
+  "url": "https://tracefour.com/congress/suzan-k-delbene"
+ },
+ {
+  "chamber": "house",
+  "district": "MI10",
+  "name": "John James",
+  "slug": "john-james",
+  "url": "https://tracefour.com/congress/john-james"
+ },
+ {
+  "chamber": "house",
+  "district": "NC06",
+  "name": "Kathy E. Manning",
+  "slug": "kathy-e-manning",
+  "url": "https://tracefour.com/congress/kathy-e-manning"
+ },
+ {
+  "chamber": "house",
+  "district": "FL14",
+  "name": "Kathy Castor",
+  "slug": "kathy-castor",
+  "url": "https://tracefour.com/congress/kathy-castor"
+ },
+ {
+  "chamber": "house",
+  "district": "VA07",
+  "name": "Abigail Davis Spanberger",
+  "slug": "abigail-spanberger",
+  "url": "https://tracefour.com/congress/abigail-spanberger"
+ },
+ {
+  "chamber": "house",
+  "district": "MA08",
+  "name": "Stephen F. Lynch",
+  "slug": "stephen-f-lynch",
+  "url": "https://tracefour.com/congress/stephen-f-lynch"
+ },
+ {
+  "chamber": "house",
+  "district": "SC03",
+  "name": "Jeff Duncan",
+  "slug": "jeff-duncan",
+  "url": "https://tracefour.com/congress/jeff-duncan"
+ },
+ {
+  "chamber": "house",
+  "district": "MD06",
+  "name": "David J. Trone",
+  "slug": "david-trone",
+  "url": "https://tracefour.com/congress/david-trone"
+ },
+ {
+  "chamber": "house",
+  "district": "FL21",
+  "name": "Lois Frankel",
+  "slug": "lois-frankel",
+  "url": "https://tracefour.com/congress/lois-frankel"
+ },
+ {
+  "chamber": "house",
+  "district": "NC02",
+  "name": "Deborah K. Ross",
+  "slug": "deborah-k-ross",
+  "url": "https://tracefour.com/congress/deborah-k-ross"
+ },
+ {
+  "chamber": "house",
+  "district": "FL18",
+  "name": "Brian J. Mast",
+  "slug": "brian-jeffrey-mast",
+  "url": "https://tracefour.com/congress/brian-jeffrey-mast"
+ },
+ {
+  "chamber": "house",
+  "district": "LA06",
+  "name": "Garret Graves",
+  "slug": "garret-graves",
+  "url": "https://tracefour.com/congress/garret-graves"
+ },
+ {
+  "chamber": "senate",
+  "district": "AK",
+  "name": "Dan Sullivan",
+  "slug": "daniel-scott-sullivan",
+  "url": "https://tracefour.com/congress/daniel-scott-sullivan"
+ },
+ {
+  "chamber": "house",
+  "district": "FL13",
+  "name": "Anna Paulina Luna",
+  "slug": "anna-luna",
+  "url": "https://tracefour.com/congress/anna-luna"
+ },
+ {
+  "chamber": "house",
+  "district": "UT01",
+  "name": "Blake D. Moore",
+  "slug": "blake-d-moore",
+  "url": "https://tracefour.com/congress/blake-d-moore"
+ },
+ {
+  "chamber": "senate",
+  "district": "FL",
+  "name": "Rick Scott",
+  "slug": "richard-lynn-scott",
+  "url": "https://tracefour.com/congress/richard-lynn-scott"
+ },
+ {
+  "chamber": "house",
+  "district": "UT03",
+  "name": "John R. Curtis",
+  "slug": "john-r-curtis",
+  "url": "https://tracefour.com/congress/john-r-curtis"
+ },
+ {
+  "chamber": "senate",
+  "district": "OH",
+  "name": "J.D. Vance",
+  "slug": "james-david-vance",
+  "url": "https://tracefour.com/congress/james-david-vance"
+ },
+ {
+  "chamber": "house",
+  "district": "VA01",
+  "name": "Robert J. Wittman",
+  "slug": "robert-j-wittman",
+  "url": "https://tracefour.com/congress/robert-j-wittman"
+ },
+ {
+  "chamber": "senate",
+  "district": "NE",
+  "name": "Pete Ricketts",
+  "slug": "john-peter-ricketts",
+  "url": "https://tracefour.com/congress/john-peter-ricketts"
+ },
+ {
+  "chamber": "house",
+  "district": "MA06",
+  "name": "Seth Moulton",
+  "slug": "seth-moulton",
+  "url": "https://tracefour.com/congress/seth-moulton"
+ },
+ {
+  "chamber": "house",
+  "district": "FL04",
+  "name": "John H. Rutherford",
+  "slug": "john-henry-rutherford",
+  "url": "https://tracefour.com/congress/john-henry-rutherford"
+ },
+ {
+  "chamber": "senate",
+  "district": "NC",
+  "name": "Thom Tillis",
+  "slug": "thomas-roland-tillis",
+  "url": "https://tracefour.com/congress/thomas-roland-tillis"
+ },
+ {
+  "chamber": "house",
+  "district": "MO02",
+  "name": "Ann Wagner",
+  "slug": "ann-wagner",
+  "url": "https://tracefour.com/congress/ann-wagner"
+ },
+ {
+  "chamber": "house",
+  "district": "CA25",
+  "name": "Mike Garcia",
+  "slug": "mike-garcia",
+  "url": "https://tracefour.com/congress/mike-garcia"
+ },
+ {
+  "chamber": "house",
+  "district": "CA19",
+  "name": "Zoe Lofgren",
+  "slug": "zoe-lofgren",
+  "url": "https://tracefour.com/congress/zoe-lofgren"
+ },
+ {
+  "chamber": "house",
+  "district": "OH09",
+  "name": "Marcy Kaptur",
+  "slug": "marcia-carolyn-kaptur",
+  "url": "https://tracefour.com/congress/marcia-carolyn-kaptur"
+ },
+ {
+  "chamber": "house",
+  "district": "ID02",
+  "name": "Michael K. Simpson",
+  "slug": "michael-k-simpson",
+  "url": "https://tracefour.com/congress/michael-k-simpson"
+ },
+ {
+  "chamber": "house",
+  "district": "ID01",
+  "name": "Russ Fulcher",
+  "slug": "russell-fulcher",
+  "url": "https://tracefour.com/congress/russell-fulcher"
+ },
+ {
+  "chamber": "senate",
+  "district": "IL",
+  "name": "Tammy Duckworth",
+  "slug": "tammy-duckworth",
+  "url": "https://tracefour.com/congress/tammy-duckworth"
+ },
+ {
+  "chamber": "house",
+  "district": "OK04",
+  "name": "Tom Cole",
+  "slug": "tom-cole",
+  "url": "https://tracefour.com/congress/tom-cole"
+ },
+ {
+  "chamber": "house",
+  "district": "MO07",
+  "name": "Eric Burlison",
+  "slug": "eric-burlison",
+  "url": "https://tracefour.com/congress/eric-burlison"
+ },
+ {
+  "chamber": "house",
+  "district": "NY27",
+  "name": "Chris Jacobs",
+  "slug": "chris-jacobs",
+  "url": "https://tracefour.com/congress/chris-jacobs"
+ },
+ {
+  "chamber": "house",
+  "district": "OH16",
+  "name": "Anthony Gonzalez",
+  "slug": "anthony-gonzalez",
+  "url": "https://tracefour.com/congress/anthony-gonzalez"
+ },
+ {
+  "chamber": "senate",
+  "district": "WA",
+  "name": "Maria Cantwell",
+  "slug": "maria-e-cantwell",
+  "url": "https://tracefour.com/congress/maria-e-cantwell"
+ },
+ {
+  "chamber": "house",
+  "district": "RI02",
+  "name": "James R. Langevin",
+  "slug": "james-langevin",
+  "url": "https://tracefour.com/congress/james-langevin"
+ },
+ {
+  "chamber": "house",
+  "district": "OR05",
+  "name": "Kurt Schrader",
+  "slug": "kurt-schrader",
+  "url": "https://tracefour.com/congress/kurt-schrader"
+ },
+ {
+  "chamber": "house",
+  "district": "MI03",
+  "name": "Peter Meijer",
+  "slug": "peter-meijer",
+  "url": "https://tracefour.com/congress/peter-meijer"
+ },
+ {
+  "chamber": "house",
+  "district": "TX03",
+  "name": "Van Taylor",
+  "slug": "van-taylor",
+  "url": "https://tracefour.com/congress/van-taylor"
+ },
+ {
+  "chamber": "house",
+  "district": "IL03",
+  "name": "Marie Newman",
+  "slug": "marie-newman",
+  "url": "https://tracefour.com/congress/marie-newman"
+ },
+ {
+  "chamber": "house",
+  "district": "OH07",
+  "name": "Bob Gibbs",
+  "slug": "bob-gibbs",
+  "url": "https://tracefour.com/congress/bob-gibbs"
+ },
+ {
+  "chamber": "house",
+  "district": "CA47",
+  "name": "Alan S. Lowenthal",
+  "slug": "alan-lowenthal",
+  "url": "https://tracefour.com/congress/alan-lowenthal"
+ },
+ {
+  "chamber": "house",
+  "district": "CO07",
+  "name": "Ed Perlmutter",
+  "slug": "ed-perlmutter",
+  "url": "https://tracefour.com/congress/ed-perlmutter"
+ },
+ {
+  "chamber": "house",
+  "district": "NM03",
+  "name": "Teresa Leger Fernandez",
+  "slug": "teresa-leger-fernandez",
+  "url": "https://tracefour.com/congress/teresa-leger-fernandez"
+ },
+ {
+  "chamber": "house",
+  "district": "MI06",
+  "name": "Fred Upton",
+  "slug": "frederick-stephen-upton",
+  "url": "https://tracefour.com/congress/frederick-stephen-upton"
+ },
+ {
+  "chamber": "house",
+  "district": "TX04",
+  "name": "Pat Fallon",
+  "slug": "pat-fallon",
+  "url": "https://tracefour.com/congress/pat-fallon"
+ },
+ {
+  "chamber": "senate",
+  "district": "MO",
+  "name": "Roy Blunt",
+  "slug": "roy-blunt",
+  "url": "https://tracefour.com/congress/roy-blunt"
+ },
+ {
+  "chamber": "house",
+  "district": "IL10",
+  "name": "Bradley Scott Schneider",
+  "slug": "brad-schneider",
+  "url": "https://tracefour.com/congress/brad-schneider"
+ },
+ {
+  "chamber": "house",
+  "district": "WV01",
+  "name": "David B. McKinley",
+  "slug": "david-mckinley",
+  "url": "https://tracefour.com/congress/david-mckinley"
+ },
+ {
+  "chamber": "house",
+  "district": "KS04",
+  "name": "Ron Estes",
+  "slug": "ron-estes",
+  "url": "https://tracefour.com/congress/ron-estes"
+ },
+ {
+  "chamber": "house",
+  "district": "PA05",
+  "name": "Mary Gay Scanlon",
+  "slug": "mary-gay-scanlon",
+  "url": "https://tracefour.com/congress/mary-gay-scanlon"
+ },
+ {
+  "chamber": "house",
+  "district": "AL05",
+  "name": "Mo Brooks",
+  "slug": "mo-brooks",
+  "url": "https://tracefour.com/congress/mo-brooks"
+ },
+ {
+  "chamber": "house",
+  "district": "IA03",
+  "name": "Cynthia Axne",
+  "slug": "cynthia-axne",
+  "url": "https://tracefour.com/congress/cynthia-axne"
+ },
+ {
+  "chamber": "house",
+  "district": "MN03",
+  "name": "Dean Phillips",
+  "slug": "dean-phillips",
+  "url": "https://tracefour.com/congress/dean-phillips"
+ },
+ {
+  "chamber": "house",
+  "district": "VT00",
+  "name": "Peter Welch",
+  "slug": "peter-welch",
+  "url": "https://tracefour.com/congress/peter-welch"
+ },
+ {
+  "chamber": "senate",
+  "district": "NE",
+  "name": "Deb Fischer",
+  "slug": "debra-fischer",
+  "url": "https://tracefour.com/congress/debra-fischer"
+ },
+ {
+  "chamber": "house",
+  "district": "GU00",
+  "name": "Michael F. Q. San Nicolas",
+  "slug": "michael-f-q-san-nicolas",
+  "url": "https://tracefour.com/congress/michael-f-q-san-nicolas"
+ },
+ {
+  "chamber": "house",
+  "district": "KS03",
+  "name": "Sharice Davids",
+  "slug": "sharice-davids",
+  "url": "https://tracefour.com/congress/sharice-davids"
+ },
+ {
+  "chamber": "house",
+  "district": "IN09",
+  "name": "Trey Hollingsworth",
+  "slug": "joseph-albert-hollingsworth",
+  "url": "https://tracefour.com/congress/joseph-albert-hollingsworth"
+ },
+ {
+  "chamber": "house",
+  "district": "OH14",
+  "name": "David P. Joyce",
+  "slug": "david-joyce",
+  "url": "https://tracefour.com/congress/david-joyce"
+ },
+ {
+  "chamber": "senate",
+  "district": "SD",
+  "name": "John Thune",
+  "slug": "john-thune",
+  "url": "https://tracefour.com/congress/john-thune"
+ },
+ {
+  "chamber": "house",
+  "district": "WA08",
+  "name": "Kim Schrier",
+  "slug": "kim-schrier",
+  "url": "https://tracefour.com/congress/kim-schrier"
+ },
+ {
+  "chamber": "house",
+  "district": "CT02",
+  "name": "Joe Courtney",
+  "slug": "joe-courtney",
+  "url": "https://tracefour.com/congress/joe-courtney"
+ },
+ {
+  "chamber": "house",
+  "district": "NC04",
+  "name": "David E. Price",
+  "slug": "david-eugene-price",
+  "url": "https://tracefour.com/congress/david-eugene-price"
+ },
+ {
+  "chamber": "house",
+  "district": "VA08",
+  "name": "Donald S. Beyer, Jr.",
+  "slug": "donald-sternoff-beyer",
+  "url": "https://tracefour.com/congress/donald-sternoff-beyer"
+ },
+ {
+  "chamber": "house",
+  "district": "CA16",
+  "name": "Jim Costa",
+  "slug": "jim-costa",
+  "url": "https://tracefour.com/congress/jim-costa"
+ },
+ {
+  "chamber": "house",
+  "district": "MO07",
+  "name": "Billy Long",
+  "slug": "billy-long",
+  "url": "https://tracefour.com/congress/billy-long"
+ },
+ {
+  "chamber": "senate",
+  "district": "PA",
+  "name": "Patrick J. Toomey",
+  "slug": "patrick-joseph-toomey",
+  "url": "https://tracefour.com/congress/patrick-joseph-toomey"
+ },
+ {
+  "chamber": "house",
+  "district": "OH01",
+  "name": "Steve Chabot",
+  "slug": "steve-chabot",
+  "url": "https://tracefour.com/congress/steve-chabot"
+ },
+ {
+  "chamber": "senate",
+  "district": "CA",
+  "name": "Dianne Feinstein",
+  "slug": "dianne-feinstein",
+  "url": "https://tracefour.com/congress/dianne-feinstein"
+ },
+ {
+  "chamber": "house",
+  "district": "CA03",
+  "name": "John Garamendi",
+  "slug": "john-garamendi",
+  "url": "https://tracefour.com/congress/john-garamendi"
+ },
+ {
+  "chamber": "house",
+  "district": "NJ09",
+  "name": "Bill Pascrell, Jr.",
+  "slug": "william-j-pascrell",
+  "url": "https://tracefour.com/congress/william-j-pascrell"
+ },
+ {
+  "chamber": "house",
+  "district": "MA03",
+  "name": "Lori Trahan",
+  "slug": "lori-trahan",
+  "url": "https://tracefour.com/congress/lori-trahan"
+ },
+ {
+  "chamber": "house",
+  "district": "VA03",
+  "name": "Robert C. \"Bobby\" Scott",
+  "slug": "robert-c-scott",
+  "url": "https://tracefour.com/congress/robert-c-scott"
+ },
+ {
+  "chamber": "house",
+  "district": "AZ03",
+  "name": "Raúl M. Grijalva",
+  "slug": "ral-m-grijalva",
+  "url": "https://tracefour.com/congress/ral-m-grijalva"
+ },
+ {
+  "chamber": "house",
+  "district": "VA04",
+  "name": "A. Donald McEachin",
+  "slug": "aston-donald-mceachin",
+  "url": "https://tracefour.com/congress/aston-donald-mceachin"
+ },
+ {
+  "chamber": "house",
+  "district": "KY03",
+  "name": "John A. Yarmuth",
+  "slug": "john-yarmuth",
+  "url": "https://tracefour.com/congress/john-yarmuth"
+ },
+ {
+  "chamber": "house",
+  "district": "IN08",
+  "name": "Larry Bucshon",
+  "slug": "larry-bucshon",
+  "url": "https://tracefour.com/congress/larry-bucshon"
+ },
+ {
+  "chamber": "house",
+  "district": "NC11",
+  "name": "Madison Cawthorn",
+  "slug": "madison-cawthorn",
+  "url": "https://tracefour.com/congress/madison-cawthorn"
+ },
+ {
+  "chamber": "house",
+  "district": "CO04",
+  "name": "Ken Buck",
+  "slug": "kenneth-robert-buck",
+  "url": "https://tracefour.com/congress/kenneth-robert-buck"
+ },
+ {
+  "chamber": "senate",
+  "district": "WY",
+  "name": "Cynthia M. Lummis",
+  "slug": "cynthia-m-lummis",
+  "url": "https://tracefour.com/congress/cynthia-m-lummis"
+ },
+ {
+  "chamber": "house",
+  "district": "KS01",
+  "name": "Roger Marshall",
+  "slug": "roger-wayne-marshall",
+  "url": "https://tracefour.com/congress/roger-wayne-marshall"
+ },
+ {
+  "chamber": "house",
+  "district": "NJ07",
+  "name": "Tom Malinowski",
+  "slug": "tom-malinowski",
+  "url": "https://tracefour.com/congress/tom-malinowski"
+ },
+ {
+  "chamber": "house",
+  "district": "NJ06",
+  "name": "Frank Pallone, Jr.",
+  "slug": "frank-pallone",
+  "url": "https://tracefour.com/congress/frank-pallone"
+ },
+ {
+  "chamber": "house",
+  "district": "OK05",
+  "name": "Stephanie I. Bice",
+  "slug": "stephanie-i-bice",
+  "url": "https://tracefour.com/congress/stephanie-i-bice"
+ },
+ {
+  "chamber": "house",
+  "district": "NY26",
+  "name": "Brian Higgins",
+  "slug": "brian-higgins",
+  "url": "https://tracefour.com/congress/brian-higgins"
+ },
+ {
+  "chamber": "house",
+  "district": "IL17",
+  "name": "Cheri Bustos",
+  "slug": "cheri-bustos",
+  "url": "https://tracefour.com/congress/cheri-bustos"
+ },
+ {
+  "chamber": "house",
+  "district": "CA06",
+  "name": "Doris O. Matsui",
+  "slug": "doris-matsui",
+  "url": "https://tracefour.com/congress/doris-matsui"
+ },
+ {
+  "chamber": "house",
+  "district": "CA48",
+  "name": "Harley Rouda",
+  "slug": "harley-rouda",
+  "url": "https://tracefour.com/congress/harley-rouda"
+ },
+ {
+  "chamber": "senate",
+  "district": "GA",
+  "name": "David Perdue",
+  "slug": "david-alfred-perdue",
+  "url": "https://tracefour.com/congress/david-alfred-perdue"
+ },
+ {
+  "chamber": "house",
+  "district": "VA02",
+  "name": "Elaine G. Luria",
+  "slug": "elaine-luria",
+  "url": "https://tracefour.com/congress/elaine-luria"
+ },
+ {
+  "chamber": "house",
+  "district": "WI08",
+  "name": "Mike Gallagher",
+  "slug": "michael-gallagher",
+  "url": "https://tracefour.com/congress/michael-gallagher"
+ },
+ {
+  "chamber": "house",
+  "district": "IA01",
+  "name": "Ashley Hinson",
+  "slug": "ashley-hinson",
+  "url": "https://tracefour.com/congress/ashley-hinson"
+ },
+ {
+  "chamber": "house",
+  "district": "NY18",
+  "name": "Sean Patrick Maloney",
+  "slug": "sean-patrick-maloney",
+  "url": "https://tracefour.com/congress/sean-patrick-maloney"
+ },
+ {
+  "chamber": "house",
+  "district": "TX11",
+  "name": "K. Michael Conaway",
+  "slug": "k-michael-conaway",
+  "url": "https://tracefour.com/congress/k-michael-conaway"
+ },
+ {
+  "chamber": "house",
+  "district": "NC03",
+  "name": "Gregory F. Murphy",
+  "slug": "gregory-francis-murphy",
+  "url": "https://tracefour.com/congress/gregory-francis-murphy"
+ },
+ {
+  "chamber": "senate",
+  "district": "OK",
+  "name": "James M. Inhofe",
+  "slug": "james-mountain-inhofe",
+  "url": "https://tracefour.com/congress/james-mountain-inhofe"
+ },
+ {
+  "chamber": "house",
+  "district": "NC10",
+  "name": "Patrick T. McHenry",
+  "slug": "patrick-t-mchenry",
+  "url": "https://tracefour.com/congress/patrick-t-mchenry"
+ },
+ {
+  "chamber": "senate",
+  "district": "KS",
+  "name": "Pat Roberts",
+  "slug": "charles-patrick-roberts",
+  "url": "https://tracefour.com/congress/charles-patrick-roberts"
+ },
+ {
+  "chamber": "house",
+  "district": "TX24",
+  "name": "Kenny Marchant",
+  "slug": "kenny-marchant",
+  "url": "https://tracefour.com/congress/kenny-marchant"
+ },
+ {
+  "chamber": "house",
+  "district": "MT00",
+  "name": "Greg Gianforte",
+  "slug": "greg-gianforte",
+  "url": "https://tracefour.com/congress/greg-gianforte"
+ },
+ {
+  "chamber": "house",
+  "district": "NY25",
+  "name": "Joseph D. Morelle",
+  "slug": "joseph-morelle",
+  "url": "https://tracefour.com/congress/joseph-morelle"
+ },
+ {
+  "chamber": "senate",
+  "district": "LA",
+  "name": "Bill Cassidy",
+  "slug": "bill-cassidy",
+  "url": "https://tracefour.com/congress/bill-cassidy"
+ },
+ {
+  "chamber": "house",
+  "district": "CA53",
+  "name": "Susan A. Davis",
+  "slug": "susan-a-davis",
+  "url": "https://tracefour.com/congress/susan-a-davis"
+ },
+ {
+  "chamber": "house",
+  "district": "FL19",
+  "name": "Francis Rooney",
+  "slug": "francis-rooney",
+  "url": "https://tracefour.com/congress/francis-rooney"
+ },
+ {
+  "chamber": "house",
+  "district": "MN01",
+  "name": "Jim Hagedorn",
+  "slug": "jim-hagedorn",
+  "url": "https://tracefour.com/congress/jim-hagedorn"
+ },
+ {
+  "chamber": "house",
+  "district": "NC02",
+  "name": "George Holding",
+  "slug": "george-eb-holding",
+  "url": "https://tracefour.com/congress/george-eb-holding"
+ },
+ {
+  "chamber": "house",
+  "district": "IN01",
+  "name": "Peter J. Visclosky",
+  "slug": "peter-visclosky",
+  "url": "https://tracefour.com/congress/peter-visclosky"
+ },
+ {
+  "chamber": "senate",
+  "district": "GA",
+  "name": "Kelly Loeffler",
+  "slug": "kelly-loeffler",
+  "url": "https://tracefour.com/congress/kelly-loeffler"
+ },
+ {
+  "chamber": "house",
+  "district": "MA04",
+  "name": "Joseph P. Kennedy III",
+  "slug": "joseph-p-kennedy",
+  "url": "https://tracefour.com/congress/joseph-p-kennedy"
+ },
+ {
+  "chamber": "house",
+  "district": "CA52",
+  "name": "Scott H. Peters",
+  "slug": "scott-peters",
+  "url": "https://tracefour.com/congress/scott-peters"
+ },
+ {
+  "chamber": "senate",
+  "district": "VA",
+  "name": "Tim Kaine",
+  "slug": "timothy-michael-kaine",
+  "url": "https://tracefour.com/congress/timothy-michael-kaine"
+ },
+ {
+  "chamber": "house",
+  "district": "NY06",
+  "name": "Grace Meng",
+  "slug": "grace-meng",
+  "url": "https://tracefour.com/congress/grace-meng"
+ },
+ {
+  "chamber": "house",
+  "district": "MO01",
+  "name": "Wm. Lacy Clay",
+  "slug": "william-lacy-clay",
+  "url": "https://tracefour.com/congress/william-lacy-clay"
+ },
+ {
+  "chamber": "house",
+  "district": "FL27",
+  "name": "Donna E. Shalala",
+  "slug": "donna-shalala",
+  "url": "https://tracefour.com/congress/donna-shalala"
+ },
+ {
+  "chamber": "house",
+  "district": "IL16",
+  "name": "Adam Kinzinger",
+  "slug": "adam-kinzinger",
+  "url": "https://tracefour.com/congress/adam-kinzinger"
+ },
+ {
+  "chamber": "house",
+  "district": "KY04",
+  "name": "Thomas Massie",
+  "slug": "thomas-massie",
+  "url": "https://tracefour.com/congress/thomas-massie"
+ },
+ {
+  "chamber": "house",
+  "district": "TN01",
+  "name": "David P. Roe",
+  "slug": "david-p-roe",
+  "url": "https://tracefour.com/congress/david-p-roe"
+ },
+ {
+  "chamber": "house",
+  "district": "IN05",
+  "name": "Susan W. Brooks",
+  "slug": "susan-brooks",
+  "url": "https://tracefour.com/congress/susan-brooks"
+ },
+ {
+  "chamber": "house",
+  "district": "SC07",
+  "name": "Tom Rice",
+  "slug": "tom-rice",
+  "url": "https://tracefour.com/congress/tom-rice"
+ },
+ {
+  "chamber": "senate",
+  "district": "NV03",
+  "name": "Jacky Rosen",
+  "slug": "jacklyn-sheryl-rosen",
+  "url": "https://tracefour.com/congress/jacklyn-sheryl-rosen"
+ },
+ {
+  "chamber": "house",
+  "district": "TN02",
+  "name": "Tim Burchett",
+  "slug": "timothy-burchett",
+  "url": "https://tracefour.com/congress/timothy-burchett"
+ },
+ {
+  "chamber": "senate",
+  "district": "ND",
+  "name": "John Hoeven",
+  "slug": "john-hoeven",
+  "url": "https://tracefour.com/congress/john-hoeven"
+ },
+ {
+  "chamber": "house",
+  "district": "CT01",
+  "name": "John B. Larson",
+  "slug": "john-b-larson",
+  "url": "https://tracefour.com/congress/john-b-larson"
+ },
+ {
+  "chamber": "house",
+  "district": "FL01",
+  "name": "Matt Gaetz",
+  "slug": "matthew-l-gaetz",
+  "url": "https://tracefour.com/congress/matthew-l-gaetz"
+ },
+ {
+  "chamber": "senate",
+  "district": "LA",
+  "name": "John Kennedy",
+  "slug": "john-neely-kennedy",
+  "url": "https://tracefour.com/congress/john-neely-kennedy"
+ },
+ {
+  "chamber": "house",
+  "district": "TX17",
+  "name": "Bill Flores",
+  "slug": "bill-flores",
+  "url": "https://tracefour.com/congress/bill-flores"
+ },
+ {
+  "chamber": "house",
+  "district": "MI14",
+  "name": "Brenda L. Lawrence",
+  "slug": "brenda-l-lawrence",
+  "url": "https://tracefour.com/congress/brenda-l-lawrence"
+ },
+ {
+  "chamber": "house",
+  "district": "WI01",
+  "name": "Bryan Steil",
+  "slug": "bryan-steil",
+  "url": "https://tracefour.com/congress/bryan-steil"
+ },
+ {
+  "chamber": "senate",
+  "district": "DE",
+  "name": "Christopher A. Coons",
+  "slug": "christopher-a-coons",
+  "url": "https://tracefour.com/congress/christopher-a-coons"
+ },
+ {
+  "chamber": "senate",
+  "district": "NM",
+  "name": "Tom Udall",
+  "slug": "thomas-udall",
+  "url": "https://tracefour.com/congress/thomas-udall"
+ },
+ {
+  "chamber": "senate",
+  "district": "RI",
+  "name": "Jack Reed",
+  "slug": "john-f-reed",
+  "url": "https://tracefour.com/congress/john-f-reed"
+ },
+ {
+  "chamber": "house",
+  "district": "NY08",
+  "name": "Hakeem S. Jeffries",
+  "slug": "hakeem-jeffries",
+  "url": "https://tracefour.com/congress/hakeem-jeffries"
+ },
+ {
+  "chamber": "house",
+  "district": "PA12",
+  "name": "Keith J. Rothfus",
+  "slug": "keith-rothfus",
+  "url": "https://tracefour.com/congress/keith-rothfus"
+ },
+ {
+  "chamber": "house",
+  "district": "FL17",
+  "name": "Thomas J. Rooney",
+  "slug": "thomas-j-rooney",
+  "url": "https://tracefour.com/congress/thomas-j-rooney"
+ },
+ {
+  "chamber": "house",
+  "district": "NJ03",
+  "name": "Thomas MacArthur",
+  "slug": "thomas-charles-macarthur",
+  "url": "https://tracefour.com/congress/thomas-charles-macarthur"
+ },
+ {
+  "chamber": "house",
+  "district": "TX21",
+  "name": "Lamar Smith",
+  "slug": "lamar-seeligson-smith",
+  "url": "https://tracefour.com/congress/lamar-seeligson-smith"
+ },
+ {
+  "chamber": "house",
+  "district": "MI11",
+  "name": "David A. Trott",
+  "slug": "david-a-trott",
+  "url": "https://tracefour.com/congress/david-a-trott"
+ },
+ {
+  "chamber": "house",
+  "district": "IA01",
+  "name": "Rod Blum",
+  "slug": "rod-blum",
+  "url": "https://tracefour.com/congress/rod-blum"
+ },
+ {
+  "chamber": "house",
+  "district": "VA10",
+  "name": "Barbara Comstock",
+  "slug": "barbara-j-comstock",
+  "url": "https://tracefour.com/congress/barbara-j-comstock"
+ },
+ {
+  "chamber": "house",
+  "district": "NJ02",
+  "name": "Frank A. LoBiondo",
+  "slug": "frank-a-lobiondo",
+  "url": "https://tracefour.com/congress/frank-a-lobiondo"
+ },
+ {
+  "chamber": "house",
+  "district": "AL06",
+  "name": "Gary J. Palmer",
+  "slug": "gary-james-palmer",
+  "url": "https://tracefour.com/congress/gary-james-palmer"
+ },
+ {
+  "chamber": "house",
+  "district": "CA14",
+  "name": "Jackie Speier",
+  "slug": "karen-lorraine-jacqueline-speier",
+  "url": "https://tracefour.com/congress/karen-lorraine-jacqueline-speier"
+ },
+ {
+  "chamber": "house",
+  "district": "NC11",
+  "name": "Mark Meadows",
+  "slug": "mark-meadows",
+  "url": "https://tracefour.com/congress/mark-meadows"
+ },
+ {
+  "chamber": "house",
+  "district": "FL26",
+  "name": "Carlos Curbelo",
+  "slug": "carlos-curbelo",
+  "url": "https://tracefour.com/congress/carlos-curbelo"
+ },
+ {
+  "chamber": "house",
+  "district": "CA25",
+  "name": "Stephen Knight",
+  "slug": "steve-knight",
+  "url": "https://tracefour.com/congress/steve-knight"
+ },
+ {
+  "chamber": "senate",
+  "district": "PA",
+  "name": "Robert P. Casey, Jr.",
+  "slug": "robert-p-casey",
+  "url": "https://tracefour.com/congress/robert-p-casey"
+ },
+ {
+  "chamber": "house",
+  "district": "WI01",
+  "name": "Paul D. Ryan",
+  "slug": "paul-d-ryan",
+  "url": "https://tracefour.com/congress/paul-d-ryan"
+ },
+ {
+  "chamber": "house",
+  "district": "KS03",
+  "name": "Kevin Yoder",
+  "slug": "kevin-yoder",
+  "url": "https://tracefour.com/congress/kevin-yoder"
+ },
+ {
+  "chamber": "senate",
+  "district": "CO",
+  "name": "Michael F. Bennet",
+  "slug": "michael-f-bennet",
+  "url": "https://tracefour.com/congress/michael-f-bennet"
+ }
+]
