@@ -13,7 +13,7 @@ min_portfolio_usd: 1000000
 max_delay_gap: 0.05
 
 # Critère 4 : nombre minimal de trades (actions) sur 12 mois glissants.
-min_trades_12m: 10
+min_trades_12m: 5
 
 # Critère 5 : historique minimal disponible, en jours (le plus ancien trade connu doit dater d'au moins ça).
 # Évite de retenir un élu sur quelques semaines de données (historique tronqué par l'API).
