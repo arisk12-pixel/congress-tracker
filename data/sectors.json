@@ -74,6 +74,11 @@
   "name": null,
   "sic": null
  },
+ "ABBNY": {
+  "cik": 1091587,
+  "name": "ABB LTD",
+  "sic": 3613
+ },
  "ABBV": {
   "cik": 1551152,
   "name": "AbbVie Inc.",
@@ -93,6 +98,11 @@
   "cik": 1565025,
   "name": "AMBEV S.A.",
   "sic": 2080
+ },
+ "ABG": {
+  "cik": 1144980,
+  "name": "ASBURY AUTOMOTIVE GROUP INC",
+  "sic": 5500
  },
  "ABM": {
   "cik": 771497,
@@ -119,6 +129,11 @@
   "name": "Abacus Global Management, Inc.",
   "sic": 6282
  },
+ "ACAD": {
+  "cik": 1070494,
+  "name": "ACADIA PHARMACEUTICALS INC",
+  "sic": 2834
+ },
  "ACB": {
   "cik": 1683541,
   "name": "AURORA CANNABIS INC",
@@ -133,6 +148,16 @@
   "cik": 947484,
   "name": "ARCH CAPITAL GROUP LTD.",
   "sic": 6331
+ },
+ "ACGPF": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
+ "ACHC": {
+  "cik": 1520697,
+  "name": "Acadia Healthcare Company, Inc.",
+  "sic": 8093
  },
  "ACI": {
   "cik": 1646972,
@@ -168,6 +193,11 @@
   "cik": 1823529,
   "name": "Enact Holdings, Inc.",
   "sic": 6411
+ },
+ "ACXM": {
+  "cik": null,
+  "name": null,
+  "sic": null
  },
  "AD": {
   "cik": 821130,
@@ -224,7 +254,17 @@
   "name": "Autodesk, Inc.",
   "sic": 7372
  },
+ "ADUS": {
+  "cik": 1468328,
+  "name": "Addus HomeCare Corp",
+  "sic": 8082
+ },
  "ADYEY": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
+ "AE": {
   "cik": null,
   "name": null,
   "sic": null
@@ -293,6 +333,11 @@
   "cik": 1820953,
   "name": "Affirm Holdings, Inc.",
   "sic": 6141
+ },
+ "AFSI": {
+  "cik": null,
+  "name": null,
+  "sic": null
  },
  "AGAE": {
   "cik": null,
@@ -369,6 +414,16 @@
   "name": "AMERICAN INTERNATIONAL GROUP, INC.",
   "sic": 6331
  },
+ "AIMC": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
+ "AIO": {
+  "cik": 1778114,
+  "name": "Virtus Artificial Intelligence & Technology Opportunities Fund",
+  "sic": null
+ },
  "AIQUY": {
   "cik": null,
   "name": null,
@@ -419,6 +474,11 @@
   "name": "AKZO NOBEL NV",
   "sic": 2800
  },
+ "AL": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
  "ALB": {
   "cik": 915913,
   "name": "ALBEMARLE CORP",
@@ -458,6 +518,11 @@
   "cik": 1317685,
   "name": "Alliance Laundry Holdings Inc.",
   "sic": 3580
+ },
+ "ALIZY": {
+  "cik": null,
+  "name": null,
+  "sic": null
  },
  "ALK": {
   "cik": 766421,
@@ -539,6 +604,16 @@
   "name": "Ardagh Metal Packaging S.A.",
   "sic": 3411
  },
+ "AMBR": {
+  "cik": 1697818,
+  "name": "Amber International Holding Ltd",
+  "sic": 6199
+ },
+ "AMC": {
+  "cik": 1411579,
+  "name": "AMC ENTERTAINMENT HOLDINGS, INC.",
+  "sic": 7830
+ },
  "AMCR": {
   "cik": 1748790,
   "name": "Amcor plc",
@@ -589,6 +664,11 @@
   "name": "American Homes 4 Rent",
   "sic": 6798
  },
+ "AMJ": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
  "AMKBY": {
   "cik": null,
   "name": null,
@@ -629,10 +709,25 @@
   "name": null,
   "sic": null
  },
+ "AMSF": {
+  "cik": 1018979,
+  "name": "AMERISAFE INC",
+  "sic": 6331
+ },
  "AMT": {
   "cik": 1053507,
   "name": "AMERICAN TOWER CORP /MA/",
   "sic": 6798
+ },
+ "AMTM": {
+  "cik": 2011286,
+  "name": "Amentum Holdings, Inc.",
+  "sic": 7389
+ },
+ "AMTX": {
+  "cik": 738214,
+  "name": "AEMETIS, INC",
+  "sic": 2860
  },
  "AMWD": {
   "cik": null,
@@ -653,6 +748,11 @@
   "cik": 1018724,
   "name": "AMAZON COM INC",
   "sic": 5961
+ },
+ "AN": {
+  "cik": 350698,
+  "name": "AUTONATION, INC.",
+  "sic": 5500
  },
  "ANDE": {
   "cik": 821026,
@@ -699,6 +799,11 @@
   "name": null,
   "sic": null
  },
+ "ANY": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
  "ANYYY": {
   "cik": null,
   "name": null,
@@ -733,6 +838,11 @@
   "cik": 91142,
   "name": "SMITH A O CORP",
   "sic": 3630
+ },
+ "AOSL": {
+  "cik": 1387467,
+  "name": "ALPHA & OMEGA SEMICONDUCTOR Ltd",
+  "sic": 3674
  },
  "APA": {
   "cik": 1841666,
@@ -769,6 +879,11 @@
   "name": null,
   "sic": null
  },
+ "APNHY": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
  "APO": {
   "cik": 1858681,
   "name": "Apollo Global Management, Inc.",
@@ -778,6 +893,11 @@
   "cik": 1751008,
   "name": "AppLovin Corp",
   "sic": 7370
+ },
+ "APPAD": {
+  "cik": null,
+  "name": null,
+  "sic": null
  },
  "APPF": {
   "cik": 1433195,
@@ -819,6 +939,11 @@
   "name": "ANTERO RESOURCES Corp",
   "sic": 1311
  },
+ "ARCB": {
+  "cik": 894405,
+  "name": "ARCBEST CORP /TX/",
+  "sic": 4213
+ },
  "ARCC": {
   "cik": 1287750,
   "name": "ARES CAPITAL CORP",
@@ -855,6 +980,11 @@
   "sic": null
  },
  "ARKG": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
+ "ARKK": {
   "cik": null,
   "name": null,
   "sic": null
@@ -904,12 +1034,27 @@
   "name": null,
   "sic": null
  },
+ "ASB": {
+  "cik": 7789,
+  "name": "ASSOCIATED BANC-CORP",
+  "sic": 6022
+ },
+ "ASBC": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
  "ASC": {
   "cik": 1577437,
   "name": "Ardmore Shipping Corp",
   "sic": 4412
  },
  "ASGN": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
+ "ASHTY": {
   "cik": null,
   "name": null,
   "sic": null
@@ -923,6 +1068,16 @@
   "cik": 937966,
   "name": "ASML HOLDING NV",
   "sic": 3559
+ },
+ "ASMVY": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
+ "ASND": {
+  "cik": 1612042,
+  "name": "Ascendis Pharma A/S",
+  "sic": 2834
  },
  "ASO": {
   "cik": 1817358,
@@ -948,6 +1103,11 @@
   "cik": 1158838,
   "name": "ADVANTEST CORP",
   "sic": 3674
+ },
+ "ATH": {
+  "cik": null,
+  "name": null,
+  "sic": null
  },
  "ATHA": {
   "cik": null,
@@ -994,6 +1154,11 @@
   "name": null,
   "sic": null
  },
+ "AUY": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
  "AVAV": {
   "cik": 1368622,
   "name": "AeroVironment Inc",
@@ -1010,6 +1175,11 @@
   "sic": 3674
  },
  "AVLR": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
+ "AVNS": {
   "cik": null,
   "name": null,
   "sic": null
@@ -1064,6 +1234,11 @@
   "name": "Axogen, Inc.",
   "sic": 3845
  },
+ "AXHE": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
  "AXON": {
   "cik": 1069183,
   "name": "AXON ENTERPRISE, INC.",
@@ -1083,6 +1258,11 @@
   "cik": 1616862,
   "name": "Axalta Coating Systems Ltd.",
   "sic": 2851
+ },
+ "AXTE": {
+  "cik": null,
+  "name": null,
+  "sic": null
  },
  "AY": {
   "cik": null,
@@ -1169,6 +1349,16 @@
   "name": "Brookfield Asset Management Ltd.",
   "sic": 6282
  },
+ "BAMXY": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
+ "BAND": {
+  "cik": 1514416,
+  "name": "Bandwidth Inc.",
+  "sic": 7372
+ },
  "BASFY": {
   "cik": null,
   "name": null,
@@ -1194,10 +1384,20 @@
   "name": null,
   "sic": null
  },
+ "BAYZF": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
  "BBAI": {
   "cik": 1836981,
   "name": "BigBear.ai Holdings, Inc.",
   "sic": 7372
+ },
+ "BBH": {
+  "cik": null,
+  "name": null,
+  "sic": null
  },
  "BBIO": {
   "cik": 1743881,
@@ -1209,10 +1409,25 @@
   "name": null,
   "sic": null
  },
+ "BBSEY": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
+ "BBT": {
+  "cik": 1108134,
+  "name": "Beacon Financial Corp",
+  "sic": 6036
+ },
  "BBVA": {
   "cik": 842180,
   "name": "BANCO BILBAO VIZCAYA ARGENTARIA, S.A.",
   "sic": 6029
+ },
+ "BBWI": {
+  "cik": 701985,
+  "name": "Bath & Body Works, Inc.",
+  "sic": 5990
  },
  "BBY": {
   "cik": 764478,
@@ -1233,6 +1448,11 @@
   "cik": 718940,
   "name": "BCE INC",
   "sic": 4813
+ },
+ "BCEL": {
+  "cik": null,
+  "name": null,
+  "sic": null
  },
  "BCPC": {
   "cik": 9326,
@@ -1259,6 +1479,16 @@
   "name": null,
   "sic": null
  },
+ "BDORY": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
+ "BDVSY": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
  "BDX": {
   "cik": 10795,
   "name": "BECTON DICKINSON & CO",
@@ -1278,6 +1508,11 @@
   "cik": 1398805,
   "name": "Beam Global",
   "sic": 3690
+ },
+ "BEL": {
+  "cik": null,
+  "name": null,
+  "sic": null
  },
  "BELFB": {
   "cik": 729580,
@@ -1369,6 +1604,11 @@
   "name": "Baidu, Inc.",
   "sic": 7370
  },
+ "BIG": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
  "BIIB": {
   "cik": 875045,
   "name": "BIOGEN INC.",
@@ -1383,6 +1623,11 @@
   "cik": 12208,
   "name": "BIO-RAD LABORATORIES, INC.",
   "sic": 3826
+ },
+ "BIP": {
+  "cik": 2155396,
+  "name": "Brookfield Infrastructure Partners Inc.",
+  "sic": 4923
  },
  "BIPC": {
   "cik": 1788348,
@@ -1514,6 +1759,11 @@
   "name": "BITMINE IMMERSION TECHNOLOGIES, INC.",
   "sic": 6199
  },
+ "BMO": {
+  "cik": 927971,
+  "name": "BANK OF MONTREAL /CAN/",
+  "sic": 6029
+ },
  "BMRRY": {
   "cik": 1671235,
   "name": "B&M European Value Retail S.A./ADR",
@@ -1538,6 +1788,11 @@
   "cik": null,
   "name": null,
   "sic": null
+ },
+ "BNTX": {
+  "cik": 1776985,
+  "name": "BioNTech SE",
+  "sic": 2836
  },
  "BOA": {
   "cik": null,
@@ -1609,6 +1864,11 @@
   "name": null,
   "sic": null
  },
+ "BREW": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
  "BRK-A": {
   "cik": 1067983,
   "name": "BERKSHIRE HATHAWAY INC",
@@ -1624,12 +1884,22 @@
   "name": null,
   "sic": null
  },
+ "BRKL": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
  "BRKR": {
   "cik": 1109354,
   "name": "BRUKER CORP",
   "sic": 3826
  },
  "BRKS": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
+ "BRMK": {
   "cik": null,
   "name": null,
   "sic": null
@@ -1643,6 +1913,11 @@
   "cik": 1866581,
   "name": "Dutch Bros Inc.",
   "sic": 5810
+ },
+ "BRP": {
+  "cik": null,
+  "name": null,
+  "sic": null
  },
  "BRPR3": {
   "cik": null,
@@ -1713,6 +1988,11 @@
   "cik": 1668717,
   "name": "Anheuser-Busch InBev SA/NV",
   "sic": 2082
+ },
+ "BUI": {
+  "cik": 1528988,
+  "name": "BlackRock Utilities, Infrastructure & Power Opportunities Trust",
+  "sic": null
  },
  "BUNT": {
   "cik": null,
@@ -1959,22 +2239,47 @@
   "name": null,
   "sic": null
  },
+ "CCLD": {
+  "cik": 1582982,
+  "name": "CareCloud, Inc.",
+  "sic": 7372
+ },
  "CCOEY": {
   "cik": null,
   "name": null,
   "sic": null
+ },
+ "CCOI": {
+  "cik": 1158324,
+  "name": "COGENT COMMUNICATIONS HOLDINGS, INC.",
+  "sic": 4899
  },
  "CCS": {
   "cik": 1576940,
   "name": "Century Communities, Inc.",
   "sic": 1531
  },
+ "CCT": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
  "CDAY": {
   "cik": null,
   "name": null,
   "sic": null
  },
+ "CDE": {
+  "cik": 215466,
+  "name": "Coeur Mining, Inc.",
+  "sic": 1040
+ },
  "CDEV": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
+ "CDK": {
   "cik": null,
   "name": null,
   "sic": null
@@ -2038,6 +2343,16 @@
   "cik": 1341766,
   "name": "Celsius Holdings, Inc.",
   "sic": 2086
+ },
+ "CEMCF": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
+ "CENTA": {
+  "cik": 887733,
+  "name": "CENTRAL GARDEN & PET CO",
+  "sic": 5190
  },
  "CEQP": {
   "cik": null,
@@ -2124,6 +2439,11 @@
   "name": "CHEGG, INC",
   "sic": 8200
  },
+ "CHH": {
+  "cik": 1046311,
+  "name": "CHOICE HOTELS INTERNATIONAL INC /DE",
+  "sic": 7011
+ },
  "CHK": {
   "cik": null,
   "name": null,
@@ -2135,6 +2455,11 @@
   "sic": 7372
  },
  "CHL": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
+ "CHNG": {
   "cik": null,
   "name": null,
   "sic": null
@@ -2174,10 +2499,25 @@
   "name": "Cigna Group",
   "sic": 6324
  },
+ "CIBR": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
+ "CICHY": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
  "CIEN": {
   "cik": 936395,
   "name": "CIENA CORP",
   "sic": 3661
+ },
+ "CIG": {
+  "cik": 1157557,
+  "name": "ENERGY CO OF MINAS GERAIS",
+  "sic": 4911
  },
  "CIM": {
   "cik": 1409493,
@@ -2198,6 +2538,11 @@
   "cik": 21665,
   "name": "COLGATE PALMOLIVE CO",
   "sic": 2844
+ },
+ "CLB": {
+  "cik": 1958086,
+  "name": "Core Laboratories Inc. /DE/",
+  "sic": 1389
  },
  "CLF": {
   "cik": 764065,
@@ -2289,6 +2634,11 @@
   "name": null,
   "sic": null
  },
+ "CMPR": {
+  "cik": 1262976,
+  "name": "CIMPRESS plc",
+  "sic": 2750
+ },
  "CMS": {
   "cik": 811156,
   "name": "CMS ENERGY CORP",
@@ -2358,6 +2708,11 @@
   "cik": null,
   "name": null,
   "sic": null
+ },
+ "CNTY": {
+  "cik": 911147,
+  "name": "CENTURY CASINOS INC /CO/",
+  "sic": 7011
  },
  "COCO": {
   "cik": 1482981,
@@ -2484,6 +2839,11 @@
   "name": "Coupang, Inc.",
   "sic": 5961
  },
+ "CPRI": {
+  "cik": 1530721,
+  "name": "Capri Holdings Ltd",
+  "sic": 3100
+ },
  "CPRT": {
   "cik": 900075,
   "name": "COPART INC",
@@ -2519,6 +2879,11 @@
   "name": "Credo Technology Group Holding Ltd",
   "sic": 3674
  },
+ "CREE": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
  "CRGY": {
   "cik": 1866175,
   "name": "Crescent Energy Co",
@@ -2537,6 +2902,11 @@
  "CRM": {
   "cik": 1108524,
   "name": "Salesforce, Inc.",
+  "sic": 7372
+ },
+ "CRNC": {
+  "cik": 1768267,
+  "name": "Cerence Inc.",
   "sic": 7372
  },
  "CRNX": {
@@ -2568,6 +2938,11 @@
   "cik": 881787,
   "name": "CROSS TIMBERS ROYALTY TRUST",
   "sic": 6792
+ },
+ "CRUS": {
+  "cik": 772406,
+  "name": "CIRRUS LOGIC, INC.",
+  "sic": 3674
  },
  "CRWD": {
   "cik": 1535527,
@@ -2699,10 +3074,20 @@
   "name": "CubeSmart",
   "sic": 6798
  },
+ "CUK": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
  "CVCO": {
   "cik": 278166,
   "name": "CAVCO INDUSTRIES, INC.",
   "sic": 2451
+ },
+ "CVGW": {
+  "cik": null,
+  "name": null,
+  "sic": null
  },
  "CVLT": {
   "cik": 1169561,
@@ -2739,6 +3124,11 @@
   "name": null,
   "sic": null
  },
+ "CWH": {
+  "cik": 1669779,
+  "name": "Camping World Holdings, Inc.",
+  "sic": 5500
+ },
  "CWK": {
   "cik": 1628369,
   "name": "Cushman & Wakefield Ltd.",
@@ -2749,10 +3139,20 @@
   "name": "CASELLA WASTE SYSTEMS INC",
   "sic": 4953
  },
+ "CX": {
+  "cik": 1076378,
+  "name": "CEMEX SAB DE CV",
+  "sic": 3241
+ },
  "CXP": {
   "cik": null,
   "name": null,
   "sic": null
+ },
+ "CXT": {
+  "cik": 25445,
+  "name": "Crane NXT, Co.",
+  "sic": 3490
  },
  "CXW": {
   "cik": 1070985,
@@ -2793,6 +3193,11 @@
   "cik": 27904,
   "name": "DELTA AIR LINES, INC.",
   "sic": 4512
+ },
+ "DAN": {
+  "cik": 26780,
+  "name": "DANA Inc",
+  "sic": 3714
  },
  "DANOY": {
   "cik": null,
@@ -2864,10 +3269,25 @@
   "name": "DUCOMMUN INC /DE/",
   "sic": 3728
  },
+ "DCP": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
  "DD": {
   "cik": 1666700,
   "name": "DuPont de Nemours, Inc.",
   "sic": 2821
+ },
+ "DDAIF": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
+ "DDD": {
+  "cik": 910638,
+  "name": "3D SYSTEMS CORP",
+  "sic": 7372
  },
  "DDOG": {
   "cik": 1561550,
@@ -3044,6 +3464,11 @@
   "name": null,
   "sic": null
  },
+ "DNHBY": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
  "DNKEY": {
   "cik": null,
   "name": null,
@@ -3058,6 +3483,11 @@
   "cik": null,
   "name": null,
   "sic": null
+ },
+ "DNOW": {
+  "cik": 1599617,
+  "name": "DNOW Inc.",
+  "sic": 3533
  },
  "DNPLY": {
   "cik": null,
@@ -3174,6 +3604,11 @@
   "name": null,
   "sic": null
  },
+ "DSEY": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
  "DSGX": {
   "cik": 1050140,
   "name": "DESCARTES SYSTEMS GROUP INC",
@@ -3229,12 +3664,22 @@
   "name": null,
   "sic": null
  },
+ "DUSA": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
  "DVA": {
   "cik": 927066,
   "name": "DAVITA INC.",
   "sic": 8090
  },
  "DVFAX": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
+ "DVMT": {
   "cik": null,
   "name": null,
   "sic": null
@@ -3274,6 +3719,11 @@
   "name": "DYCOM INDUSTRIES INC",
   "sic": 1623
  },
+ "E": {
+  "cik": 1002242,
+  "name": "ENI SPA",
+  "sic": 1311
+ },
  "EA": {
   "cik": null,
   "name": null,
@@ -3284,6 +3734,11 @@
   "name": null,
   "sic": null
  },
+ "EAT": {
+  "cik": 703351,
+  "name": "BRINKER INTERNATIONAL, INC",
+  "sic": 5812
+ },
  "EBAY": {
   "cik": 1065088,
   "name": "EBAY INC",
@@ -3293,6 +3748,16 @@
   "cik": null,
   "name": null,
   "sic": null
+ },
+ "EBS": {
+  "cik": 1367644,
+  "name": "Emergent BioSolutions Inc.",
+  "sic": 2834
+ },
+ "EC": {
+  "cik": 1444406,
+  "name": "ECOPETROL S.A.",
+  "sic": 1311
  },
  "ECL": {
   "cik": 31462,
@@ -3339,20 +3804,45 @@
   "name": "Ellington Financial Inc.",
   "sic": 6500
  },
+ "EFG": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
  "EFX": {
   "cik": 33185,
   "name": "EQUIFAX INC",
   "sic": 7320
+ },
+ "EGBN": {
+  "cik": 1050441,
+  "name": "EAGLE BANCORP INC",
+  "sic": 6022
  },
  "EGHT": {
   "cik": 1023731,
   "name": "8X8 INC /DE/",
   "sic": 7374
  },
+ "EGIEY": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
+ "EGP": {
+  "cik": 49600,
+  "name": "EASTGROUP PROPERTIES INC",
+  "sic": 6798
+ },
  "EGY": {
   "cik": 894627,
   "name": "VAALCO ENERGY INC /DE/",
   "sic": 1311
+ },
+ "EHC": {
+  "cik": 785161,
+  "name": "Encompass Health Corp",
+  "sic": 8060
  },
  "EIPI": {
   "cik": null,
@@ -3363,6 +3853,11 @@
   "cik": 827052,
   "name": "EDISON INTERNATIONAL",
   "sic": 4911
+ },
+ "EJPRY": {
+  "cik": null,
+  "name": null,
+  "sic": null
  },
  "EL": {
   "cik": 1001250,
@@ -3378,6 +3873,11 @@
   "cik": 1600033,
   "name": "e.l.f. Beauty, Inc.",
   "sic": 2844
+ },
+ "ELLI": {
+  "cik": null,
+  "name": null,
+  "sic": null
  },
  "ELS": {
   "cik": 895417,
@@ -3454,6 +3954,11 @@
   "name": null,
   "sic": null
  },
+ "ENGQF": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
  "ENLAY": {
   "cik": null,
   "name": null,
@@ -3473,6 +3978,11 @@
   "cik": 1463101,
   "name": "Enphase Energy, Inc.",
   "sic": 3674
+ },
+ "ENR": {
+  "cik": 1632790,
+  "name": "ENERGIZER HOLDINGS, INC.",
+  "sic": 3690
  },
  "ENS": {
   "cik": 1289308,
@@ -3533,6 +4043,11 @@
   "cik": 1728951,
   "name": "ESSENTIAL PROPERTIES REALTY TRUST, INC.",
   "sic": 6798
+ },
+ "EQGP": {
+  "cik": null,
+  "name": null,
+  "sic": null
  },
  "EQH": {
   "cik": 1333986,
@@ -3674,6 +4189,11 @@
   "name": null,
   "sic": null
  },
+ "ETV": {
+  "cik": 1322436,
+  "name": "Eaton Vance Tax-Managed Buy-Write Opportunities Fund",
+  "sic": null
+ },
  "ETY": {
   "cik": 1340736,
   "name": "Eaton Vance Tax-Managed Diversified Equity Income Fund",
@@ -3694,6 +4214,11 @@
   "name": null,
   "sic": null
  },
+ "EVH": {
+  "cik": 1628908,
+  "name": "Evolent Health, Inc.",
+  "sic": 8741
+ },
  "EVOP": {
   "cik": null,
   "name": null,
@@ -3704,6 +4229,11 @@
   "name": "Evergy, Inc.",
   "sic": 4931
  },
+ "EVV": {
+  "cik": 1222922,
+  "name": "Eaton Vance Ltd Duration Income Fund",
+  "sic": null
+ },
  "EVVTY": {
   "cik": null,
   "name": null,
@@ -3713,6 +4243,11 @@
   "cik": 1099800,
   "name": "Edwards Lifesciences Corp",
   "sic": 3842
+ },
+ "EWBC": {
+  "cik": 1069157,
+  "name": "EAST WEST BANCORP INC",
+  "sic": 6022
  },
  "EXAS": {
   "cik": null,
@@ -3829,6 +4364,11 @@
   "name": "FB Financial Corp",
   "sic": 6022
  },
+ "FBSI": {
+  "cik": 912967,
+  "name": "FIRST BANCSHARES INC /MO/",
+  "sic": 6036
+ },
  "FCEL": {
   "cik": 886128,
   "name": "FUELCELL ENERGY INC",
@@ -3914,6 +4454,16 @@
   "name": null,
   "sic": null
  },
+ "FFG": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
+ "FFIN": {
+  "cik": 36029,
+  "name": "FIRST FINANCIAL BANKSHARES INC",
+  "sic": 6022
+ },
  "FFIV": {
   "cik": 1048695,
   "name": "F5, INC.",
@@ -3923,6 +4473,11 @@
   "cik": 36377,
   "name": "FIRST HAWAIIAN, INC.",
   "sic": 6022
+ },
+ "FHLC": {
+  "cik": null,
+  "name": null,
+  "sic": null
  },
  "FHN": {
   "cik": 36966,
@@ -3939,6 +4494,11 @@
   "name": null,
   "sic": null
  },
+ "FIBK": {
+  "cik": 860413,
+  "name": "FIRST INTERSTATE BANCSYSTEM INC",
+  "sic": 6022
+ },
  "FICO": {
   "cik": 814547,
   "name": "FAIR ISAAC CORP",
@@ -3949,6 +4509,11 @@
   "name": "Figma, Inc.",
   "sic": 7372
  },
+ "FINMY": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
  "FIP": {
   "cik": 1899883,
   "name": "FTAI Infrastructure Inc.",
@@ -3958,6 +4523,11 @@
   "cik": 1136893,
   "name": "Fidelity National Information Services, Inc.",
   "sic": 7389
+ },
+ "FISI": {
+  "cik": 862831,
+  "name": "FINANCIAL INSTITUTIONS INC",
+  "sic": 6021
  },
  "FISV": {
   "cik": 798354,
@@ -3984,6 +4554,11 @@
   "name": "COMFORT SYSTEMS USA INC",
   "sic": 1731
  },
+ "FIXD": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
  "FJTSY": {
   "cik": null,
   "name": null,
@@ -3995,6 +4570,11 @@
   "sic": 3672
  },
  "FLGB": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
+ "FLIR": {
   "cik": null,
   "name": null,
   "sic": null
@@ -4069,6 +4649,11 @@
   "name": "Fabrinet",
   "sic": 3661
  },
+ "FNA": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
  "FNB": {
   "cik": 37808,
   "name": "FNB CORP/PA/",
@@ -4083,6 +4668,11 @@
   "cik": null,
   "name": null,
   "sic": null
+ },
+ "FNMA": {
+  "cik": 310522,
+  "name": "FEDERAL NATIONAL MORTGAGE ASSOCIATION FANNIE MAE",
+  "sic": 6111
  },
  "FNV": {
   "cik": 1456346,
@@ -4104,6 +4694,11 @@
   "name": "Fox Corp",
   "sic": 4833
  },
+ "FOXF": {
+  "cik": 1424929,
+  "name": "FOX FACTORY HOLDING CORP",
+  "sic": 3751
+ },
  "FPE": {
   "cik": null,
   "name": null,
@@ -4120,6 +4715,11 @@
   "sic": 6798
  },
  "FQAL": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
+ "FQVLF": {
   "cik": null,
   "name": null,
   "sic": null
@@ -4194,6 +4794,11 @@
   "name": "FirstService Corp",
   "sic": 6500
  },
+ "FTA": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
  "FTAI": {
   "cik": 1590364,
   "name": "FTAI Aviation Ltd.",
@@ -4223,6 +4828,11 @@
   "cik": 1659166,
   "name": "Fortive Corp",
   "sic": 3823
+ },
+ "FUJHY": {
+  "cik": null,
+  "name": null,
+  "sic": null
  },
  "FUJIY": {
   "cik": null,
@@ -4294,10 +4904,30 @@
   "name": null,
   "sic": null
  },
+ "GBOOY": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
  "GBT": {
   "cik": null,
   "name": null,
   "sic": null
+ },
+ "GBX": {
+  "cik": 923120,
+  "name": "GREENBRIER COMPANIES INC",
+  "sic": 3743
+ },
+ "GCGMF": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
+ "GCO": {
+  "cik": 18498,
+  "name": "GENESCO INC",
+  "sic": 5661
  },
  "GD": {
   "cik": 40533,
@@ -4308,6 +4938,11 @@
   "cik": 1609711,
   "name": "GoDaddy Inc.",
   "sic": 7373
+ },
+ "GDEN": {
+  "cik": null,
+  "name": null,
+  "sic": null
  },
  "GDRX": {
   "cik": 1809519,
@@ -4484,6 +5119,11 @@
   "name": null,
   "sic": null
  },
+ "GNKOQ": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
  "GNPX": {
   "cik": 1595248,
   "name": "Genprex, Inc.",
@@ -4494,6 +5134,16 @@
   "name": "GENERAC HOLDINGS INC.",
   "sic": 3621
  },
+ "GO": {
+  "cik": 1771515,
+  "name": "Grocery Outlet Holding Corp.",
+  "sic": 5411
+ },
+ "GOFPY": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
  "GOGL": {
   "cik": null,
   "name": null,
@@ -4503,6 +5153,11 @@
   "cik": 1591588,
   "name": "Gold.com, Inc.",
   "sic": 5094
+ },
+ "GOLF": {
+  "cik": 1672013,
+  "name": "Acushnet Holdings Corp.",
+  "sic": 3949
  },
  "GOOG": {
   "cik": 1652044,
@@ -4549,6 +5204,16 @@
   "name": null,
   "sic": null
  },
+ "GPT": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
+ "GRFS": {
+  "cik": 1438569,
+  "name": "Grifols SA",
+  "sic": 2834
+ },
  "GRMN": {
   "cik": 1121788,
   "name": "GARMIN LTD",
@@ -4584,6 +5249,11 @@
   "name": null,
   "sic": null
  },
+ "GSS": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
  "GT": {
   "cik": 42582,
   "name": "GOODYEAR TIRE & RUBBER CO /OH/",
@@ -4604,10 +5274,20 @@
   "name": null,
   "sic": null
  },
+ "GTN": {
+  "cik": 43196,
+  "name": "GRAY MEDIA, INC",
+  "sic": 4833
+ },
  "GTY": {
   "cik": 1052752,
   "name": "GETTY REALTY CORP /MD/",
   "sic": 6500
+ },
+ "GVA": {
+  "cik": 861459,
+  "name": "GRANITE CONSTRUCTION INC",
+  "sic": 1600
  },
  "GVDNY": {
   "cik": null,
@@ -4643,6 +5323,16 @@
   "cik": null,
   "name": null,
   "sic": null
+ },
+ "HAE": {
+  "cik": 313143,
+  "name": "HAEMONETICS CORP",
+  "sic": 3841
+ },
+ "HAIN": {
+  "cik": 910406,
+  "name": "HAIN CELESTIAL GROUP INC",
+  "sic": 2000
  },
  "HAL": {
   "cik": 45012,
@@ -4699,6 +5389,11 @@
   "name": null,
   "sic": null
  },
+ "HCRB": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
  "HCSG": {
   "cik": 731012,
   "name": "HEALTHCARE SERVICES GROUP INC",
@@ -4729,6 +5424,11 @@
   "name": "HAWAIIAN ELECTRIC INDUSTRIES INC",
   "sic": 4911
  },
+ "HEGIY": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
  "HEI": {
   "cik": 46619,
   "name": "HEICO CORP",
@@ -4743,6 +5443,11 @@
   "cik": null,
   "name": null,
   "sic": null
+ },
+ "HELE": {
+  "cik": 916789,
+  "name": "HELEN OF TROY LTD",
+  "sic": 3634
  },
  "HENOY": {
   "cik": null,
@@ -4784,6 +5489,11 @@
   "name": "HUNTINGTON INGALLS INDUSTRIES, INC.",
   "sic": 3730
  },
+ "HIMX": {
+  "cik": 1342338,
+  "name": "Himax Technologies, Inc.",
+  "sic": 3674
+ },
  "HIPO": {
   "cik": 1828105,
   "name": "Hippo Holdings Inc.",
@@ -4809,10 +5519,20 @@
   "name": "HECLA MINING CO/DE/",
   "sic": 1400
  },
+ "HLDCY": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
  "HLI": {
   "cik": 1302215,
   "name": "HOULIHAN LOKEY, INC.",
   "sic": 6282
+ },
+ "HLMN": {
+  "cik": 1822492,
+  "name": "Hillman Solutions Corp.",
+  "sic": 3420
  },
  "HLN": {
   "cik": 1900304,
@@ -4859,6 +5579,11 @@
   "name": null,
   "sic": null
  },
+ "HNST": {
+  "cik": 1530979,
+  "name": "Honest Company, Inc.",
+  "sic": 5961
+ },
  "HOCPY": {
   "cik": null,
   "name": null,
@@ -4899,6 +5624,11 @@
   "name": "Robinhood Markets, Inc.",
   "sic": 6211
  },
+ "HOPE": {
+  "cik": 1128361,
+  "name": "HOPE BANCORP INC",
+  "sic": 6021
+ },
  "HP": {
   "cik": 46765,
   "name": "Helmerich & Payne, Inc.",
@@ -4934,6 +5664,11 @@
   "name": "H&R BLOCK INC",
   "sic": 7200
  },
+ "HRC": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
  "HRI": {
   "cik": 1364479,
   "name": "HERC HOLDINGS INC",
@@ -4948,6 +5683,11 @@
   "cik": null,
   "name": null,
   "sic": null
+ },
+ "HRTX": {
+  "cik": 818033,
+  "name": "HERON THERAPEUTICS, INC. /DE/",
+  "sic": 2834
  },
  "HSAC": {
   "cik": null,
@@ -4964,6 +5704,11 @@
   "name": "HENRY SCHEIN INC",
   "sic": 5047
  },
+ "HSNGY": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
  "HSQVY": {
   "cik": null,
   "name": null,
@@ -4979,6 +5724,11 @@
   "name": "HERSHEY CO",
   "sic": 2060
  },
+ "HTA": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
  "HTGC": {
   "cik": 1280784,
   "name": "Hercules Capital, Inc.",
@@ -4993,6 +5743,16 @@
   "cik": 1657853,
   "name": "HERTZ GLOBAL HOLDINGS, INC",
   "sic": 7510
+ },
+ "HTZWW": {
+  "cik": 1657853,
+  "name": "HERTZ GLOBAL HOLDINGS, INC",
+  "sic": 7510
+ },
+ "HUB.A": {
+  "cik": null,
+  "name": null,
+  "sic": null
  },
  "HUBB": {
   "cik": 48898,
@@ -5023,6 +5783,11 @@
   "cik": 1498382,
   "name": "TuHURA Biosciences, Inc./NV",
   "sic": 2834
+ },
+ "HURC": {
+  "cik": 315374,
+  "name": "HURCO COMPANIES INC",
+  "sic": 3823
  },
  "HURN": {
   "cik": 1289848,
@@ -5069,6 +5834,16 @@
   "name": "Bright Horizon Energy Corp",
   "sic": 4911
  },
+ "HZNP": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
+ "IAA": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
  "IAC": {
   "cik": null,
   "name": null,
@@ -5078,6 +5853,16 @@
   "cik": 1203464,
   "name": "IAMGOLD CORP",
   "sic": 1040
+ },
+ "IART": {
+  "cik": 917520,
+  "name": "INTEGRA LIFESCIENCES HOLDINGS CORP",
+  "sic": 3841
+ },
+ "IAU": {
+  "cik": 1278680,
+  "name": "ISHARES GOLD TRUST",
+  "sic": 6221
  },
  "IBDO": {
   "cik": null,
@@ -5119,6 +5904,11 @@
   "name": "Intercontinental Exchange, Inc.",
   "sic": 6200
  },
+ "ICFI": {
+  "cik": 1362004,
+  "name": "ICF International, Inc.",
+  "sic": 8742
+ },
  "ICHR": {
   "cik": 1652535,
   "name": "ICHOR HOLDINGS, LTD.",
@@ -5145,6 +5935,11 @@
   "sic": 4911
  },
  "IDEXY": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
+ "IDTI": {
   "cik": null,
   "name": null,
   "sic": null
@@ -5324,10 +6119,25 @@
   "name": "Summit Hotel Properties, Inc.",
   "sic": 6798
  },
+ "INO": {
+  "cik": 1055726,
+  "name": "INOVIO PHARMACEUTICALS, INC.",
+  "sic": 2834
+ },
  "INOD": {
   "cik": 903651,
   "name": "INNODATA INC",
   "sic": 7374
+ },
+ "INOV": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
+ "INPAP": {
+  "cik": 51434,
+  "name": "INTERNATIONAL PAPER CO /NEW/",
+  "sic": 2621
  },
  "INSM": {
   "cik": 1104506,
@@ -5349,6 +6159,11 @@
   "name": null,
   "sic": null
  },
+ "INTA": {
+  "cik": 1565687,
+  "name": "Intapp, Inc.",
+  "sic": 7372
+ },
  "INTC": {
   "cik": 50863,
   "name": "INTEL CORP",
@@ -5363,6 +6178,11 @@
   "cik": 896878,
   "name": "INTUIT INC.",
   "sic": 7372
+ },
+ "INVA": {
+  "cik": 1080014,
+  "name": "Innoviva, Inc.",
+  "sic": 2834
  },
  "INVH": {
   "cik": 1687229,
@@ -5403,6 +6223,11 @@
   "cik": 1507957,
   "name": "Ideal Power Inc.",
   "sic": 3674
+ },
+ "IPXHY": {
+  "cik": null,
+  "name": null,
+  "sic": null
  },
  "IQV": {
   "cik": 1478242,
@@ -5479,6 +6304,11 @@
   "name": null,
   "sic": null
  },
+ "ITIP": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
  "ITT": {
   "cik": 216228,
   "name": "ITT INC.",
@@ -5534,6 +6364,11 @@
   "name": "ORIX CORP",
   "sic": 6159
  },
+ "IXNZF": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
  "IXP": {
   "cik": null,
   "name": null,
@@ -5584,6 +6419,11 @@
   "name": "Janus International Group, Inc.",
   "sic": 3442
  },
+ "JBL": {
+  "cik": 898293,
+  "name": "JABIL INC",
+  "sic": 3672
+ },
  "JBT": {
   "cik": null,
   "name": null,
@@ -5623,6 +6463,16 @@
   "cik": 1737339,
   "name": "Aurora Mobile Ltd",
   "sic": 7370
+ },
+ "JGCCF": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
+ "JGCCY": {
+  "cik": null,
+  "name": null,
+  "sic": null
  },
  "JHX": {
   "cik": 1159152,
@@ -5664,6 +6514,11 @@
   "name": null,
   "sic": null
  },
+ "JOE": {
+  "cik": 745308,
+  "name": "ST JOE Co",
+  "sic": 6552
+ },
  "JPM": {
   "cik": 19617,
   "name": "JPMORGAN CHASE & CO",
@@ -5704,6 +6559,11 @@
   "name": null,
   "sic": null
  },
+ "KB": {
+  "cik": 1445930,
+  "name": "KB Financial Group Inc.",
+  "sic": 6029
+ },
  "KBCSY": {
   "cik": null,
   "name": null,
@@ -5713,6 +6573,11 @@
   "cik": 795266,
   "name": "KB HOME",
   "sic": 1531
+ },
+ "KCDMY": {
+  "cik": null,
+  "name": null,
+  "sic": null
  },
  "KD": {
   "cik": 1867072,
@@ -5814,6 +6679,11 @@
   "name": "KEMPER Corp",
   "sic": 6331
  },
+ "KMT": {
+  "cik": 55242,
+  "name": "KENNAMETAL INC",
+  "sic": 3541
+ },
  "KMTUY": {
   "cik": null,
   "name": null,
@@ -5869,6 +6739,11 @@
   "name": null,
   "sic": null
  },
+ "KPELY": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
  "KPLT": {
   "cik": 1785424,
   "name": "Katapult Holdings, Inc.",
@@ -5888,6 +6763,11 @@
   "cik": 1025996,
   "name": "KILROY REALTY CORP",
   "sic": 6798
+ },
+ "KRE": {
+  "cik": null,
+  "name": null,
+  "sic": null
  },
  "KRG": {
   "cik": 1286043,
@@ -5923,6 +6803,11 @@
   "cik": null,
   "name": null,
   "sic": null
+ },
+ "KT": {
+  "cik": 892450,
+  "name": "KT CORP",
+  "sic": 4813
  },
  "KTB": {
   "cik": 1760965,
@@ -5979,6 +6864,11 @@
   "name": null,
   "sic": null
  },
+ "LB": {
+  "cik": 1995807,
+  "name": "LandBridge Corp",
+  "sic": 6792
+ },
  "LBRDA": {
   "cik": null,
   "name": null,
@@ -5988,6 +6878,11 @@
   "cik": null,
   "name": null,
   "sic": null
+ },
+ "LBTYA": {
+  "cik": 1570585,
+  "name": "Liberty Global Ltd.",
+  "sic": 4841
  },
  "LBTYK": {
   "cik": 1570585,
@@ -6050,6 +6945,11 @@
   "sic": null
  },
  "LEN": {
+  "cik": 920760,
+  "name": "LENNAR CORP /NEW/",
+  "sic": 1520
+ },
+ "LEN-B": {
   "cik": 920760,
   "name": "LENNAR CORP /NEW/",
   "sic": 1520
@@ -6154,6 +7054,11 @@
   "name": "Lloyds Banking Group plc",
   "sic": 6029
  },
+ "LLL": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
  "LLY": {
   "cik": 59478,
   "name": "ELI LILLY & Co",
@@ -6199,6 +7104,11 @@
   "name": "Cheniere Energy, Inc.",
   "sic": 4924
  },
+ "LNN": {
+  "cik": 836157,
+  "name": "LINDSAY CORP",
+  "sic": 3523
+ },
  "LNSTY": {
   "cik": null,
   "name": null,
@@ -6208,6 +7118,11 @@
   "cik": 352541,
   "name": "ALLIANT ENERGY CORP",
   "sic": 4931
+ },
+ "LNVGY": {
+  "cik": null,
+  "name": null,
+  "sic": null
  },
  "LOGI": {
   "cik": 1032975,
@@ -6229,6 +7144,11 @@
   "name": "LPL Financial Holdings Inc.",
   "sic": 6200
  },
+ "LPT": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
  "LPX": {
   "cik": 60519,
   "name": "LOUISIANA-PACIFIC CORP",
@@ -6249,6 +7169,11 @@
   "name": "Stride, Inc.",
   "sic": 8200
  },
+ "LRNZ": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
  "LSCC": {
   "cik": 855658,
   "name": "LATTICE SEMICONDUCTOR CORP",
@@ -6267,6 +7192,16 @@
  "LSXMK": {
   "cik": null,
   "name": null,
+  "sic": null
+ },
+ "LTC": {
+  "cik": 887905,
+  "name": "LTC PROPERTIES INC",
+  "sic": 6798
+ },
+ "LTGHY": {
+  "cik": 1569963,
+  "name": "Life Healthcare Group Holdings Limited/ADR",
   "sic": null
  },
  "LTH": {
@@ -6374,6 +7309,11 @@
   "name": "ManpowerGroup Inc.",
   "sic": 7363
  },
+ "MANH": {
+  "cik": 1056696,
+  "name": "MANHATTAN ASSOCIATES INC",
+  "sic": 7372
+ },
  "MANT": {
   "cik": null,
   "name": null,
@@ -6424,6 +7364,11 @@
   "name": null,
   "sic": null
  },
+ "MC": {
+  "cik": 1596967,
+  "name": "Moelis & Co",
+  "sic": 6282
+ },
  "MCD": {
   "cik": 63908,
   "name": "MCDONALDS CORP",
@@ -6443,6 +7388,16 @@
   "cik": 1059556,
   "name": "MOODYS CORP /DE/",
   "sic": 7320
+ },
+ "MCS": {
+  "cik": 62234,
+  "name": "MARCUS CORP",
+  "sic": 7830
+ },
+ "MD": {
+  "cik": 893949,
+  "name": "Pediatrix Medical Group, Inc.",
+  "sic": 8060
  },
  "MDB": {
   "cik": 1441816,
@@ -6559,6 +7514,11 @@
   "name": "Magnolia Oil & Gas Corp",
   "sic": 1311
  },
+ "MGYOY": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
  "MHGVY": {
   "cik": null,
   "name": null,
@@ -6568,6 +7528,11 @@
   "cik": null,
   "name": null,
   "sic": null
+ },
+ "MICC": {
+  "cik": 2071668,
+  "name": "Magnum Ice Cream Co N.V.",
+  "sic": 2024
  },
  "MICRD": {
   "cik": null,
@@ -6600,6 +7565,16 @@
   "sic": 3577
  },
  "MITSY": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
+ "MJDLF": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
+ "MJNA": {
   "cik": null,
   "name": null,
   "sic": null
@@ -6644,6 +7619,11 @@
   "name": "MARTIN MARIETTA MATERIALS INC",
   "sic": 1400
  },
+ "MLYNF": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
  "MMC": {
   "cik": null,
   "name": null,
@@ -6660,6 +7640,16 @@
   "sic": 3841
  },
  "MMP": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
+ "MMSI": {
+  "cik": 856982,
+  "name": "MERIT MEDICAL SYSTEMS INC",
+  "sic": 3841
+ },
+ "MN": {
   "cik": null,
   "name": null,
   "sic": null
@@ -6694,6 +7684,11 @@
   "name": "MOLINA HEALTHCARE, INC.",
   "sic": 6324
  },
+ "MONOY": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
  "MORN": {
   "cik": 1289419,
   "name": "Morningstar, Inc.",
@@ -6713,6 +7708,11 @@
   "cik": 1510295,
   "name": "Marathon Petroleum Corp",
   "sic": 2911
+ },
+ "MPLN": {
+  "cik": null,
+  "name": null,
+  "sic": null
  },
  "MPLX": {
   "cik": 1552000,
@@ -6804,6 +7804,11 @@
   "name": "MESABI TRUST",
   "sic": 6795
  },
+ "MSBHY": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
  "MSCI": {
   "cik": 1408198,
   "name": "MSCI Inc.",
@@ -6864,6 +7869,11 @@
   "name": "M&T BANK CORP",
   "sic": 6022
  },
+ "MTBC": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
  "MTCH": {
   "cik": 891103,
   "name": "Match Group, Inc.",
@@ -6873,6 +7883,11 @@
   "cik": 1037646,
   "name": "METTLER TOLEDO INTERNATIONAL INC/",
   "sic": 3826
+ },
+ "MTH": {
+  "cik": 833079,
+  "name": "Meritage Homes CORP",
+  "sic": 1531
  },
  "MTHRY": {
   "cik": null,
@@ -6949,7 +7964,17 @@
   "name": null,
   "sic": null
  },
+ "MZOR": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
  "NABZY": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
+ "NATI": {
   "cik": null,
   "name": null,
   "sic": null
@@ -6979,6 +8004,11 @@
   "name": "Norwegian Cruise Line Holdings Ltd.",
   "sic": 4400
  },
+ "NCMGF": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
  "NCMGY": {
   "cik": null,
   "name": null,
@@ -6988,6 +8018,11 @@
   "cik": 1120193,
   "name": "NASDAQ, INC.",
   "sic": 6200
+ },
+ "NDBKY": {
+  "cik": null,
+  "name": null,
+  "sic": null
  },
  "NDEKY": {
   "cik": null,
@@ -7089,6 +8124,11 @@
   "name": null,
   "sic": null
  },
+ "NGLS": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
  "NHI": {
   "cik": 877860,
   "name": "NATIONAL HEALTH INVESTORS INC",
@@ -7149,6 +8189,11 @@
   "name": null,
   "sic": null
  },
+ "NNGPF": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
  "NNGRY": {
   "cik": null,
   "name": null,
@@ -7193,6 +8238,11 @@
   "cik": 1373715,
   "name": "ServiceNow, Inc.",
   "sic": 7372
+ },
+ "NPSNY": {
+  "cik": null,
+  "name": null,
+  "sic": null
  },
  "NRDBY": {
   "cik": null,
@@ -7314,6 +8364,11 @@
   "name": "NIPPON TELEGRAPH & TELEPHONE CORP",
   "sic": 4813
  },
+ "NTXFY": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
  "NU": {
   "cik": 1691493,
   "name": "Nu Holdings Ltd.",
@@ -7328,6 +8383,11 @@
   "cik": 73309,
   "name": "NUCOR CORP",
   "sic": 3312
+ },
+ "NUVA": {
+  "cik": null,
+  "name": null,
+  "sic": null
  },
  "NVAX": {
   "cik": 1000694,
@@ -7368,6 +8428,11 @@
   "cik": 1114448,
   "name": "NOVARTIS AG",
   "sic": 2834
+ },
+ "NVST": {
+  "cik": 1757073,
+  "name": "Envista Holdings Corp",
+  "sic": 3843
  },
  "NVT": {
   "cik": 1720635,
@@ -7419,6 +8484,16 @@
   "name": null,
   "sic": null
  },
+ "NYLD": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
+ "NYMX": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
  "NYT": {
   "cik": 71691,
   "name": "NEW YORK TIMES CO",
@@ -7439,12 +8514,27 @@
   "name": null,
   "sic": null
  },
+ "OCGN": {
+  "cik": 1372299,
+  "name": "Ocugen, Inc.",
+  "sic": 2836
+ },
  "ODFL": {
   "cik": 878927,
   "name": "OLD DOMINION FREIGHT LINE, INC.",
   "sic": 4213
  },
  "OFC": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
+ "OGE": {
+  "cik": 1021635,
+  "name": "OGE ENERGY CORP.",
+  "sic": 4911
+ },
+ "OGFGF": {
   "cik": null,
   "name": null,
   "sic": null
@@ -7509,6 +8599,11 @@
   "name": "OMNICOM GROUP INC.",
   "sic": 7311
  },
+ "OMCL": {
+  "cik": 926326,
+  "name": "OMNICELL, INC.",
+  "sic": 3571
+ },
  "OMF": {
   "cik": 1584207,
   "name": "OneMain Holdings, Inc.",
@@ -7559,7 +8654,17 @@
   "name": null,
   "sic": null
  },
+ "ORA": {
+  "cik": 1296445,
+  "name": "ORMAT TECHNOLOGIES, INC.",
+  "sic": 4911
+ },
  "ORAN": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
+ "ORBK": {
   "cik": null,
   "name": null,
   "sic": null
@@ -7593,6 +8698,11 @@
   "cik": 775158,
   "name": "OSHKOSH CORP",
   "sic": 3711
+ },
+ "OSUR": {
+  "cik": 1116463,
+  "name": "ORASURE TECHNOLOGIES INC",
+  "sic": 3841
  },
  "OSW": {
   "cik": 1758488,
@@ -7644,6 +8754,11 @@
   "name": "Bank OZK",
   "sic": null
  },
+ "OZM": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
  "P": {
   "cik": 1474432,
   "name": "Everpure, Inc.",
@@ -7663,6 +8778,11 @@
   "cik": 1347557,
   "name": "Pacific Airport Group",
   "sic": 4581
+ },
+ "PACW": {
+  "cik": null,
+  "name": null,
+  "sic": null
  },
  "PAGP": {
   "cik": 1581990,
@@ -7684,10 +8804,20 @@
   "name": "Palo Alto Networks Inc",
   "sic": 3577
  },
+ "PAR": {
+  "cik": 708821,
+  "name": "PAR TECHNOLOGY CORP",
+  "sic": 3578
+ },
  "PARA": {
   "cik": 1826011,
   "name": "Parabolic Technologies, Inc.",
   "sic": 7372
+ },
+ "PARAA": {
+  "cik": null,
+  "name": null,
+  "sic": null
  },
  "PASO": {
   "cik": null,
@@ -7699,6 +8829,11 @@
   "name": "PATRICK INDUSTRIES INC",
   "sic": 3714
  },
+ "PAVE": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
  "PAYC": {
   "cik": 1590955,
   "name": "Paycom Software, Inc.",
@@ -7708,6 +8843,11 @@
   "cik": 723531,
   "name": "PAYCHEX INC",
   "sic": 8700
+ },
+ "PB": {
+  "cik": 1068851,
+  "name": "PROSPERITY BANCSHARES INC",
+  "sic": 6022
  },
  "PBA": {
   "cik": 1546066,
@@ -7733,6 +8873,11 @@
   "cik": null,
   "name": null,
   "sic": null
+ },
+ "PBR": {
+  "cik": 1119639,
+  "name": "PETROBRAS - PETROLEO BRASILEIRO SA",
+  "sic": 1311
  },
  "PBYI": {
   "cik": 1401667,
@@ -7784,6 +8929,11 @@
   "name": null,
   "sic": null
  },
+ "PCTY": {
+  "cik": 1591698,
+  "name": "Paylocity Holding Corp",
+  "sic": 7372
+ },
  "PCVX": {
   "cik": 1649094,
   "name": "Vaxcyte, Inc.",
@@ -7804,15 +8954,30 @@
   "name": null,
   "sic": null
  },
+ "PDD": {
+  "cik": 1737806,
+  "name": "PDD Holdings Inc.",
+  "sic": 7389
+ },
  "PDM": {
   "cik": 1042776,
   "name": "Piedmont Realty Trust, Inc.",
   "sic": 6512
  },
+ "PDRDF": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
  "PDRDY": {
   "cik": null,
   "name": null,
   "sic": null
+ },
+ "PDS": {
+  "cik": 1013605,
+  "name": "PRECISION DRILLING Corp",
+  "sic": 1381
  },
  "PDYPY": {
   "cik": null,
@@ -7849,6 +9014,16 @@
   "name": "PEGASYSTEMS INC",
   "sic": 7374
  },
+ "PEJ": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
+ "PEN": {
+  "cik": 1321732,
+  "name": "Penumbra Inc",
+  "sic": 3841
+ },
  "PENN": {
   "cik": 921738,
   "name": "PENN Entertainment, Inc.",
@@ -7860,6 +9035,11 @@
   "sic": 2080
  },
  "PETQ": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
+ "PETRY": {
   "cik": null,
   "name": null,
   "sic": null
@@ -7944,6 +9124,11 @@
   "name": "IMPINJ INC",
   "sic": 3679
  },
+ "PIAIF": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
  "PII": {
   "cik": 931015,
   "name": "Polaris Inc.",
@@ -7959,10 +9144,30 @@
   "name": "Park Hotels & Resorts Inc.",
   "sic": 7011
  },
+ "PKCOY": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
  "PKG": {
   "cik": 75677,
   "name": "PACKAGING CORP OF AMERICA",
   "sic": 2650
+ },
+ "PKI": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
+ "PL": {
+  "cik": 1836833,
+  "name": "Planet Labs PBC",
+  "sic": 3663
+ },
+ "PLAN": {
+  "cik": null,
+  "name": null,
+  "sic": null
  },
  "PLCE": {
   "cik": null,
@@ -8059,12 +9264,27 @@
   "name": "PORTLAND GENERAL ELECTRIC CO /OR/",
   "sic": 4911
  },
+ "POST": {
+  "cik": 1530950,
+  "name": "Post Holdings, Inc.",
+  "sic": 2040
+ },
+ "POWI": {
+  "cik": 833640,
+  "name": "POWER INTEGRATIONS INC",
+  "sic": 3674
+ },
  "PPA": {
   "cik": null,
   "name": null,
   "sic": null
  },
  "PPBI": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
+ "PPERY": {
   "cik": null,
   "name": null,
   "sic": null
@@ -8090,6 +9310,11 @@
   "sic": 1311
  },
  "PRA": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
+ "PRAH": {
   "cik": null,
   "name": null,
   "sic": null
@@ -8144,6 +9369,11 @@
   "name": null,
   "sic": null
  },
+ "PRO": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
  "PROF": {
   "cik": 1628808,
   "name": "Profound Medical Corp.",
@@ -8178,6 +9408,11 @@
   "cik": 1393311,
   "name": "Public Storage",
   "sic": 6798
+ },
+ "PSB": {
+  "cik": null,
+  "name": null,
+  "sic": null
  },
  "PSKY": {
   "cik": null,
@@ -8224,6 +9459,11 @@
   "name": null,
   "sic": null
  },
+ "PTAIY": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
  "PTC": {
   "cik": 857005,
   "name": "PTC INC.",
@@ -8248,6 +9488,16 @@
   "cik": 1116578,
   "name": "PRUDENTIAL PLC",
   "sic": 6311
+ },
+ "PUMP": {
+  "cik": 1680247,
+  "name": "ProPetro Holding Corp.",
+  "sic": 1389
+ },
+ "PUTKY": {
+  "cik": null,
+  "name": null,
+  "sic": null
  },
  "PVH": {
   "cik": 78239,
@@ -8283,6 +9533,11 @@
   "cik": 1633917,
   "name": "PayPal Holdings, Inc.",
   "sic": 7389
+ },
+ "PYPLV": {
+  "cik": null,
+  "name": null,
+  "sic": null
  },
  "Q": {
   "cik": 2058873,
@@ -8329,12 +9584,22 @@
   "name": null,
   "sic": null
  },
+ "QQXT": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
  "QRTEA": {
   "cik": null,
   "name": null,
   "sic": null
  },
  "QRTEP": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
+ "QRVO": {
   "cik": null,
   "name": null,
   "sic": null
@@ -8354,6 +9619,11 @@
   "name": null,
   "sic": null
  },
+ "QYLD": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
  "R": {
   "cik": 85961,
   "name": "RYDER SYSTEM INC",
@@ -8369,6 +9639,11 @@
   "name": "Ferrari N.V.",
   "sic": 3711
  },
+ "RAD": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
  "RADI": {
   "cik": null,
   "name": null,
@@ -8377,6 +9652,11 @@
  "RAMP": {
   "cik": null,
   "name": null,
+  "sic": null
+ },
+ "RAND": {
+  "cik": 81955,
+  "name": "RAND CAPITAL CORP",
   "sic": null
  },
  "RANJY": {
@@ -8559,6 +9839,11 @@
   "name": "ROBERT HALF INC.",
   "sic": 7363
  },
+ "RHP": {
+  "cik": 1040829,
+  "name": "Ryman Hospitality Properties, Inc.",
+  "sic": 6798
+ },
  "RHT": {
   "cik": null,
   "name": null,
@@ -8573,6 +9858,11 @@
   "cik": 1874178,
   "name": "Rivian Automotive, Inc. / DE",
   "sic": 3711
+ },
+ "RJF": {
+  "cik": 720005,
+  "name": "RAYMOND JAMES FINANCIAL INC",
+  "sic": 6211
  },
  "RKT": {
   "cik": 1805284,
@@ -8654,6 +9944,11 @@
   "name": "ROLLINS INC",
   "sic": 7340
  },
+ "ROLL": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
  "ROP": {
   "cik": 882835,
   "name": "ROPER TECHNOLOGIES INC",
@@ -8678,6 +9973,11 @@
   "cik": 1614806,
   "name": "Rithm Property Trust Inc.",
   "sic": 6798
+ },
+ "RQI": {
+  "cik": 1157842,
+  "name": "COHEN & STEERS QUALITY INCOME REALTY FUND INC",
+  "sic": null
  },
  "RRC": {
   "cik": 315852,
@@ -8728,6 +10028,11 @@
   "cik": 1469367,
   "name": "Sunrun Inc.",
   "sic": 1700
+ },
+ "RUSHA": {
+  "cik": 1012019,
+  "name": "RUSH ENTERPRISES INC TX",
+  "sic": 5500
  },
  "RVNC": {
   "cik": null,
@@ -8824,6 +10129,11 @@
   "name": null,
   "sic": null
  },
+ "SAVE": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
  "SBAC": {
   "cik": 1034054,
   "name": "SBA COMMUNICATIONS CORP",
@@ -8849,12 +10159,22 @@
   "name": "Star Bulk Carriers Corp.",
   "sic": 4412
  },
+ "SBRA": {
+  "cik": 1492298,
+  "name": "Sabra Health Care REIT, Inc.",
+  "sic": 6798
+ },
  "SBUX": {
   "cik": 829224,
   "name": "STARBUCKS CORP",
   "sic": 5810
  },
  "SBUX.SW": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
+ "SC": {
   "cik": null,
   "name": null,
   "sic": null
@@ -8880,6 +10200,11 @@
   "sic": null
  },
  "SCHH": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
+ "SCHN": {
   "cik": null,
   "name": null,
   "sic": null
@@ -8919,7 +10244,17 @@
   "name": null,
   "sic": null
  },
+ "SDOG": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
  "SDVKY": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
+ "SDXAY": {
   "cik": null,
   "name": null,
   "sic": null
@@ -8979,6 +10314,11 @@
   "name": "Sony Financial Group Inc./ADR",
   "sic": null
  },
+ "SFL": {
+  "cik": 1289877,
+  "name": "SFL Corp Ltd.",
+  "sic": 4412
+ },
  "SFM": {
   "cik": 1575515,
   "name": "Sprouts Farmers Market, Inc.",
@@ -8987,6 +10327,11 @@
  "SFNC": {
   "cik": 90498,
   "name": "SIMMONS FIRST NATIONAL CORP",
+  "sic": 6021
+ },
+ "SFST": {
+  "cik": 1090009,
+  "name": "SOUTHERN FIRST BANCSHARES INC",
   "sic": 6021
  },
  "SFTBY": {
@@ -9000,6 +10345,11 @@
   "sic": 5812
  },
  "SGAPY": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
+ "SGBLY": {
   "cik": null,
   "name": null,
   "sic": null
@@ -9039,6 +10389,11 @@
   "name": "Shell plc",
   "sic": 1311
  },
+ "SHG": {
+  "cik": 1263043,
+  "name": "SHINHAN FINANCIAL GROUP CO LTD",
+  "sic": 6021
+ },
  "SHLX": {
   "cik": null,
   "name": null,
@@ -9053,6 +10408,11 @@
   "cik": 1594805,
   "name": "SHOPIFY INC.",
   "sic": 7372
+ },
+ "SHTDY": {
+  "cik": null,
+  "name": null,
+  "sic": null
  },
  "SHW": {
   "cik": 89800,
@@ -9084,6 +10444,11 @@
   "name": "SIGNET JEWELERS LTD",
   "sic": 5944
  },
+ "SIGCY": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
  "SINGY": {
   "cik": null,
   "name": null,
@@ -9110,6 +10475,11 @@
   "sic": 5040
  },
  "SIVB": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
+ "SIX": {
   "cik": null,
   "name": null,
   "sic": null
@@ -9174,6 +10544,11 @@
   "name": null,
   "sic": null
  },
+ "SKY": {
+  "cik": 90896,
+  "name": "Champion Homes, Inc.",
+  "sic": 2451
+ },
  "SLB": {
   "cik": 87347,
   "name": "SLB LIMITED/NV",
@@ -9183,6 +10558,16 @@
   "cik": 1040971,
   "name": "SL GREEN REALTY CORP",
   "sic": 6798
+ },
+ "SLGN": {
+  "cik": 849869,
+  "name": "SILGAN HOLDINGS INC",
+  "sic": 3411
+ },
+ "SLLDY": {
+  "cik": null,
+  "name": null,
+  "sic": null
  },
  "SLVM": {
   "cik": 1856485,
@@ -9195,6 +10580,11 @@
   "sic": 1311
  },
  "SMAR": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
+ "SMAWF": {
   "cik": null,
   "name": null,
   "sic": null
@@ -9220,6 +10610,16 @@
   "sic": 6029
  },
  "SMFKY": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
+ "SMG": {
+  "cik": 825542,
+  "name": "SCOTTS MIRACLE-GRO CO",
+  "sic": 2870
+ },
+ "SMGZY": {
   "cik": null,
   "name": null,
   "sic": null
@@ -9259,6 +10659,11 @@
   "name": "SUMITOMO ELECTRIC INDUSTRIES LTD/ADR/",
   "sic": 8880
  },
+ "SN": {
+  "cik": 1957132,
+  "name": "SharkNinja, Inc.",
+  "sic": 3630
+ },
  "SNA": {
   "cik": 91440,
   "name": "Snap-on Inc",
@@ -9279,6 +10684,11 @@
   "name": "Schneider National, Inc.",
   "sic": 4213
  },
+ "SNE": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
  "SNH": {
   "cik": null,
   "name": null,
@@ -9294,6 +10704,11 @@
   "name": "Snowflake Inc.",
   "sic": 7372
  },
+ "SNP": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
  "SNPS": {
   "cik": 883241,
   "name": "SYNOPSYS INC",
@@ -9308,6 +10723,11 @@
   "cik": null,
   "name": null,
   "sic": null
+ },
+ "SNX": {
+  "cik": 1177394,
+  "name": "TD SYNNEX CORP",
+  "sic": 5045
  },
  "SNY": {
   "cik": 1121404,
@@ -9333,6 +10753,16 @@
   "cik": 1818874,
   "name": "SoFi Technologies, Inc.",
   "sic": 6199
+ },
+ "SOHO": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
+ "SOLO": {
+  "cik": null,
+  "name": null,
+  "sic": null
  },
  "SOLS": {
   "cik": 2064953,
@@ -9409,6 +10839,16 @@
   "name": "SUBURBAN PROPANE PARTNERS LP",
   "sic": 5900
  },
+ "SPHB": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
+ "SPKE": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
  "SPKKY": {
   "cik": null,
   "name": null,
@@ -9447,6 +10887,11 @@
  "SPY": {
   "cik": 884394,
   "name": "SPDR S&P 500 ETF TRUST",
+  "sic": null
+ },
+ "SPYB": {
+  "cik": null,
+  "name": null,
   "sic": null
  },
  "SPYM": {
@@ -9499,6 +10944,11 @@
   "name": null,
   "sic": null
  },
+ "SRVR": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
  "SSB": {
   "cik": 764038,
   "name": "SouthState Bank Corp",
@@ -9528,6 +10978,11 @@
   "cik": 314590,
   "name": "SASOL LTD",
   "sic": 1311
+ },
+ "SSLTY": {
+  "cik": null,
+  "name": null,
+  "sic": null
  },
  "SSMXY": {
   "cik": null,
@@ -9579,6 +11034,11 @@
   "name": "STERIS plc",
   "sic": 3842
  },
+ "STI": {
+  "cik": 1881551,
+  "name": "Solidion Technology Inc.",
+  "sic": 3690
+ },
  "STLA": {
   "cik": 1605484,
   "name": "Stellantis N.V.",
@@ -9594,6 +11054,16 @@
   "name": "STMicroelectronics N.V.",
   "sic": 3674
  },
+ "STNG": {
+  "cik": 1483934,
+  "name": "Scorpio Tankers Inc.",
+  "sic": 4412
+ },
+ "STOR": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
  "STRL": {
   "cik": 874238,
   "name": "STERLING INFRASTRUCTURE, INC.",
@@ -9603,6 +11073,11 @@
   "cik": 93751,
   "name": "STATE STREET CORP",
   "sic": 6022
+ },
+ "STWD": {
+  "cik": 1465128,
+  "name": "STARWOOD PROPERTY TRUST, INC.",
+  "sic": 6798
  },
  "STX": {
   "cik": 1137789,
@@ -9644,6 +11119,11 @@
   "name": "Service Properties Trust",
   "sic": 6798
  },
+ "SVCBY": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
  "SVNDY": {
   "cik": null,
   "name": null,
@@ -9675,6 +11155,11 @@
   "sic": 3674
  },
  "SWMAY": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
+ "SWN": {
   "cik": null,
   "name": null,
   "sic": null
@@ -9719,6 +11204,11 @@
   "name": null,
   "sic": null
  },
+ "SYPR": {
+  "cik": 864240,
+  "name": "SYPRIS SOLUTIONS INC",
+  "sic": 3823
+ },
  "SYY": {
   "cik": 96021,
   "name": "SYSCO CORP",
@@ -9759,6 +11249,11 @@
   "name": null,
   "sic": null
  },
+ "TBPH": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
  "TCBI": {
   "cik": null,
   "name": null,
@@ -9785,6 +11280,11 @@
   "sic": 7389
  },
  "TCS": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
+ "TCYMY": {
   "cik": null,
   "name": null,
   "sic": null
@@ -9909,6 +11409,11 @@
   "name": "TARGET CORP",
   "sic": 5331
  },
+ "TGTX": {
+  "cik": 1001316,
+  "name": "TG THERAPEUTICS, INC.",
+  "sic": 2834
+ },
  "THC": {
   "cik": 70318,
   "name": "TENET HEALTHCARE CORP",
@@ -9928,6 +11433,11 @@
   "cik": 2032966,
   "name": "TIC Solutions, Inc.",
   "sic": 7389
+ },
+ "TIF": {
+  "cik": null,
+  "name": null,
+  "sic": null
  },
  "TIIAY": {
   "cik": null,
@@ -9953,6 +11463,11 @@
   "cik": null,
   "name": null,
   "sic": null
+ },
+ "TKC": {
+  "cik": 1071321,
+  "name": "TURKCELL ILETISIM HIZMETLERI A S",
+  "sic": 4813
  },
  "TKNO": {
   "cik": 1850902,
@@ -9995,6 +11510,11 @@
   "sic": null
  },
  "TLPFY": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
+ "TLRN": {
   "cik": null,
   "name": null,
   "sic": null
@@ -10064,6 +11584,11 @@
   "name": "TANDEM DIABETES CARE INC",
   "sic": 3841
  },
+ "TNL": {
+  "cik": 1361658,
+  "name": "Travel & Leisure Co.",
+  "sic": 7011
+ },
  "TOELY": {
   "cik": null,
   "name": null,
@@ -10094,6 +11619,11 @@
   "name": null,
   "sic": null
  },
+ "TOTZF": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
  "TPH": {
   "cik": null,
   "name": null,
@@ -10119,6 +11649,21 @@
   "name": null,
   "sic": null
  },
+ "TREE": {
+  "cik": 1434621,
+  "name": "LendingTree, Inc.",
+  "sic": 6163
+ },
+ "TRHC": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
+ "TRI": {
+  "cik": 1075124,
+  "name": "THOMSON REUTERS CORP /CAN/",
+  "sic": 2741
+ },
  "TRIP": {
   "cik": 1526520,
   "name": "TripAdvisor, Inc.",
@@ -10133,6 +11678,11 @@
   "cik": 864749,
   "name": "TRIMBLE INC.",
   "sic": 3829
+ },
+ "TRMK": {
+  "cik": 36146,
+  "name": "TRUSTMARK CORP",
+  "sic": 6021
  },
  "TRNO": {
   "cik": 1476150,
@@ -10159,12 +11709,27 @@
   "name": null,
   "sic": null
  },
+ "TRUP": {
+  "cik": 1371285,
+  "name": "TRUPANION, INC.",
+  "sic": 6324
+ },
  "TRV": {
   "cik": 86312,
   "name": "TRAVELERS COMPANIES, INC.",
   "sic": 6331
  },
  "TRYIY": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
+ "TS": {
+  "cik": 1190723,
+  "name": "TENARIS SA",
+  "sic": 3312
+ },
+ "TSCDF": {
   "cik": null,
   "name": null,
   "sic": null
@@ -10274,6 +11839,11 @@
   "name": null,
   "sic": null
  },
+ "TX": {
+  "cik": 1342874,
+  "name": "Ternium S.A.",
+  "sic": 3312
+ },
  "TXN": {
   "cik": 97476,
   "name": "TEXAS INSTRUMENTS INC",
@@ -10288,6 +11858,11 @@
   "cik": 217346,
   "name": "TEXTRON INC",
   "sic": 3720
+ },
+ "TYG": {
+  "cik": 1268533,
+  "name": "TORTOISE ENERGY INFRASTRUCTURE CORP",
+  "sic": null
  },
  "TYL": {
   "cik": 860731,
@@ -10354,6 +11929,11 @@
   "name": "URANIUM ENERGY CORP",
   "sic": 1090
  },
+ "UFPI": {
+  "cik": 912767,
+  "name": "UFP INDUSTRIES INC",
+  "sic": 2421
+ },
  "UGI": {
   "cik": 884614,
   "name": "UGI CORP /PA/",
@@ -10369,10 +11949,20 @@
   "name": null,
   "sic": null
  },
+ "UHID": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
  "UHS": {
   "cik": 352915,
   "name": "UNIVERSAL HEALTH SERVICES INC",
   "sic": 8062
+ },
+ "UI": {
+  "cik": 1511737,
+  "name": "Ubiquiti Inc.",
+  "sic": 3663
  },
  "UL": {
   "cik": 217410,
@@ -10384,12 +11974,22 @@
   "name": "Ulta Beauty, Inc.",
   "sic": 5990
  },
+ "UMBF": {
+  "cik": 101382,
+  "name": "UMB FINANCIAL CORP",
+  "sic": 6021
+ },
  "UMICY": {
   "cik": null,
   "name": null,
   "sic": null
  },
  "UMPQ": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
+ "UN": {
   "cik": null,
   "name": null,
   "sic": null
@@ -10408,6 +12008,11 @@
   "cik": 100885,
   "name": "UNION PACIFIC CORP",
   "sic": 4011
+ },
+ "UNVR": {
+  "cik": null,
+  "name": null,
+  "sic": null
  },
  "UOVEY": {
   "cik": null,
@@ -10489,6 +12094,16 @@
   "name": "U S PHYSICAL THERAPY INC /NV",
   "sic": 8000
  },
+ "UTGN": {
+  "cik": 832480,
+  "name": "UTG INC",
+  "sic": 6311
+ },
+ "UTHR": {
+  "cik": 1082554,
+  "name": "UNITED THERAPEUTICS Corp",
+  "sic": 2834
+ },
  "UTX": {
   "cik": null,
   "name": null,
@@ -10549,12 +12164,27 @@
   "name": null,
   "sic": null
  },
+ "VAR": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
  "VCISY": {
   "cik": null,
   "name": null,
   "sic": null
  },
  "VCRA": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
+ "VCSH": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
+ "VDMCY": {
   "cik": null,
   "name": null,
   "sic": null
@@ -10644,6 +12274,21 @@
   "name": "Viomi Technology Co., Ltd",
   "sic": 3630
  },
+ "VIV": {
+  "cik": 1066119,
+  "name": "TELEFONICA BRASIL S.A.",
+  "sic": 4813
+ },
+ "VIV.V": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
+ "VIVO": {
+  "cik": 1681348,
+  "name": "VivoPower PLC",
+  "sic": 6199
+ },
  "VIXY": {
   "cik": 1415311,
   "name": "ProShares Trust II",
@@ -10729,6 +12374,11 @@
   "name": null,
   "sic": null
  },
+ "VOX": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
  "VOYA": {
   "cik": 1535929,
   "name": "Voya Financial, Inc.",
@@ -10753,6 +12403,11 @@
   "cik": 1580864,
   "name": "Vroom, Inc.",
   "sic": 5500
+ },
+ "VRNS": {
+  "cik": 1361113,
+  "name": "VARONIS SYSTEMS INC",
+  "sic": 7372
  },
  "VRNT": {
   "cik": null,
@@ -10789,6 +12444,11 @@
   "name": "VIASAT INC",
   "sic": 4899
  },
+ "VSCO": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
  "VSEC": {
   "cik": 102752,
   "name": "VSE CORP",
@@ -10800,6 +12460,11 @@
   "sic": 3670
  },
  "VSLR": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
+ "VSM": {
   "cik": null,
   "name": null,
   "sic": null
@@ -10828,6 +12493,11 @@
   "cik": 1792044,
   "name": "Viatris Inc",
   "sic": 2834
+ },
+ "VTRSV": {
+  "cik": null,
+  "name": null,
+  "sic": null
  },
  "VTS": {
   "cik": 1944558,
@@ -10934,6 +12604,11 @@
   "name": "WATERS CORP /DE/",
   "sic": 3826
  },
+ "WB": {
+  "cik": 1595761,
+  "name": "WEIBO Corp",
+  "sic": 7370
+ },
  "WBA": {
   "cik": null,
   "name": null,
@@ -10963,6 +12638,11 @@
   "cik": 929008,
   "name": "WESCO INTERNATIONAL INC",
   "sic": 5063
+ },
+ "WCLD": {
+  "cik": null,
+  "name": null,
+  "sic": null
  },
  "WCN": {
   "cik": 1318220,
@@ -11044,6 +12724,11 @@
   "name": "WHIRLPOOL CORP /DE/",
   "sic": 3630
  },
+ "WING": {
+  "cik": 1636222,
+  "name": "Wingstop Inc.",
+  "sic": 5812
+ },
  "WIW": {
   "cik": 1267902,
   "name": "WESTERN ASSET INFLATION-LINKED OPPORTUNITIES & INCOME FUND",
@@ -11098,6 +12783,21 @@
   "cik": 104169,
   "name": "Walmart Inc.",
   "sic": 5331
+ },
+ "WNRP": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
+ "WOLWF": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
+ "WOPEY": {
+  "cik": null,
+  "name": null,
+  "sic": null
  },
  "WORK": {
   "cik": null,
@@ -11164,6 +12864,11 @@
   "name": "WINTRUST FINANCIAL CORP",
   "sic": 6022
  },
+ "WTKWY": {
+  "cik": 861967,
+  "name": "WOLTERS KLUWER N V /FI",
+  "sic": null
+ },
  "WTM": {
   "cik": 776867,
   "name": "WHITE MOUNTAINS INSURANCE GROUP LTD",
@@ -11174,6 +12879,11 @@
   "name": "Essential Utilities, Inc.",
   "sic": 4941
  },
+ "WTS": {
+  "cik": 795403,
+  "name": "WATTS WATER TECHNOLOGIES INC",
+  "sic": 3490
+ },
  "WTSHF": {
   "cik": null,
   "name": null,
@@ -11183,6 +12893,11 @@
   "cik": 1140536,
   "name": "WILLIS TOWERS WATSON PLC",
   "sic": 6411
+ },
+ "WU": {
+  "cik": 1365135,
+  "name": "Western Union CO",
+  "sic": 7389
  },
  "WW": {
   "cik": 105319,
@@ -11203,6 +12918,11 @@
   "cik": 106535,
   "name": "WEYERHAEUSER CO",
   "sic": 6798
+ },
+ "WY.Z": {
+  "cik": null,
+  "name": null,
+  "sic": null
  },
  "WYND": {
   "cik": null,
@@ -11309,6 +13029,11 @@
   "name": "Expro Ltd",
   "sic": 1389
  },
+ "XRAY": {
+  "cik": 818479,
+  "name": "DENTSPLY SIRONA Inc.",
+  "sic": 3843
+ },
  "XSLV": {
   "cik": null,
   "name": null,
@@ -11333,6 +13058,11 @@
   "cik": 1512673,
   "name": "Block, Inc.",
   "sic": 7372
+ },
+ "Y": {
+  "cik": null,
+  "name": null,
+  "sic": null
  },
  "YAMHY": {
   "cik": null,
@@ -11400,6 +13130,16 @@
   "sic": 3560
  },
  "ZEN": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
+ "ZG": {
+  "cik": 1617640,
+  "name": "ZILLOW GROUP, INC.",
+  "sic": 7389
+ },
+ "ZIMV": {
   "cik": null,
   "name": null,
   "sic": null
