@@ -1,0 +1,3814 @@
+{
+ "as_of": "2026-12-01",
+ "attribution": {
+  "license": "CC BY 4.0",
+  "name": "Tracefour",
+  "url": "https://tracefour.com"
+ },
+ "criteria": {
+  "benchmark": "SPY",
+  "max_delay_gap": 0.05,
+  "min_excess_return": 0.0,
+  "min_portfolio_usd": 1000000.0,
+  "min_trades_12m": 10,
+  "start_date": "2020-01-01"
+ },
+ "generated_at": "2026-12-01T09:50+00:00",
+ "members": [
+  {
+   "chamber": "house",
+   "checks": {
+    "active": true,
+    "beats_index": true,
+    "copyable": true,
+    "portfolio": true
+   },
+   "committees": [],
+   "coverage_start": "2018-07-27",
+   "curve": [
+    {
+     "bench": -0.0277,
+     "date": "2020-09-17",
+     "ret": -0.0052
+    },
+    {
+     "bench": -0.0058,
+     "date": "2020-10-17",
+     "ret": 0.1192
+    },
+    {
+     "bench": 0.0539,
+     "date": "2020-11-16",
+     "ret": 0.018
+    },
+    {
+     "bench": 0.076,
+     "date": "2020-12-16",
+     "ret": 0.391
+    },
+    {
+     "bench": 0.0599,
+     "date": "2021-01-15",
+     "ret": 0.3757
+    },
+    {
+     "bench": 0.1067,
+     "date": "2021-02-14",
+     "ret": 0.5127
+    },
+    {
+     "bench": 0.0672,
+     "date": "2021-03-16",
+     "ret": 0.2173
+    },
+    {
+     "bench": 0.1247,
+     "date": "2021-04-15",
+     "ret": 0.2643
+    },
+    {
+     "bench": 0.1237,
+     "date": "2021-05-15",
+     "ret": 0.3146
+    },
+    {
+     "bench": 0.1501,
+     "date": "2021-06-14",
+     "ret": 0.4415
+    },
+    {
+     "bench": 0.1175,
+     "date": "2021-07-14",
+     "ret": 0.2771
+    },
+    {
+     "bench": 0.128,
+     "date": "2021-08-13",
+     "ret": 0.3325
+    },
+    {
+     "bench": 0.1297,
+     "date": "2021-09-12",
+     "ret": 0.3819
+    },
+    {
+     "bench": 0.1004,
+     "date": "2021-10-12",
+     "ret": 0.327
+    },
+    {
+     "bench": 0.1769,
+     "date": "2021-11-11",
+     "ret": 0.5088
+    },
+    {
+     "bench": 0.184,
+     "date": "2021-12-11",
+     "ret": 0.3668
+    },
+    {
+     "bench": 0.1855,
+     "date": "2022-01-10",
+     "ret": 0.3333
+    },
+    {
+     "bench": 0.0826,
+     "date": "2022-02-09",
+     "ret": 0.1401
+    },
+    {
+     "bench": -0.006,
+     "date": "2022-03-11",
+     "ret": 0.0174
+    },
+    {
+     "bench": 0.0389,
+     "date": "2022-04-10",
+     "ret": 0.0679
+    },
+    {
+     "bench": -0.0575,
+     "date": "2022-05-10",
+     "ret": -0.0889
+    },
+    {
+     "bench": -0.052,
+     "date": "2022-06-09",
+     "ret": -0.1053
+    },
+    {
+     "bench": -0.0737,
+     "date": "2022-07-09",
+     "ret": -0.1275
+    },
+    {
+     "bench": -0.0044,
+     "date": "2022-08-08",
+     "ret": -0.0076
+    },
+    {
+     "bench": -0.041,
+     "date": "2022-09-07",
+     "ret": -0.0671
+    },
+    {
+     "bench": -0.1157,
+     "date": "2022-10-07",
+     "ret": -0.1716
+    },
+    {
+     "bench": -0.0738,
+     "date": "2022-11-06",
+     "ret": -0.1845
+    },
+    {
+     "bench": -0.04,
+     "date": "2022-12-06",
+     "ret": -0.1633
+    },
+    {
+     "bench": -0.071,
+     "date": "2023-01-05",
+     "ret": -0.2555
+    },
+    {
+     "bench": 0.0036,
+     "date": "2023-02-04",
+     "ret": -0.0709
+    },
+    {
+     "bench": -0.0095,
+     "date": "2023-03-06",
+     "ret": -0.0731
+    },
+    {
+     "bench": 0.003,
+     "date": "2023-04-05",
+     "ret": -0.0387
+    },
+    {
+     "bench": 0.0153,
+     "date": "2023-05-05",
+     "ret": -0.0157
+    },
+    {
+     "bench": 0.0509,
+     "date": "2023-06-04",
+     "ret": 0.1137
+    },
+    {
+     "bench": 0.0913,
+     "date": "2023-07-04",
+     "ret": 0.1516
+    },
+    {
+     "bench": 0.1054,
+     "date": "2023-08-03",
+     "ret": 0.1643
+    },
+    {
+     "bench": 0.1064,
+     "date": "2023-09-02",
+     "ret": 0.1989
+    },
+    {
+     "bench": 0.0561,
+     "date": "2023-10-02",
+     "ret": 0.1389
+    },
+    {
+     "bench": 0.0446,
+     "date": "2023-11-01",
+     "ret": 0.0891
+    },
+    {
+     "bench": 0.1151,
+     "date": "2023-12-01",
+     "ret": 0.1638
+    },
+    {
+     "bench": 0.1527,
+     "date": "2023-12-31",
+     "ret": 0.1878
+    },
+    {
+     "bench": 0.1972,
+     "date": "2024-01-30",
+     "ret": 0.3548
+    },
+    {
+     "bench": 0.2391,
+     "date": "2024-02-29",
+     "ret": 0.4973
+    },
+    {
+     "bench": 0.2774,
+     "date": "2024-03-30",
+     "ret": 0.6239
+    },
+    {
+     "bench": 0.2478,
+     "date": "2024-04-29",
+     "ret": 0.6115
+    },
+    {
+     "bench": 0.287,
+     "date": "2024-05-29",
+     "ret": 0.878
+    },
+    {
+     "bench": 0.2561,
+     "date": "2024-06-28",
+     "ret": 0.7612
+    },
+    {
+     "bench": 0.2301,
+     "date": "2024-07-28",
+     "ret": 0.5704
+    },
+    {
+     "bench": 0.2664,
+     "date": "2024-08-27",
+     "ret": 0.7168
+    },
+    {
+     "bench": 0.2934,
+     "date": "2024-09-26",
+     "ret": 0.7027
+    },
+    {
+     "bench": 0.3119,
+     "date": "2024-10-26",
+     "ret": 0.8492
+    },
+    {
+     "bench": 0.3481,
+     "date": "2024-11-25",
+     "ret": 0.8374
+    },
+    {
+     "bench": 0.3394,
+     "date": "2024-12-25",
+     "ret": 0.9229
+    },
+    {
+     "bench": 0.3536,
+     "date": "2025-01-24",
+     "ret": 0.9259
+    },
+    {
+     "bench": 0.3305,
+     "date": "2025-02-23",
+     "ret": 0.7915
+    },
+    {
+     "bench": 0.2876,
+     "date": "2025-03-25",
+     "ret": 0.6672
+    },
+    {
+     "bench": 0.2258,
+     "date": "2025-04-24",
+     "ret": 0.5217
+    },
+    {
+     "bench": 0.3213,
+     "date": "2025-05-24",
+     "ret": 0.8266
+    },
+    {
+     "bench": 0.2677,
+     "date": "2025-06-23",
+     "ret": 0.702
+    },
+    {
+     "bench": 0.3374,
+     "date": "2025-07-23",
+     "ret": 0.9353
+    },
+    {
+     "bench": 0.3601,
+     "date": "2025-08-22",
+     "ret": 1.0063
+    },
+    {
+     "bench": 0.408,
+     "date": "2025-09-21",
+     "ret": 1.1594
+    },
+    {
+     "bench": 0.4171,
+     "date": "2025-10-21",
+     "ret": 1.1577
+    },
+    {
+     "bench": 0.3787,
+     "date": "2025-11-20",
+     "ret": 1.1766
+    },
+    {
+     "bench": 0.449,
+     "date": "2025-12-20",
+     "ret": 1.2195
+    },
+    {
+     "bench": 0.3891,
+     "date": "2026-01-19",
+     "ret": 1.0479
+    },
+    {
+     "bench": 0.4035,
+     "date": "2026-02-18",
+     "ret": 1.0887
+    },
+    {
+     "bench": 0.3441,
+     "date": "2026-03-20",
+     "ret": 0.9587
+    },
+    {
+     "bench": 0.4437,
+     "date": "2026-04-19",
+     "ret": 1.2667
+    },
+    {
+     "bench": 0.4851,
+     "date": "2026-05-19",
+     "ret": 1.4231
+    },
+    {
+     "bench": 0.5099,
+     "date": "2026-06-18",
+     "ret": 1.3596
+    },
+    {
+     "bench": 0.5021,
+     "date": "2026-07-18",
+     "ret": 1.2809
+    },
+    {
+     "bench": 0.5282,
+     "date": "2026-08-17",
+     "ret": 1.3525
+    },
+    {
+     "bench": 0.4975,
+     "date": "2026-09-16",
+     "ret": 1.2463
+    },
+    {
+     "bench": 0.5158,
+     "date": "2026-10-16",
+     "ret": 1.2177
+    },
+    {
+     "bench": 0.4774,
+     "date": "2026-11-15",
+     "ret": 0.8798
+    },
+    {
+     "bench": 0.4658,
+     "date": "2026-12-01",
+     "ret": 0.863
+    }
+   ],
+   "curve_delayed": [
+    {
+     "bench": 0.0066,
+     "date": "2020-10-17",
+     "ret": -0.0015
+    },
+    {
+     "bench": 0.0671,
+     "date": "2020-11-16",
+     "ret": -0.0918
+    },
+    {
+     "bench": 0.0895,
+     "date": "2020-12-16",
+     "ret": 0.241
+    },
+    {
+     "bench": 0.1105,
+     "date": "2021-01-15",
+     "ret": 0.5151
+    },
+    {
+     "bench": 0.0903,
+     "date": "2021-02-14",
+     "ret": 0.3754
+    },
+    {
+     "bench": 0.0614,
+     "date": "2021-03-16",
+     "ret": 0.1396
+    },
+    {
+     "bench": 0.1186,
+     "date": "2021-04-15",
+     "ret": 0.1824
+    },
+    {
+     "bench": 0.1177,
+     "date": "2021-05-15",
+     "ret": 0.2335
+    },
+    {
+     "bench": 0.1439,
+     "date": "2021-06-14",
+     "ret": 0.3492
+    },
+    {
+     "bench": 0.0915,
+     "date": "2021-07-14",
+     "ret": 0.2068
+    },
+    {
+     "bench": 0.1157,
+     "date": "2021-08-13",
+     "ret": 0.2964
+    },
+    {
+     "bench": 0.1052,
+     "date": "2021-09-12",
+     "ret": 0.3067
+    },
+    {
+     "bench": 0.0765,
+     "date": "2021-10-12",
+     "ret": 0.2543
+    },
+    {
+     "bench": 0.1514,
+     "date": "2021-11-11",
+     "ret": 0.4257
+    },
+    {
+     "bench": 0.1583,
+     "date": "2021-12-11",
+     "ret": 0.2947
+    },
+    {
+     "bench": 0.1598,
+     "date": "2022-01-10",
+     "ret": 0.263
+    },
+    {
+     "bench": 0.1399,
+     "date": "2022-02-09",
+     "ret": 0.2615
+    },
+    {
+     "bench": -0.0083,
+     "date": "2022-03-11",
+     "ret": -0.0006
+    },
+    {
+     "bench": 0.0355,
+     "date": "2022-04-10",
+     "ret": 0.0462
+    },
+    {
+     "bench": -0.0606,
+     "date": "2022-05-10",
+     "ret": -0.1097
+    },
+    {
+     "bench": -0.0551,
+     "date": "2022-06-09",
+     "ret": -0.1248
+    },
+    {
+     "bench": -0.0917,
+     "date": "2022-07-09",
+     "ret": -0.1581
+    },
+    {
+     "bench": -0.0111,
+     "date": "2022-08-08",
+     "ret": -0.0211
+    },
+    {
+     "bench": -0.0475,
+     "date": "2022-09-07",
+     "ret": -0.0805
+    },
+    {
+     "bench": -0.1277,
+     "date": "2022-10-07",
+     "ret": -0.1964
+    },
+    {
+     "bench": -0.0719,
+     "date": "2022-11-06",
+     "ret": -0.1889
+    },
+    {
+     "bench": -0.038,
+     "date": "2022-12-06",
+     "ret": -0.1675
+    },
+    {
+     "bench": -0.0691,
+     "date": "2023-01-05",
+     "ret": -0.2571
+    },
+    {
+     "bench": 0.0056,
+     "date": "2023-02-04",
+     "ret": -0.0745
+    },
+    {
+     "bench": -0.0075,
+     "date": "2023-03-06",
+     "ret": -0.0774
+    },
+    {
+     "bench": 0.004,
+     "date": "2023-04-05",
+     "ret": -0.0443
+    },
+    {
+     "bench": 0.0162,
+     "date": "2023-05-05",
+     "ret": -0.0196
+    },
+    {
+     "bench": 0.0518,
+     "date": "2023-06-04",
+     "ret": 0.1086
+    },
+    {
+     "bench": 0.0926,
+     "date": "2023-07-04",
+     "ret": 0.1471
+    },
+    {
+     "bench": 0.1067,
+     "date": "2023-08-03",
+     "ret": 0.1601
+    },
+    {
+     "bench": 0.1077,
+     "date": "2023-09-02",
+     "ret": 0.1956
+    },
+    {
+     "bench": 0.0573,
+     "date": "2023-10-02",
+     "ret": 0.135
+    },
+    {
+     "bench": 0.0458,
+     "date": "2023-11-01",
+     "ret": 0.0846
+    },
+    {
+     "bench": 0.136,
+     "date": "2023-12-01",
+     "ret": 0.1953
+    },
+    {
+     "bench": 0.1595,
+     "date": "2023-12-31",
+     "ret": 0.1986
+    },
+    {
+     "bench": 0.1914,
+     "date": "2024-01-30",
+     "ret": 0.3514
+    },
+    {
+     "bench": 0.2331,
+     "date": "2024-02-29",
+     "ret": 0.4936
+    },
+    {
+     "bench": 0.2713,
+     "date": "2024-03-30",
+     "ret": 0.6222
+    },
+    {
+     "bench": 0.2418,
+     "date": "2024-04-29",
+     "ret": 0.6103
+    },
+    {
+     "bench": 0.2809,
+     "date": "2024-05-29",
+     "ret": 0.8793
+    },
+    {
+     "bench": 0.3292,
+     "date": "2024-06-28",
+     "ret": 1.0015
+    },
+    {
+     "bench": 0.2502,
+     "date": "2024-07-28",
+     "ret": 0.6388
+    },
+    {
+     "bench": 0.2611,
+     "date": "2024-08-27",
+     "ret": 0.7254
+    },
+    {
+     "bench": 0.288,
+     "date": "2024-09-26",
+     "ret": 0.7106
+    },
+    {
+     "bench": 0.3065,
+     "date": "2024-10-26",
+     "ret": 0.8598
+    },
+    {
+     "bench": 0.3427,
+     "date": "2024-11-25",
+     "ret": 0.8467
+    },
+    {
+     "bench": 0.338,
+     "date": "2024-12-25",
+     "ret": 0.9395
+    },
+    {
+     "bench": 0.3481,
+     "date": "2025-01-24",
+     "ret": 0.9312
+    },
+    {
+     "bench": 0.325,
+     "date": "2025-02-23",
+     "ret": 0.7945
+    },
+    {
+     "bench": 0.2821,
+     "date": "2025-03-25",
+     "ret": 0.6699
+    },
+    {
+     "bench": 0.2203,
+     "date": "2025-04-24",
+     "ret": 0.5222
+    },
+    {
+     "bench": 0.3159,
+     "date": "2025-05-24",
+     "ret": 0.8285
+    },
+    {
+     "bench": 0.339,
+     "date": "2025-06-23",
+     "ret": 0.9085
+    },
+    {
+     "bench": 0.3219,
+     "date": "2025-07-23",
+     "ret": 0.9107
+    },
+    {
+     "bench": 0.3444,
+     "date": "2025-08-22",
+     "ret": 0.9811
+    },
+    {
+     "bench": 0.3919,
+     "date": "2025-09-21",
+     "ret": 1.129
+    },
+    {
+     "bench": 0.4009,
+     "date": "2025-10-21",
+     "ret": 1.1265
+    },
+    {
+     "bench": 0.3628,
+     "date": "2025-11-20",
+     "ret": 1.1447
+    },
+    {
+     "bench": 0.4326,
+     "date": "2025-12-20",
+     "ret": 1.1888
+    },
+    {
+     "bench": 0.4178,
+     "date": "2026-01-19",
+     "ret": 1.1277
+    },
+    {
+     "bench": 0.3892,
+     "date": "2026-02-18",
+     "ret": 1.0516
+    },
+    {
+     "bench": 0.3312,
+     "date": "2026-03-20",
+     "ret": 0.9238
+    },
+    {
+     "bench": 0.4285,
+     "date": "2026-04-19",
+     "ret": 1.2219
+    },
+    {
+     "bench": 0.4689,
+     "date": "2026-05-19",
+     "ret": 1.3767
+    },
+    {
+     "bench": 0.4931,
+     "date": "2026-06-18",
+     "ret": 1.3121
+    },
+    {
+     "bench": 0.4855,
+     "date": "2026-07-18",
+     "ret": 1.2357
+    },
+    {
+     "bench": 0.5351,
+     "date": "2026-08-17",
+     "ret": 1.3628
+    },
+    {
+     "bench": 0.4797,
+     "date": "2026-09-16",
+     "ret": 1.2005
+    },
+    {
+     "bench": 0.4975,
+     "date": "2026-10-16",
+     "ret": 1.1742
+    },
+    {
+     "bench": 0.46,
+     "date": "2026-11-15",
+     "ret": 0.831
+    },
+    {
+     "bench": 0.4487,
+     "date": "2026-12-01",
+     "ret": 0.8141
+    }
+   ],
+   "district": "CA11",
+   "global": {
+    "bench": 0.4658,
+    "excess": 0.3972,
+    "excess_delayed": 0.3654,
+    "invested": 92350050,
+    "ret": 0.863,
+    "ret_delayed": 0.8141,
+    "trades": 58
+   },
+   "last_disclosure": "2026-11-09",
+   "name": "Nancy Pelosi",
+   "overlap_pct_12m": 0.0,
+   "party": "D",
+   "portfolio_usd": 152061345,
+   "recent_trades": [
+    {
+     "amountLabel": "$50,001 - $100,000",
+     "assetDescription": "Warner Bros Discover Inc",
+     "assetType": "Stock",
+     "disclosureDate": "2026-11-09",
+     "overlap": false,
+     "owner": "Spouse",
+     "sectors": [],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035780.pdf",
+     "ticker": "WBD",
+     "transactionDate": "2026-10-07",
+     "type": "Sale"
+    },
+    {
+     "amountLabel": "$500,001 - $1,000,000",
+     "assetDescription": "Bloom Energy Corp",
+     "assetType": "Stock Option",
+     "disclosureDate": "2026-08-24",
+     "overlap": false,
+     "owner": "Spouse",
+     "sectors": [
+      "tech"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035143.pdf",
+     "ticker": "BE",
+     "transactionDate": "2026-07-28",
+     "type": "Purchase"
+    },
+    {
+     "amountLabel": "$500,001 - $1,000,000",
+     "assetDescription": "Bloom Energy Corp",
+     "assetType": "Stock",
+     "disclosureDate": "2026-08-24",
+     "overlap": false,
+     "owner": "Spouse",
+     "sectors": [
+      "tech"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035143.pdf",
+     "ticker": "BE",
+     "transactionDate": "2026-07-28",
+     "type": "Purchase"
+    },
+    {
+     "amountLabel": "$500,001 - $1,000,000",
+     "assetDescription": "Intel Corp",
+     "assetType": "Stock",
+     "disclosureDate": "2026-08-24",
+     "overlap": false,
+     "owner": "Spouse",
+     "sectors": [
+      "tech"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035143.pdf",
+     "ticker": "INTC",
+     "transactionDate": "2026-07-24",
+     "type": "Purchase"
+    },
+    {
+     "amountLabel": "$1,000,001 - $5,000,000",
+     "assetDescription": "Bloom Energy Corp",
+     "assetType": "Stock",
+     "disclosureDate": "2026-08-24",
+     "overlap": false,
+     "owner": "Spouse",
+     "sectors": [
+      "tech"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035143.pdf",
+     "ticker": "BE",
+     "transactionDate": "2026-07-24",
+     "type": "Purchase"
+    },
+    {
+     "amountLabel": "$250,001 - $500,000",
+     "assetDescription": "Intel Corp",
+     "assetType": "Stock Option",
+     "disclosureDate": "2026-08-24",
+     "overlap": false,
+     "owner": "Spouse",
+     "sectors": [
+      "tech"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035143.pdf",
+     "ticker": "INTC",
+     "transactionDate": "2026-07-24",
+     "type": "Purchase"
+    },
+    {
+     "amountLabel": "$1,000,001 - $5,000,000",
+     "assetDescription": "Bloom Energy Corp",
+     "assetType": "Stock Option",
+     "disclosureDate": "2026-08-24",
+     "overlap": false,
+     "owner": "Spouse",
+     "sectors": [
+      "tech"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035143.pdf",
+     "ticker": "BE",
+     "transactionDate": "2026-07-24",
+     "type": "Purchase"
+    },
+    {
+     "amountLabel": "$500,001 - $1,000,000",
+     "assetDescription": "Uber Technologies Inc",
+     "assetType": "Stock Option",
+     "disclosureDate": "2026-06-24",
+     "overlap": false,
+     "owner": "Spouse",
+     "sectors": [],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034836.pdf",
+     "ticker": "UBER",
+     "transactionDate": "2026-05-29",
+     "type": "Purchase"
+    },
+    {
+     "amountLabel": "$1,000,001 - $5,000,000",
+     "assetDescription": "Intel Corp",
+     "assetType": "Stock Option",
+     "disclosureDate": "2026-06-24",
+     "overlap": false,
+     "owner": "Spouse",
+     "sectors": [
+      "tech"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034836.pdf",
+     "ticker": "INTC",
+     "transactionDate": "2026-05-29",
+     "type": "Purchase"
+    },
+    {
+     "amountLabel": "$1,000,001 - $5,000,000",
+     "assetDescription": "AllianceBernstein Holding L.P. (25,000 sh, new)",
+     "assetType": "Stock",
+     "disclosureDate": "2026-01-23",
+     "overlap": false,
+     "owner": "Spouse",
+     "sectors": [
+      "finance"
+     ],
+     "sourceLink": null,
+     "ticker": "AB",
+     "transactionDate": "2026-01-16",
+     "type": "Purchase"
+    },
+    {
+     "amountLabel": "$100,001 - $250,000",
+     "assetDescription": "Vistra Corp - exercised 50 calls @ $50 → 5,000 sh",
+     "assetType": "Stock",
+     "disclosureDate": "2026-01-23",
+     "overlap": false,
+     "owner": "Spouse",
+     "sectors": [
+      "utilities"
+     ],
+     "sourceLink": null,
+     "ticker": "VST",
+     "transactionDate": "2026-01-16",
+     "type": "Purchase"
+    },
+    {
+     "amountLabel": "$50,001 - $100,000",
+     "assetDescription": "Tempus AI Inc - exercised 50 calls @ $20 → 5,000 sh",
+     "assetType": "Stock",
+     "disclosureDate": "2026-01-23",
+     "overlap": false,
+     "owner": "Spouse",
+     "sectors": [
+      "tech"
+     ],
+     "sourceLink": null,
+     "ticker": "TEM",
+     "transactionDate": "2026-01-16",
+     "type": "Purchase"
+    },
+    {
+     "amountLabel": "$250,001 - $500,000",
+     "assetDescription": "NVIDIA Corporation - Common Stock",
+     "assetType": "Stock",
+     "disclosureDate": "2026-01-23",
+     "overlap": false,
+     "owner": "Spouse",
+     "sectors": [
+      "tech"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033725.pdf",
+     "ticker": "NVDA",
+     "transactionDate": "2026-01-16",
+     "type": "Purchase"
+    },
+    {
+     "amountLabel": "$1,000,001 - $5,000,000",
+     "assetDescription": "AllianceBernstein Holding L.P. Units",
+     "assetType": "Stock",
+     "disclosureDate": "2026-01-23",
+     "overlap": false,
+     "owner": "Spouse",
+     "sectors": [
+      "finance"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033725.pdf",
+     "ticker": "AB",
+     "transactionDate": "2026-01-16",
+     "type": "Purchase"
+    },
+    {
+     "amountLabel": "$500,001 - $1,000,000",
+     "assetDescription": "Alphabet Inc. - Class A Common Stock",
+     "assetType": "Stock",
+     "disclosureDate": "2026-01-23",
+     "overlap": false,
+     "owner": "Spouse",
+     "sectors": [
+      "tech"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033725.pdf",
+     "ticker": "GOOGL",
+     "transactionDate": "2026-01-16",
+     "type": "Purchase"
+    },
+    {
+     "amountLabel": "$500,001 - $1,000,000",
+     "assetDescription": "Amazon.com, Inc. - Common Stock",
+     "assetType": "Stock",
+     "disclosureDate": "2026-01-23",
+     "overlap": false,
+     "owner": "Spouse",
+     "sectors": [
+      "retail_consumer"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033725.pdf",
+     "ticker": "AMZN",
+     "transactionDate": "2026-01-16",
+     "type": "Purchase"
+    },
+    {
+     "amountLabel": "$100,001 - $250,000",
+     "assetDescription": "Vistra Corp. Common Stock",
+     "assetType": "Stock",
+     "disclosureDate": "2026-01-23",
+     "overlap": false,
+     "owner": "Spouse",
+     "sectors": [
+      "utilities"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033725.pdf",
+     "ticker": "VST",
+     "transactionDate": "2026-01-16",
+     "type": "Purchase"
+    },
+    {
+     "amountLabel": "$50,001 - $100,000",
+     "assetDescription": "Tempus AI, Inc. - Class A Common",
+     "assetType": "Stock",
+     "disclosureDate": "2026-01-23",
+     "overlap": false,
+     "owner": "Spouse",
+     "sectors": [
+      "tech"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033725.pdf",
+     "ticker": "TEM",
+     "transactionDate": "2026-01-16",
+     "type": "Purchase"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "Versant Media Group, Inc. - Class A Common Stock",
+     "assetType": "Stock",
+     "disclosureDate": "2026-01-23",
+     "overlap": false,
+     "owner": "Spouse",
+     "sectors": [],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033725.pdf",
+     "ticker": "VSNT",
+     "transactionDate": "2026-01-02",
+     "type": "Exchange"
+    },
+    {
+     "amountLabel": "$250,001 - $500,000",
+     "assetDescription": "PayPal Holdings Inc - Common Stock (full exit)",
+     "assetType": "Stock",
+     "disclosureDate": "2026-01-23",
+     "overlap": false,
+     "owner": "Spouse",
+     "sectors": [],
+     "sourceLink": null,
+     "ticker": "PYPL",
+     "transactionDate": "2025-12-30",
+     "type": "Sale"
+    },
+    {
+     "amountLabel": "$1,000,001 - $5,000,000",
+     "assetDescription": "Walt Disney Co - Common Stock (full exit)",
+     "assetType": "Stock",
+     "disclosureDate": "2026-01-23",
+     "overlap": false,
+     "owner": "Spouse",
+     "sectors": [],
+     "sourceLink": null,
+     "ticker": "DIS",
+     "transactionDate": "2025-12-30",
+     "type": "Sale"
+    },
+    {
+     "amountLabel": "$250,001 - $500,000",
+     "assetDescription": "Apple Inc - Call, $100 strike, exp 2027-01-15",
+     "assetType": "Stock",
+     "disclosureDate": "2026-01-23",
+     "overlap": false,
+     "owner": "Spouse",
+     "sectors": [
+      "tech"
+     ],
+     "sourceLink": null,
+     "ticker": "AAPL",
+     "transactionDate": "2025-12-30",
+     "type": "Purchase"
+    },
+    {
+     "amountLabel": "$100,001 - $250,000",
+     "assetDescription": "NVIDIA Corp - Call, $100 strike, exp 2027-01-15",
+     "assetType": "Stock",
+     "disclosureDate": "2026-01-23",
+     "overlap": false,
+     "owner": "Spouse",
+     "sectors": [
+      "tech"
+     ],
+     "sourceLink": null,
+     "ticker": "NVDA",
+     "transactionDate": "2025-12-30",
+     "type": "Purchase"
+    },
+    {
+     "amountLabel": "$100,001 - $250,000",
+     "assetDescription": "Amazon.com Inc - Call, $120 strike, exp 2027-01-15",
+     "assetType": "Stock",
+     "disclosureDate": "2026-01-23",
+     "overlap": false,
+     "owner": "Spouse",
+     "sectors": [
+      "retail_consumer"
+     ],
+     "sourceLink": null,
+     "ticker": "AMZN",
+     "transactionDate": "2025-12-30",
+     "type": "Purchase"
+    },
+    {
+     "amountLabel": "$250,001 - $500,000",
+     "assetDescription": "Alphabet Inc - Call, $150 strike, exp 2027-01-15",
+     "assetType": "Stock",
+     "disclosureDate": "2026-01-23",
+     "overlap": false,
+     "owner": "Spouse",
+     "sectors": [
+      "tech"
+     ],
+     "sourceLink": null,
+     "ticker": "GOOGL",
+     "transactionDate": "2025-12-30",
+     "type": "Purchase"
+    }
+   ],
+   "selected": true,
+   "skipped_trades": 6,
+   "slug": "nancy-pelosi",
+   "top_positions": [
+    {
+     "ticker": "NVDA",
+     "value": 71309013
+    },
+    {
+     "ticker": "AVGO",
+     "value": 36037711
+    },
+    {
+     "ticker": "AB",
+     "value": 9143905
+    },
+    {
+     "ticker": "GOOG",
+     "value": 8526787
+    },
+    {
+     "ticker": "GOOGL",
+     "value": 8467816
+    },
+    {
+     "ticker": "CRWD",
+     "value": 5460123
+    },
+    {
+     "ticker": "BE",
+     "value": 3987173
+    },
+    {
+     "ticker": "DIS",
+     "value": 2405994
+    },
+    {
+     "ticker": "TSLA",
+     "value": 1943756
+    },
+    {
+     "ticker": "AXP",
+     "value": 1582802
+    }
+   ],
+   "tracefour_url": "https://tracefour.com/congress/nancy-pelosi",
+   "truncated": false,
+   "watched_sectors": [],
+   "year": {
+    "bench": 0.0447,
+    "excess": -0.1179,
+    "excess_delayed": -0.1251,
+    "gap": 0.0249,
+    "median_lag_days": 24,
+    "ret": -0.0732,
+    "ret_delayed": -0.0981,
+    "trades": 16
+   }
+  },
+  {
+   "chamber": "house",
+   "checks": {
+    "active": true,
+    "beats_index": true,
+    "copyable": true,
+    "portfolio": true
+   },
+   "committees": [
+    {
+     "code": "HSAS",
+     "name": "House Committee on Armed Services"
+    },
+    {
+     "code": "HSGO",
+     "name": "House Committee on Oversight and Government Reform"
+    },
+    {
+     "code": "HSZS",
+     "name": "House Select Committee on the Strategic Competition Between the United States and the Chinese Communist Party"
+    }
+   ],
+   "coverage_start": "2026-09-04",
+   "curve": [
+    {
+     "bench": 0.0,
+     "date": "2026-09-04",
+     "ret": 0.0
+    },
+    {
+     "bench": 0.0093,
+     "date": "2026-10-04",
+     "ret": -0.0086
+    },
+    {
+     "bench": -0.0168,
+     "date": "2026-11-03",
+     "ret": 0.035
+    },
+    {
+     "bench": -0.0393,
+     "date": "2026-12-01",
+     "ret": 0.0352
+    }
+   ],
+   "curve_delayed": [
+    {
+     "bench": -0.025,
+     "date": "2026-11-03",
+     "ret": 0.0572
+    },
+    {
+     "bench": -0.0266,
+     "date": "2026-12-01",
+     "ret": 0.0428
+    }
+   ],
+   "district": "CA17",
+   "global": {
+    "bench": -0.0393,
+    "excess": 0.0745,
+    "excess_delayed": 0.0694,
+    "invested": 2802240,
+    "ret": 0.0352,
+    "ret_delayed": 0.0428,
+    "trades": 291
+   },
+   "last_disclosure": "2026-11-09",
+   "name": "Ro Khanna",
+   "overlap_pct_12m": 0.201,
+   "party": "D",
+   "portfolio_usd": 2392553,
+   "recent_trades": [
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "Zimmer Biomet Holdings Inc",
+     "assetType": "Stock",
+     "disclosureDate": "2026-11-05",
+     "overlap": false,
+     "owner": "Other",
+     "sectors": [
+      "health"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116399.pdf",
+     "ticker": "ZBH",
+     "transactionDate": "2026-10-30",
+     "type": "Sale"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "The Cooper Cos Inc",
+     "assetType": "Stock",
+     "disclosureDate": "2026-11-05",
+     "overlap": false,
+     "owner": "Spouse",
+     "sectors": [
+      "health"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116399.pdf",
+     "ticker": "COO",
+     "transactionDate": "2026-10-30",
+     "type": "Purchase"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "Zimmer Biomet Holdings Inc",
+     "assetType": "Stock",
+     "disclosureDate": "2026-11-05",
+     "overlap": false,
+     "owner": "Spouse",
+     "sectors": [
+      "health"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116399.pdf",
+     "ticker": "ZBH",
+     "transactionDate": "2026-10-30",
+     "type": "Sale"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "TENABLE HOLDINGS INC",
+     "assetType": "Stock",
+     "disclosureDate": "2026-11-05",
+     "overlap": true,
+     "owner": "Spouse",
+     "sectors": [
+      "tech"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116399.pdf",
+     "ticker": "TENB",
+     "transactionDate": "2026-10-29",
+     "type": "Sale"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "Graphic Packaging Holding Co",
+     "assetType": "Stock",
+     "disclosureDate": "2026-11-05",
+     "overlap": false,
+     "owner": "Other",
+     "sectors": [],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116399.pdf",
+     "ticker": "GPK",
+     "transactionDate": "2026-10-28",
+     "type": "Sale"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "Graphic Packaging Holding Co",
+     "assetType": "Stock",
+     "disclosureDate": "2026-11-05",
+     "overlap": false,
+     "owner": "Spouse",
+     "sectors": [],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116399.pdf",
+     "ticker": "GPK",
+     "transactionDate": "2026-10-28",
+     "type": "Sale"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "TENABLE HOLDINGS INC",
+     "assetType": "Stock",
+     "disclosureDate": "2026-11-05",
+     "overlap": true,
+     "owner": "Spouse",
+     "sectors": [
+      "tech"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116399.pdf",
+     "ticker": "TENB",
+     "transactionDate": "2026-10-28",
+     "type": "Sale"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "Meta Platforms Inc",
+     "assetType": "Stock",
+     "disclosureDate": "2026-11-05",
+     "overlap": true,
+     "owner": "Other",
+     "sectors": [
+      "tech"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116399.pdf",
+     "ticker": "META",
+     "transactionDate": "2026-10-28",
+     "type": "Purchase"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "Alphabet Inc",
+     "assetType": "Stock",
+     "disclosureDate": "2026-11-05",
+     "overlap": true,
+     "owner": "Other",
+     "sectors": [
+      "tech"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116399.pdf",
+     "ticker": "GOOGL",
+     "transactionDate": "2026-10-28",
+     "type": "Purchase"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "LUMENTUM HOLDINGSING CMN",
+     "assetType": "Stock",
+     "disclosureDate": "2026-11-05",
+     "overlap": true,
+     "owner": "Other",
+     "sectors": [
+      "tech"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116399.pdf",
+     "ticker": "LITE",
+     "transactionDate": "2026-10-28",
+     "type": "Purchase"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "Dell Technologies Inc",
+     "assetType": "Stock",
+     "disclosureDate": "2026-11-05",
+     "overlap": true,
+     "owner": "Other",
+     "sectors": [
+      "tech"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116399.pdf",
+     "ticker": "DELL",
+     "transactionDate": "2026-10-28",
+     "type": "Sale"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "Microsoft Corp",
+     "assetType": "Stock",
+     "disclosureDate": "2026-11-05",
+     "overlap": true,
+     "owner": "Other",
+     "sectors": [
+      "tech"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116399.pdf",
+     "ticker": "MSFT",
+     "transactionDate": "2026-10-28",
+     "type": "Sale"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "Graphic Packaging Holding Co",
+     "assetType": "Stock",
+     "disclosureDate": "2026-11-05",
+     "overlap": false,
+     "owner": "Other",
+     "sectors": [],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116399.pdf",
+     "ticker": "GPK",
+     "transactionDate": "2026-10-27",
+     "type": "Sale"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "Graphic Packaging Holding Co",
+     "assetType": "Stock",
+     "disclosureDate": "2026-11-05",
+     "overlap": false,
+     "owner": "Spouse",
+     "sectors": [],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116399.pdf",
+     "ticker": "GPK",
+     "transactionDate": "2026-10-27",
+     "type": "Sale"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "TENABLE HOIDINGS INC CMN",
+     "assetType": "Stock",
+     "disclosureDate": "2026-11-05",
+     "overlap": true,
+     "owner": "Spouse",
+     "sectors": [
+      "tech"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116399.pdf",
+     "ticker": "TENB",
+     "transactionDate": "2026-10-27",
+     "type": "Sale"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "TENABLE HOLDINGS INC",
+     "assetType": "Stock",
+     "disclosureDate": "2026-11-05",
+     "overlap": true,
+     "owner": "Other",
+     "sectors": [
+      "tech"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116399.pdf",
+     "ticker": "TENB",
+     "transactionDate": "2026-10-26",
+     "type": "Sale"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "TENABLE HOLDINGS INC",
+     "assetType": "Stock",
+     "disclosureDate": "2026-11-05",
+     "overlap": true,
+     "owner": "Spouse",
+     "sectors": [
+      "tech"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116399.pdf",
+     "ticker": "TENB",
+     "transactionDate": "2026-10-26",
+     "type": "Sale"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "FactSet Research Systems Inc",
+     "assetType": "Stock",
+     "disclosureDate": "2026-11-05",
+     "overlap": true,
+     "owner": "Other",
+     "sectors": [
+      "tech"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116399.pdf",
+     "ticker": "FDS",
+     "transactionDate": "2026-10-22",
+     "type": "Sale"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "FactSet Research Systems Inc",
+     "assetType": "Stock",
+     "disclosureDate": "2026-11-05",
+     "overlap": true,
+     "owner": "Spouse",
+     "sectors": [
+      "tech"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116399.pdf",
+     "ticker": "FDS",
+     "transactionDate": "2026-10-22",
+     "type": "Sale"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "Graphic Packaging Holding Co",
+     "assetType": "Stock",
+     "disclosureDate": "2026-11-05",
+     "overlap": false,
+     "owner": "Other",
+     "sectors": [],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116399.pdf",
+     "ticker": "GPK",
+     "transactionDate": "2026-10-21",
+     "type": "Sale"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "MAPLEBEAR INC",
+     "assetType": "Stock",
+     "disclosureDate": "2026-11-05",
+     "overlap": false,
+     "owner": "Other",
+     "sectors": [],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116399.pdf",
+     "ticker": "CART",
+     "transactionDate": "2026-10-21",
+     "type": "Sale"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "The Cooper Cos Inc",
+     "assetType": "Stock",
+     "disclosureDate": "2026-11-05",
+     "overlap": false,
+     "owner": "Spouse",
+     "sectors": [
+      "health"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116399.pdf",
+     "ticker": "COO",
+     "transactionDate": "2026-10-21",
+     "type": "Purchase"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "Graphic Packaging Holding Co",
+     "assetType": "Stock",
+     "disclosureDate": "2026-11-05",
+     "overlap": false,
+     "owner": "Spouse",
+     "sectors": [],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116399.pdf",
+     "ticker": "GPK",
+     "transactionDate": "2026-10-21",
+     "type": "Sale"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "MAPLEBEAR INC",
+     "assetType": "Stock",
+     "disclosureDate": "2026-11-05",
+     "overlap": false,
+     "owner": "Spouse",
+     "sectors": [],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116399.pdf",
+     "ticker": "CART",
+     "transactionDate": "2026-10-21",
+     "type": "Sale"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "TENABLE HOLDINGS INC",
+     "assetType": "Stock",
+     "disclosureDate": "2026-11-05",
+     "overlap": true,
+     "owner": "Spouse",
+     "sectors": [
+      "tech"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116399.pdf",
+     "ticker": "TENB",
+     "transactionDate": "2026-10-21",
+     "type": "Sale"
+    }
+   ],
+   "selected": true,
+   "skipped_trades": 206,
+   "slug": "ro-khanna",
+   "top_positions": [
+    {
+     "ticker": "TSLA",
+     "value": 83668
+    },
+    {
+     "ticker": "TJX",
+     "value": 78739
+    },
+    {
+     "ticker": "COO",
+     "value": 78033
+    },
+    {
+     "ticker": "COST",
+     "value": 67087
+    },
+    {
+     "ticker": "PEP",
+     "value": 66056
+    },
+    {
+     "ticker": "IDXX",
+     "value": 56423
+    },
+    {
+     "ticker": "MTD",
+     "value": 55168
+    },
+    {
+     "ticker": "DHI",
+     "value": 54724
+    },
+    {
+     "ticker": "PFE",
+     "value": 50138
+    },
+    {
+     "ticker": "CHWY",
+     "value": 49266
+    }
+   ],
+   "tracefour_url": "https://tracefour.com/congress/ro-khanna",
+   "truncated": true,
+   "watched_sectors": [
+    "defense",
+    "tech"
+   ],
+   "year": {
+    "bench": -0.0393,
+    "excess": 0.0745,
+    "excess_delayed": 0.0694,
+    "gap": 0.0075,
+    "median_lag_days": 23,
+    "ret": 0.0352,
+    "ret_delayed": 0.0428,
+    "trades": 291
+   }
+  },
+  {
+   "chamber": "house",
+   "checks": {
+    "active": false,
+    "beats_index": true,
+    "copyable": false,
+    "portfolio": true
+   },
+   "committees": [
+    {
+     "code": "HSPW",
+     "name": "House Committee on Transportation and Infrastructure"
+    },
+    {
+     "code": "HSSM",
+     "name": "House Committee on Small Business"
+    }
+   ],
+   "coverage_start": "2021-01-20",
+   "curve": [
+    {
+     "bench": 0.0,
+     "date": "2021-01-21",
+     "ret": 0.0
+    },
+    {
+     "bench": 0.0085,
+     "date": "2021-02-20",
+     "ret": 0.0071
+    },
+    {
+     "bench": 0.0264,
+     "date": "2021-03-22",
+     "ret": -0.0163
+    },
+    {
+     "bench": 0.0726,
+     "date": "2021-04-21",
+     "ret": -0.0205
+    },
+    {
+     "bench": 0.0486,
+     "date": "2021-05-21",
+     "ret": -0.0391
+    },
+    {
+     "bench": 0.0557,
+     "date": "2021-06-20",
+     "ret": -0.0226
+    },
+    {
+     "bench": 0.0737,
+     "date": "2021-07-20",
+     "ret": -0.0032
+    },
+    {
+     "bench": 0.0869,
+     "date": "2021-08-19",
+     "ret": 0.0133
+    },
+    {
+     "bench": 0.0671,
+     "date": "2021-09-18",
+     "ret": -0.0012
+    },
+    {
+     "bench": 0.0994,
+     "date": "2021-10-18",
+     "ret": 0.0069
+    },
+    {
+     "bench": 0.1423,
+     "date": "2021-11-17",
+     "ret": 0.0556
+    },
+    {
+     "bench": 0.1131,
+     "date": "2021-12-17",
+     "ret": 0.0276
+    },
+    {
+     "bench": 0.105,
+     "date": "2022-01-16",
+     "ret": 0.0302
+    },
+    {
+     "bench": 0.0762,
+     "date": "2022-02-15",
+     "ret": -0.0024
+    },
+    {
+     "bench": 0.0602,
+     "date": "2022-03-17",
+     "ret": -0.0201
+    },
+    {
+     "bench": 0.056,
+     "date": "2022-04-16",
+     "ret": -0.0061
+    },
+    {
+     "bench": -0.0353,
+     "date": "2022-05-16",
+     "ret": -0.0698
+    },
+    {
+     "bench": -0.0716,
+     "date": "2022-06-15",
+     "ret": -0.1038
+    },
+    {
+     "bench": -0.053,
+     "date": "2022-07-15",
+     "ret": -0.0775
+    },
+    {
+     "bench": 0.0545,
+     "date": "2022-08-14",
+     "ret": 0.019
+    },
+    {
+     "bench": -0.0334,
+     "date": "2022-09-13",
+     "ret": -0.0593
+    },
+    {
+     "bench": -0.0964,
+     "date": "2022-10-13",
+     "ret": -0.1299
+    },
+    {
+     "bench": -0.0244,
+     "date": "2022-11-12",
+     "ret": -0.0327
+    },
+    {
+     "bench": -0.015,
+     "date": "2022-12-12",
+     "ret": -0.0195
+    },
+    {
+     "bench": -0.019,
+     "date": "2023-01-11",
+     "ret": -0.0262
+    },
+    {
+     "bench": 0.0121,
+     "date": "2023-02-10",
+     "ret": -0.0087
+    },
+    {
+     "bench": -0.0442,
+     "date": "2023-03-12",
+     "ret": -0.0536
+    },
+    {
+     "bench": 0.0201,
+     "date": "2023-04-11",
+     "ret": 0.0055
+    },
+    {
+     "bench": 0.0261,
+     "date": "2023-05-11",
+     "ret": -0.0006
+    },
+    {
+     "bench": 0.0801,
+     "date": "2023-06-10",
+     "ret": 0.0318
+    },
+    {
+     "bench": 0.0987,
+     "date": "2023-07-10",
+     "ret": 0.0399
+    },
+    {
+     "bench": 0.114,
+     "date": "2023-08-09",
+     "ret": 0.057
+    },
+    {
+     "bench": 0.1134,
+     "date": "2023-09-08",
+     "ret": 0.0435
+    },
+    {
+     "bench": 0.0841,
+     "date": "2023-10-08",
+     "ret": 0.0044
+    },
+    {
+     "bench": 0.0958,
+     "date": "2023-11-07",
+     "ret": 0.02
+    },
+    {
+     "bench": 0.1492,
+     "date": "2023-12-07",
+     "ret": 0.076
+    },
+    {
+     "bench": 0.1951,
+     "date": "2024-01-06",
+     "ret": 0.1291
+    },
+    {
+     "bench": 0.2403,
+     "date": "2024-02-05",
+     "ret": 0.1541
+    },
+    {
+     "bench": 0.2836,
+     "date": "2024-03-06",
+     "ret": 0.2052
+    },
+    {
+     "bench": 0.3095,
+     "date": "2024-04-05",
+     "ret": 0.1893
+    },
+    {
+     "bench": 0.2884,
+     "date": "2024-05-05",
+     "ret": 0.1806
+    },
+    {
+     "bench": 0.3025,
+     "date": "2024-06-04",
+     "ret": 0.2051
+    },
+    {
+     "bench": 0.3558,
+     "date": "2024-07-04",
+     "ret": 0.2346
+    },
+    {
+     "bench": 0.2647,
+     "date": "2024-08-03",
+     "ret": 0.1636
+    },
+    {
+     "bench": 0.3495,
+     "date": "2024-09-02",
+     "ret": 0.2402
+    },
+    {
+     "bench": 0.3698,
+     "date": "2024-10-02",
+     "ret": 0.2717
+    },
+    {
+     "bench": 0.3098,
+     "date": "2024-11-01",
+     "ret": 0.2234
+    },
+    {
+     "bench": 0.3184,
+     "date": "2024-12-01",
+     "ret": 0.2413
+    },
+    {
+     "bench": 0.2648,
+     "date": "2024-12-31",
+     "ret": 0.1721
+    },
+    {
+     "bench": 0.2542,
+     "date": "2025-01-30",
+     "ret": 0.1794
+    },
+    {
+     "bench": 0.2015,
+     "date": "2025-03-01",
+     "ret": 0.1476
+    },
+    {
+     "bench": 0.1449,
+     "date": "2025-03-31",
+     "ret": 0.0993
+    },
+    {
+     "bench": 0.1278,
+     "date": "2025-04-30",
+     "ret": 0.0915
+    },
+    {
+     "bench": 0.1631,
+     "date": "2025-05-30",
+     "ret": 0.1274
+    },
+    {
+     "bench": 0.2181,
+     "date": "2025-06-29",
+     "ret": 0.1768
+    },
+    {
+     "bench": 0.2512,
+     "date": "2025-07-29",
+     "ret": 0.2069
+    },
+    {
+     "bench": 0.264,
+     "date": "2025-08-28",
+     "ret": 0.2261
+    },
+    {
+     "bench": 0.292,
+     "date": "2025-09-27",
+     "ret": 0.2778
+    },
+    {
+     "bench": 0.321,
+     "date": "2025-10-27",
+     "ret": 0.3421
+    },
+    {
+     "bench": 0.3029,
+     "date": "2025-11-26",
+     "ret": 0.3128
+    },
+    {
+     "bench": 0.3271,
+     "date": "2025-12-26",
+     "ret": 0.3448
+    },
+    {
+     "bench": 0.3318,
+     "date": "2026-01-25",
+     "ret": 0.399
+    },
+    {
+     "bench": 0.3214,
+     "date": "2026-02-24",
+     "ret": 0.431
+    },
+    {
+     "bench": 0.2438,
+     "date": "2026-03-26",
+     "ret": 0.3408
+    },
+    {
+     "bench": 0.3785,
+     "date": "2026-04-25",
+     "ret": 0.5113
+    },
+    {
+     "bench": 0.4466,
+     "date": "2026-05-25",
+     "ret": 0.6711
+    },
+    {
+     "bench": 0.4169,
+     "date": "2026-06-24",
+     "ret": 0.7132
+    },
+    {
+     "bench": 0.4279,
+     "date": "2026-07-24",
+     "ret": 0.6743
+    },
+    {
+     "bench": 0.4752,
+     "date": "2026-08-23",
+     "ret": 0.687
+    },
+    {
+     "bench": 0.498,
+     "date": "2026-09-22",
+     "ret": 0.7561
+    },
+    {
+     "bench": 0.4798,
+     "date": "2026-10-22",
+     "ret": 0.6666
+    },
+    {
+     "bench": 0.3993,
+     "date": "2026-11-21",
+     "ret": 0.5439
+    },
+    {
+     "bench": 0.4198,
+     "date": "2026-12-01",
+     "ret": 0.5684
+    }
+   ],
+   "curve_delayed": [
+    {
+     "bench": -0.0077,
+     "date": "2021-02-20",
+     "ret": -0.0206
+    },
+    {
+     "bench": 0.0099,
+     "date": "2021-03-22",
+     "ret": -0.0434
+    },
+    {
+     "bench": 0.0703,
+     "date": "2021-04-21",
+     "ret": -0.0457
+    },
+    {
+     "bench": 0.06,
+     "date": "2021-05-21",
+     "ret": -0.0713
+    },
+    {
+     "bench": 0.0477,
+     "date": "2021-06-20",
+     "ret": -0.0258
+    },
+    {
+     "bench": 0.0648,
+     "date": "2021-07-20",
+     "ret": -0.0027
+    },
+    {
+     "bench": 0.0698,
+     "date": "2021-08-19",
+     "ret": 0.0134
+    },
+    {
+     "bench": 0.0513,
+     "date": "2021-09-18",
+     "ret": -0.002
+    },
+    {
+     "bench": 0.0832,
+     "date": "2021-10-18",
+     "ret": 0.0068
+    },
+    {
+     "bench": 0.1339,
+     "date": "2021-11-17",
+     "ret": 0.0578
+    },
+    {
+     "bench": 0.11,
+     "date": "2021-12-17",
+     "ret": 0.0312
+    },
+    {
+     "bench": 0.0909,
+     "date": "2022-01-16",
+     "ret": 0.0304
+    },
+    {
+     "bench": 0.0634,
+     "date": "2022-02-15",
+     "ret": -0.0036
+    },
+    {
+     "bench": 0.0514,
+     "date": "2022-03-17",
+     "ret": -0.0259
+    },
+    {
+     "bench": 0.0473,
+     "date": "2022-04-16",
+     "ret": -0.012
+    },
+    {
+     "bench": -0.0433,
+     "date": "2022-05-16",
+     "ret": -0.076
+    },
+    {
+     "bench": -0.0932,
+     "date": "2022-06-15",
+     "ret": -0.1375
+    },
+    {
+     "bench": -0.0505,
+     "date": "2022-07-15",
+     "ret": -0.0757
+    },
+    {
+     "bench": 0.0573,
+     "date": "2022-08-14",
+     "ret": 0.0196
+    },
+    {
+     "bench": -0.0309,
+     "date": "2022-09-13",
+     "ret": -0.0587
+    },
+    {
+     "bench": -0.094,
+     "date": "2022-10-13",
+     "ret": -0.1299
+    },
+    {
+     "bench": -0.0219,
+     "date": "2022-11-12",
+     "ret": -0.0333
+    },
+    {
+     "bench": -0.0124,
+     "date": "2022-12-12",
+     "ret": -0.0203
+    },
+    {
+     "bench": -0.0164,
+     "date": "2023-01-11",
+     "ret": -0.0264
+    },
+    {
+     "bench": 0.0148,
+     "date": "2023-02-10",
+     "ret": -0.0087
+    },
+    {
+     "bench": -0.0417,
+     "date": "2023-03-12",
+     "ret": -0.0541
+    },
+    {
+     "bench": 0.0228,
+     "date": "2023-04-11",
+     "ret": 0.0052
+    },
+    {
+     "bench": 0.0288,
+     "date": "2023-05-11",
+     "ret": -0.0005
+    },
+    {
+     "bench": 0.0829,
+     "date": "2023-06-10",
+     "ret": 0.0318
+    },
+    {
+     "bench": 0.1016,
+     "date": "2023-07-10",
+     "ret": 0.0398
+    },
+    {
+     "bench": 0.1169,
+     "date": "2023-08-09",
+     "ret": 0.0571
+    },
+    {
+     "bench": 0.1163,
+     "date": "2023-09-08",
+     "ret": 0.0439
+    },
+    {
+     "bench": 0.087,
+     "date": "2023-10-08",
+     "ret": 0.0045
+    },
+    {
+     "bench": 0.0987,
+     "date": "2023-11-07",
+     "ret": 0.0206
+    },
+    {
+     "bench": 0.1522,
+     "date": "2023-12-07",
+     "ret": 0.0769
+    },
+    {
+     "bench": 0.1982,
+     "date": "2024-01-06",
+     "ret": 0.1301
+    },
+    {
+     "bench": 0.2435,
+     "date": "2024-02-05",
+     "ret": 0.1546
+    },
+    {
+     "bench": 0.287,
+     "date": "2024-03-06",
+     "ret": 0.2056
+    },
+    {
+     "bench": 0.3129,
+     "date": "2024-04-05",
+     "ret": 0.1885
+    },
+    {
+     "bench": 0.2922,
+     "date": "2024-05-05",
+     "ret": 0.179
+    },
+    {
+     "bench": 0.3062,
+     "date": "2024-06-04",
+     "ret": 0.2025
+    },
+    {
+     "bench": 0.3592,
+     "date": "2024-07-04",
+     "ret": 0.2318
+    },
+    {
+     "bench": 0.2679,
+     "date": "2024-08-03",
+     "ret": 0.1613
+    },
+    {
+     "bench": 0.353,
+     "date": "2024-09-02",
+     "ret": 0.2374
+    },
+    {
+     "bench": 0.3729,
+     "date": "2024-10-02",
+     "ret": 0.2687
+    },
+    {
+     "bench": 0.3315,
+     "date": "2024-11-01",
+     "ret": 0.2343
+    },
+    {
+     "bench": 0.3198,
+     "date": "2024-12-01",
+     "ret": 0.2386
+    },
+    {
+     "bench": 0.2674,
+     "date": "2024-12-31",
+     "ret": 0.1713
+    },
+    {
+     "bench": 0.2527,
+     "date": "2025-01-30",
+     "ret": 0.1752
+    },
+    {
+     "bench": 0.1996,
+     "date": "2025-03-01",
+     "ret": 0.1423
+    },
+    {
+     "bench": 0.144,
+     "date": "2025-03-31",
+     "ret": 0.0947
+    },
+    {
+     "bench": 0.1271,
+     "date": "2025-04-30",
+     "ret": 0.0881
+    },
+    {
+     "bench": 0.1626,
+     "date": "2025-05-30",
+     "ret": 0.1239
+    },
+    {
+     "bench": 0.2176,
+     "date": "2025-06-29",
+     "ret": 0.1726
+    },
+    {
+     "bench": 0.2506,
+     "date": "2025-07-29",
+     "ret": 0.2026
+    },
+    {
+     "bench": 0.2733,
+     "date": "2025-08-28",
+     "ret": 0.2293
+    },
+    {
+     "bench": 0.296,
+     "date": "2025-09-27",
+     "ret": 0.2764
+    },
+    {
+     "bench": 0.3289,
+     "date": "2025-10-27",
+     "ret": 0.3453
+    },
+    {
+     "bench": 0.3024,
+     "date": "2025-11-26",
+     "ret": 0.3075
+    },
+    {
+     "bench": 0.3266,
+     "date": "2025-12-26",
+     "ret": 0.339
+    },
+    {
+     "bench": 0.3312,
+     "date": "2026-01-25",
+     "ret": 0.3932
+    },
+    {
+     "bench": 0.3209,
+     "date": "2026-02-24",
+     "ret": 0.4257
+    },
+    {
+     "bench": 0.2433,
+     "date": "2026-03-26",
+     "ret": 0.336
+    },
+    {
+     "bench": 0.378,
+     "date": "2026-04-25",
+     "ret": 0.5061
+    },
+    {
+     "bench": 0.446,
+     "date": "2026-05-25",
+     "ret": 0.6661
+    },
+    {
+     "bench": 0.4163,
+     "date": "2026-06-24",
+     "ret": 0.708
+    },
+    {
+     "bench": 0.4273,
+     "date": "2026-07-24",
+     "ret": 0.6688
+    },
+    {
+     "bench": 0.4746,
+     "date": "2026-08-23",
+     "ret": 0.6812
+    },
+    {
+     "bench": 0.4974,
+     "date": "2026-09-22",
+     "ret": 0.7505
+    },
+    {
+     "bench": 0.4792,
+     "date": "2026-10-22",
+     "ret": 0.6608
+    },
+    {
+     "bench": 0.3987,
+     "date": "2026-11-21",
+     "ret": 0.539
+    },
+    {
+     "bench": 0.4192,
+     "date": "2026-12-01",
+     "ret": 0.5633
+    }
+   ],
+   "district": "GA14",
+   "global": {
+    "bench": 0.4198,
+    "excess": 0.1486,
+    "excess_delayed": 0.1441,
+    "invested": 4048457,
+    "ret": 0.5684,
+    "ret_delayed": 0.5633,
+    "trades": 458
+   },
+   "last_disclosure": "2025-12-03",
+   "name": "Marjorie Taylor Greene",
+   "overlap_pct_12m": null,
+   "party": "R",
+   "portfolio_usd": 6341410,
+   "recent_trades": [
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "ISHARES BITCOIN TRUST ETF",
+     "assetType": "ETF",
+     "disclosureDate": "2025-12-03",
+     "overlap": false,
+     "owner": "Other",
+     "sectors": [],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033570.pdf",
+     "ticker": "IBIT",
+     "transactionDate": "2025-11-21",
+     "type": "Purchase"
+    },
+    {
+     "amountLabel": "$15,001 - $50,000",
+     "assetDescription": "Automatic Data Processing Inc",
+     "assetType": "Stock",
+     "disclosureDate": "2025-11-14",
+     "overlap": false,
+     "owner": "Other",
+     "sectors": [
+      "tech"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033462.pdf",
+     "ticker": "ADP",
+     "transactionDate": "2025-11-12",
+     "type": "Purchase"
+    },
+    {
+     "amountLabel": "$15,001 - $50,000",
+     "assetDescription": "Paychex Inc",
+     "assetType": "Stock",
+     "disclosureDate": "2025-11-14",
+     "overlap": false,
+     "owner": "Other",
+     "sectors": [],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033462.pdf",
+     "ticker": "PAYX",
+     "transactionDate": "2025-11-12",
+     "type": "Purchase"
+    },
+    {
+     "amountLabel": "$15,001 - $50,000",
+     "assetDescription": "The Procter & Gamble Co",
+     "assetType": "Stock",
+     "disclosureDate": "2025-11-07",
+     "overlap": false,
+     "owner": "Other",
+     "sectors": [],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033428.pdf",
+     "ticker": "PG",
+     "transactionDate": "2025-11-06",
+     "type": "Purchase"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "The Home Depot Inc",
+     "assetType": "Stock",
+     "disclosureDate": "2025-10-29",
+     "overlap": false,
+     "owner": "Other",
+     "sectors": [
+      "retail_consumer"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033360.pdf",
+     "ticker": "HD",
+     "transactionDate": "2025-10-24",
+     "type": "Purchase"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "Blackstone Group Inc",
+     "assetType": "Stock",
+     "disclosureDate": "2025-10-29",
+     "overlap": false,
+     "owner": "Other",
+     "sectors": [
+      "finance"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033360.pdf",
+     "ticker": "BX",
+     "transactionDate": "2025-10-24",
+     "type": "Purchase"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "Chevron Corp",
+     "assetType": "Stock",
+     "disclosureDate": "2025-10-29",
+     "overlap": false,
+     "owner": "Other",
+     "sectors": [
+      "energy"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033360.pdf",
+     "ticker": "CVX",
+     "transactionDate": "2025-10-24",
+     "type": "Purchase"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "Amgen Inc",
+     "assetType": "Stock",
+     "disclosureDate": "2025-10-29",
+     "overlap": false,
+     "owner": "Other",
+     "sectors": [
+      "health"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033360.pdf",
+     "ticker": "AMGN",
+     "transactionDate": "2025-10-24",
+     "type": "Purchase"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "Cardinal Health Inc",
+     "assetType": "Stock",
+     "disclosureDate": "2025-10-29",
+     "overlap": false,
+     "owner": "Other",
+     "sectors": [
+      "health"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033360.pdf",
+     "ticker": "CAH",
+     "transactionDate": "2025-10-24",
+     "type": "Purchase"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "Occidental Petroleum Corp",
+     "assetType": "Stock",
+     "disclosureDate": "2025-10-29",
+     "overlap": false,
+     "owner": "Other",
+     "sectors": [
+      "energy"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033360.pdf",
+     "ticker": "OXY",
+     "transactionDate": "2025-10-24",
+     "type": "Purchase"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "Berkshire Hathaway Inc",
+     "assetType": "Stock",
+     "disclosureDate": "2025-10-29",
+     "overlap": false,
+     "owner": "Other",
+     "sectors": [
+      "finance"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033360.pdf",
+     "ticker": "BRK-B",
+     "transactionDate": "2025-10-24",
+     "type": "Purchase"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "Palo Alto Networks Inc",
+     "assetType": "Stock",
+     "disclosureDate": "2025-10-29",
+     "overlap": false,
+     "owner": "Other",
+     "sectors": [
+      "tech"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033360.pdf",
+     "ticker": "PANW",
+     "transactionDate": "2025-10-24",
+     "type": "Purchase"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "Netflix Inc",
+     "assetType": "Stock",
+     "disclosureDate": "2025-10-29",
+     "overlap": false,
+     "owner": "Other",
+     "sectors": [
+      "telecom_media"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033360.pdf",
+     "ticker": "NFLX",
+     "transactionDate": "2025-10-24",
+     "type": "Purchase"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "MercadoLibre Inc",
+     "assetType": "Stock",
+     "disclosureDate": "2025-10-29",
+     "overlap": false,
+     "owner": "Other",
+     "sectors": [],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033360.pdf",
+     "ticker": "MELI",
+     "transactionDate": "2025-10-24",
+     "type": "Purchase"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "ISHARES BITCOIN TRUST ETF",
+     "assetType": "ETF",
+     "disclosureDate": "2025-10-29",
+     "overlap": false,
+     "owner": "Other",
+     "sectors": [],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033360.pdf",
+     "ticker": "IBIT",
+     "transactionDate": "2025-10-24",
+     "type": "Purchase"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "Microsoft Corp",
+     "assetType": "Stock",
+     "disclosureDate": "2025-10-29",
+     "overlap": false,
+     "owner": "Other",
+     "sectors": [
+      "tech"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033360.pdf",
+     "ticker": "MSFT",
+     "transactionDate": "2025-10-24",
+     "type": "Purchase"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "Kinder Morgan Inc",
+     "assetType": "Stock",
+     "disclosureDate": "2025-10-29",
+     "overlap": true,
+     "owner": "Other",
+     "sectors": [
+      "energy",
+      "utilities"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033360.pdf",
+     "ticker": "KMI",
+     "transactionDate": "2025-10-24",
+     "type": "Purchase"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "Amazon.com Inc",
+     "assetType": "Stock",
+     "disclosureDate": "2025-10-29",
+     "overlap": false,
+     "owner": "Other",
+     "sectors": [
+      "retail_consumer"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033360.pdf",
+     "ticker": "AMZN",
+     "transactionDate": "2025-10-24",
+     "type": "Purchase"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "Adobe Inc",
+     "assetType": "Stock",
+     "disclosureDate": "2025-10-21",
+     "overlap": false,
+     "owner": "Other",
+     "sectors": [
+      "tech"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033314.pdf",
+     "ticker": "ADBE",
+     "transactionDate": "2025-10-15",
+     "type": "Purchase"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "Tesla Inc",
+     "assetType": "Stock",
+     "disclosureDate": "2025-10-21",
+     "overlap": true,
+     "owner": "Other",
+     "sectors": [
+      "transport"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033314.pdf",
+     "ticker": "TSLA",
+     "transactionDate": "2025-10-15",
+     "type": "Purchase"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "Novo Nordisk A/S",
+     "assetType": "Stock",
+     "disclosureDate": "2025-10-21",
+     "overlap": false,
+     "owner": "Other",
+     "sectors": [
+      "health"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033314.pdf",
+     "ticker": "NVO",
+     "transactionDate": "2025-10-15",
+     "type": "Purchase"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "Amazon.com Inc",
+     "assetType": "Stock",
+     "disclosureDate": "2025-10-21",
+     "overlap": false,
+     "owner": "Other",
+     "sectors": [
+      "retail_consumer"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033314.pdf",
+     "ticker": "AMZN",
+     "transactionDate": "2025-10-15",
+     "type": "Purchase"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "Exelon Corp",
+     "assetType": "Stock",
+     "disclosureDate": "2025-10-21",
+     "overlap": true,
+     "owner": "Other",
+     "sectors": [
+      "utilities"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033314.pdf",
+     "ticker": "EXC",
+     "transactionDate": "2025-10-15",
+     "type": "Purchase"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "ISHARES BITCOIN TRUST ETF",
+     "assetType": "ETF",
+     "disclosureDate": "2025-10-21",
+     "overlap": false,
+     "owner": "Other",
+     "sectors": [],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033314.pdf",
+     "ticker": "IBIT",
+     "transactionDate": "2025-10-15",
+     "type": "Purchase"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "ISHARES BITCOIN TRUST ETF",
+     "assetType": "ETF",
+     "disclosureDate": "2025-10-21",
+     "overlap": false,
+     "owner": "Other",
+     "sectors": [],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033314.pdf",
+     "ticker": "IBIT",
+     "transactionDate": "2025-10-09",
+     "type": "Purchase"
+    }
+   ],
+   "selected": false,
+   "skipped_trades": 6,
+   "slug": "marjorie-taylor-greene",
+   "top_positions": [
+    {
+     "ticker": "AMD",
+     "value": 435626
+    },
+    {
+     "ticker": "INTC",
+     "value": 201065
+    },
+    {
+     "ticker": "AAPL",
+     "value": 192081
+    },
+    {
+     "ticker": "CAT",
+     "value": 173259
+    },
+    {
+     "ticker": "AMAT",
+     "value": 172022
+    },
+    {
+     "ticker": "V",
+     "value": 163064
+    },
+    {
+     "ticker": "JPM",
+     "value": 151400
+    },
+    {
+     "ticker": "COST",
+     "value": 144540
+    },
+    {
+     "ticker": "FDX",
+     "value": 142042
+    },
+    {
+     "ticker": "NVDA",
+     "value": 141171
+    }
+   ],
+   "tracefour_url": "https://tracefour.com/congress/marjorie-taylor-greene",
+   "truncated": false,
+   "watched_sectors": [
+    "real_estate_construction",
+    "transport",
+    "utilities"
+   ],
+   "year": {
+    "bench": null,
+    "excess": null,
+    "excess_delayed": null,
+    "gap": null,
+    "median_lag_days": null,
+    "ret": null,
+    "ret_delayed": null,
+    "trades": 0
+   }
+  },
+  {
+   "chamber": "house",
+   "checks": {
+    "active": true,
+    "beats_index": false,
+    "copyable": false,
+    "portfolio": false
+   },
+   "committees": [
+    {
+     "code": "HLIG",
+     "name": "House Permanent Select Committee on Intelligence"
+    },
+    {
+     "code": "HSBA",
+     "name": "House Committee on Financial Services"
+    }
+   ],
+   "coverage_start": "2024-03-18",
+   "curve": [
+    {
+     "bench": 0.0,
+     "date": "2024-03-18",
+     "ret": 0.0
+    },
+    {
+     "bench": -0.024,
+     "date": "2024-04-17",
+     "ret": -0.0272
+    },
+    {
+     "bench": 0.0323,
+     "date": "2024-05-17",
+     "ret": 0.0298
+    },
+    {
+     "bench": 0.0668,
+     "date": "2024-06-16",
+     "ret": 0.0168
+    },
+    {
+     "bench": 0.1049,
+     "date": "2024-07-16",
+     "ret": 0.1117
+    },
+    {
+     "bench": 0.0819,
+     "date": "2024-08-15",
+     "ret": 0.1608
+    },
+    {
+     "bench": 0.101,
+     "date": "2024-09-14",
+     "ret": 0.2121
+    },
+    {
+     "bench": 0.1465,
+     "date": "2024-10-14",
+     "ret": 0.2306
+    },
+    {
+     "bench": 0.1718,
+     "date": "2024-11-13",
+     "ret": 0.1666
+    },
+    {
+     "bench": 0.1855,
+     "date": "2024-12-13",
+     "ret": 0.1647
+    },
+    {
+     "bench": 0.1446,
+     "date": "2025-01-12",
+     "ret": 0.0803
+    },
+    {
+     "bench": 0.0278,
+     "date": "2025-02-11",
+     "ret": 0.0202
+    },
+    {
+     "bench": -0.0554,
+     "date": "2025-03-13",
+     "ret": -0.1002
+    },
+    {
+     "bench": -0.021,
+     "date": "2025-04-12",
+     "ret": -0.0545
+    },
+    {
+     "bench": 0.0591,
+     "date": "2025-05-12",
+     "ret": 0.0441
+    },
+    {
+     "bench": 0.0716,
+     "date": "2025-06-11",
+     "ret": 0.0504
+    },
+    {
+     "bench": 0.0998,
+     "date": "2025-07-11",
+     "ret": 0.0611
+    },
+    {
+     "bench": 0.1172,
+     "date": "2025-08-10",
+     "ret": 0.1212
+    },
+    {
+     "bench": 0.1351,
+     "date": "2025-09-09",
+     "ret": 0.1578
+    },
+    {
+     "bench": 0.1564,
+     "date": "2025-10-09",
+     "ret": 0.1912
+    },
+    {
+     "bench": 0.1648,
+     "date": "2025-11-08",
+     "ret": 0.1781
+    },
+    {
+     "bench": 0.1674,
+     "date": "2025-12-08",
+     "ret": 0.1826
+    },
+    {
+     "bench": 0.1771,
+     "date": "2026-01-07",
+     "ret": 0.1754
+    },
+    {
+     "bench": 0.1617,
+     "date": "2026-02-06",
+     "ret": 0.1119
+    },
+    {
+     "bench": 0.1396,
+     "date": "2026-03-08",
+     "ret": 0.1041
+    },
+    {
+     "bench": 0.1105,
+     "date": "2026-04-07",
+     "ret": 0.0655
+    },
+    {
+     "bench": 0.1698,
+     "date": "2026-05-07",
+     "ret": 0.1142
+    },
+    {
+     "bench": 0.1685,
+     "date": "2026-06-06",
+     "ret": 0.1259
+    },
+    {
+     "bench": 0.1833,
+     "date": "2026-07-06",
+     "ret": 0.1592
+    },
+    {
+     "bench": 0.193,
+     "date": "2026-08-05",
+     "ret": 0.1381
+    },
+    {
+     "bench": 0.1894,
+     "date": "2026-09-04",
+     "ret": 0.1376
+    },
+    {
+     "bench": 0.1963,
+     "date": "2026-10-04",
+     "ret": 0.1827
+    },
+    {
+     "bench": 0.1717,
+     "date": "2026-11-03",
+     "ret": 0.1182
+    },
+    {
+     "bench": 0.1487,
+     "date": "2026-12-01",
+     "ret": 0.0724
+    }
+   ],
+   "curve_delayed": [
+    {
+     "bench": -0.0372,
+     "date": "2025-03-13",
+     "ret": -0.0376
+    },
+    {
+     "bench": -0.0264,
+     "date": "2025-04-12",
+     "ret": -0.0466
+    },
+    {
+     "bench": 0.035,
+     "date": "2025-05-12",
+     "ret": 0.025
+    },
+    {
+     "bench": 0.0434,
+     "date": "2025-06-11",
+     "ret": 0.0529
+    },
+    {
+     "bench": 0.0677,
+     "date": "2025-07-11",
+     "ret": 0.0542
+    },
+    {
+     "bench": 0.0783,
+     "date": "2025-08-10",
+     "ret": 0.103
+    },
+    {
+     "bench": 0.0962,
+     "date": "2025-09-09",
+     "ret": 0.1408
+    },
+    {
+     "bench": 0.1257,
+     "date": "2025-10-09",
+     "ret": 0.1902
+    },
+    {
+     "bench": 0.1324,
+     "date": "2025-11-08",
+     "ret": 0.1732
+    },
+    {
+     "bench": 0.1308,
+     "date": "2025-12-08",
+     "ret": 0.1736
+    },
+    {
+     "bench": 0.141,
+     "date": "2026-01-07",
+     "ret": 0.1705
+    },
+    {
+     "bench": 0.1425,
+     "date": "2026-02-06",
+     "ret": 0.1156
+    },
+    {
+     "bench": 0.1252,
+     "date": "2026-03-08",
+     "ret": 0.1179
+    },
+    {
+     "bench": 0.0948,
+     "date": "2026-04-07",
+     "ret": 0.0737
+    },
+    {
+     "bench": 0.1674,
+     "date": "2026-05-07",
+     "ret": 0.1172
+    },
+    {
+     "bench": 0.1334,
+     "date": "2026-06-06",
+     "ret": 0.0806
+    },
+    {
+     "bench": 0.1488,
+     "date": "2026-07-06",
+     "ret": 0.1153
+    },
+    {
+     "bench": 0.1673,
+     "date": "2026-08-05",
+     "ret": 0.1033
+    },
+    {
+     "bench": 0.1581,
+     "date": "2026-09-04",
+     "ret": 0.0971
+    },
+    {
+     "bench": 0.1618,
+     "date": "2026-10-04",
+     "ret": 0.1374
+    },
+    {
+     "bench": 0.141,
+     "date": "2026-11-03",
+     "ret": 0.084
+    },
+    {
+     "bench": 0.1176,
+     "date": "2026-12-01",
+     "ret": 0.0476
+    }
+   ],
+   "district": "NJ05",
+   "global": {
+    "bench": 0.1487,
+    "excess": -0.0763,
+    "excess_delayed": -0.07,
+    "invested": 1163137,
+    "ret": 0.0724,
+    "ret_delayed": 0.0476,
+    "trades": 186
+   },
+   "last_disclosure": "2026-11-05",
+   "name": "Josh Gottheimer",
+   "overlap_pct_12m": 0.464,
+   "party": "D",
+   "portfolio_usd": 906214,
+   "recent_trades": [
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "Applied Materials, Inc. - Common Stock",
+     "assetType": "Stock",
+     "disclosureDate": "2026-11-05",
+     "overlap": true,
+     "owner": "Joint",
+     "sectors": [
+      "tech"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035770.pdf",
+     "ticker": "AMAT",
+     "transactionDate": "2026-10-26",
+     "type": "Purchase"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "PT Telekomunikasi Indonesia, Tbk",
+     "assetType": "Stock",
+     "disclosureDate": "2026-11-05",
+     "overlap": false,
+     "owner": "Joint",
+     "sectors": [
+      "telecom_media"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035770.pdf",
+     "ticker": "TLK",
+     "transactionDate": "2026-10-15",
+     "type": "Other"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "Benchmark Electronics, Inc. Common Stock",
+     "assetType": "Stock",
+     "disclosureDate": "2026-11-05",
+     "overlap": true,
+     "owner": "Joint",
+     "sectors": [
+      "tech"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035770.pdf",
+     "ticker": "BHE",
+     "transactionDate": "2026-10-12",
+     "type": "Purchase"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "McDonald's Corp",
+     "assetType": "Stock",
+     "disclosureDate": "2026-10-08",
+     "overlap": false,
+     "owner": "Joint",
+     "sectors": [
+      "retail_consumer"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035590.pdf",
+     "ticker": "MCD",
+     "transactionDate": "2026-09-25",
+     "type": "Sale"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "Applied Materials Inc",
+     "assetType": "Stock",
+     "disclosureDate": "2026-10-08",
+     "overlap": true,
+     "owner": "Joint",
+     "sectors": [
+      "tech"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035590.pdf",
+     "ticker": "AMAT",
+     "transactionDate": "2026-09-15",
+     "type": "Sale"
+    },
+    {
+     "amountLabel": "$250,001 - $500,000",
+     "assetDescription": "Microsoft Corp",
+     "assetType": "Stock Option",
+     "disclosureDate": "2026-09-15",
+     "overlap": true,
+     "owner": "Joint",
+     "sectors": [
+      "tech"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035455.pdf",
+     "ticker": "MSFT",
+     "transactionDate": "2026-08-14",
+     "type": "Purchase"
+    },
+    {
+     "amountLabel": "$500,001 - $1,000,000",
+     "assetDescription": "Microsoft Corp",
+     "assetType": "Stock Option",
+     "disclosureDate": "2026-09-15",
+     "overlap": true,
+     "owner": "Joint",
+     "sectors": [
+      "tech"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035455.pdf",
+     "ticker": "MSFT",
+     "transactionDate": "2026-08-14",
+     "type": "Purchase"
+    },
+    {
+     "amountLabel": "$250,001 - $500,000",
+     "assetDescription": "Microsoft Corp",
+     "assetType": "Stock Option",
+     "disclosureDate": "2026-09-15",
+     "overlap": true,
+     "owner": "Joint",
+     "sectors": [
+      "tech"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035455.pdf",
+     "ticker": "MSFT",
+     "transactionDate": "2026-08-14",
+     "type": "Sale"
+    },
+    {
+     "amountLabel": "$500,001 - $1,000,000",
+     "assetDescription": "Microsoft Corp",
+     "assetType": "Stock Option",
+     "disclosureDate": "2026-09-15",
+     "overlap": true,
+     "owner": "Joint",
+     "sectors": [
+      "tech"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035455.pdf",
+     "ticker": "MSFT",
+     "transactionDate": "2026-08-14",
+     "type": "Sale"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "Restaurant Brands International Inc",
+     "assetType": "Stock",
+     "disclosureDate": "2026-09-15",
+     "overlap": false,
+     "owner": "Joint",
+     "sectors": [
+      "retail_consumer"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035455.pdf",
+     "ticker": "QSR",
+     "transactionDate": "2026-08-06",
+     "type": "Purchase"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "Applied Materials Inc",
+     "assetType": "Stock",
+     "disclosureDate": "2026-09-15",
+     "overlap": true,
+     "owner": "Joint",
+     "sectors": [
+      "tech"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035455.pdf",
+     "ticker": "AMAT",
+     "transactionDate": "2026-08-06",
+     "type": "Purchase"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "Republic Services Inc",
+     "assetType": "Stock",
+     "disclosureDate": "2026-09-15",
+     "overlap": false,
+     "owner": "Joint",
+     "sectors": [
+      "utilities"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035455.pdf",
+     "ticker": "RSG",
+     "transactionDate": "2026-08-06",
+     "type": "Purchase"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "NICE Ltd",
+     "assetType": "Stock",
+     "disclosureDate": "2026-08-11",
+     "overlap": true,
+     "owner": "Joint",
+     "sectors": [
+      "tech"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035186.pdf",
+     "ticker": "NICE",
+     "transactionDate": "2026-07-20",
+     "type": "Purchase"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "NICE Ltd",
+     "assetType": "Stock",
+     "disclosureDate": "2026-08-11",
+     "overlap": true,
+     "owner": "Joint",
+     "sectors": [
+      "tech"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035186.pdf",
+     "ticker": "NICE",
+     "transactionDate": "2026-07-20",
+     "type": "Purchase"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "Monster Beverage Corp",
+     "assetType": "Stock",
+     "disclosureDate": "2026-08-11",
+     "overlap": false,
+     "owner": "Joint",
+     "sectors": [
+      "agriculture_food"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035186.pdf",
+     "ticker": "MNST",
+     "transactionDate": "2026-07-17",
+     "type": "Purchase"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "Chart Industries Inc",
+     "assetType": "Stock",
+     "disclosureDate": "2026-08-11",
+     "overlap": false,
+     "owner": "Joint",
+     "sectors": [],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035186.pdf",
+     "ticker": "GTLS",
+     "transactionDate": "2026-07-17",
+     "type": "Sale"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "Chart Industries Inc",
+     "assetType": "Stock",
+     "disclosureDate": "2026-08-11",
+     "overlap": false,
+     "owner": "Joint",
+     "sectors": [],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035186.pdf",
+     "ticker": "GTLS",
+     "transactionDate": "2026-07-17",
+     "type": "Sale"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "Monster Beverage Corp",
+     "assetType": "Stock",
+     "disclosureDate": "2026-08-11",
+     "overlap": false,
+     "owner": "Joint",
+     "sectors": [
+      "agriculture_food"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035186.pdf",
+     "ticker": "MNST",
+     "transactionDate": "2026-07-17",
+     "type": "Purchase"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "International Business Machines Corp",
+     "assetType": "Stock",
+     "disclosureDate": "2026-08-11",
+     "overlap": true,
+     "owner": "Joint",
+     "sectors": [
+      "tech"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035186.pdf",
+     "ticker": "IBM",
+     "transactionDate": "2026-07-16",
+     "type": "Sale"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "Palo Alto Networks Inc",
+     "assetType": "Stock",
+     "disclosureDate": "2026-08-11",
+     "overlap": true,
+     "owner": "Joint",
+     "sectors": [
+      "tech"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035186.pdf",
+     "ticker": "PANW",
+     "transactionDate": "2026-07-16",
+     "type": "Purchase"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "Palo Alto Networks Inc",
+     "assetType": "Stock",
+     "disclosureDate": "2026-08-11",
+     "overlap": true,
+     "owner": "Joint",
+     "sectors": [
+      "tech"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035186.pdf",
+     "ticker": "PANW",
+     "transactionDate": "2026-07-16",
+     "type": "Purchase"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "International Business Machines Corp",
+     "assetType": "Stock",
+     "disclosureDate": "2026-08-11",
+     "overlap": true,
+     "owner": "Joint",
+     "sectors": [
+      "tech"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035186.pdf",
+     "ticker": "IBM",
+     "transactionDate": "2026-07-16",
+     "type": "Sale"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "CrowdStrike Holdings Inc",
+     "assetType": "Stock",
+     "disclosureDate": "2026-08-11",
+     "overlap": true,
+     "owner": "Joint",
+     "sectors": [
+      "tech"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035186.pdf",
+     "ticker": "CRWD",
+     "transactionDate": "2026-07-15",
+     "type": "Purchase"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "International Business Machines Corp",
+     "assetType": "Stock",
+     "disclosureDate": "2026-08-11",
+     "overlap": true,
+     "owner": "Joint",
+     "sectors": [
+      "tech"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035186.pdf",
+     "ticker": "IBM",
+     "transactionDate": "2026-07-15",
+     "type": "Sale"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "CrowdStrike Holdings Inc",
+     "assetType": "Stock",
+     "disclosureDate": "2026-08-11",
+     "overlap": true,
+     "owner": "Joint",
+     "sectors": [
+      "tech"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035186.pdf",
+     "ticker": "CRWD",
+     "transactionDate": "2026-07-15",
+     "type": "Purchase"
+    }
+   ],
+   "selected": false,
+   "skipped_trades": 141,
+   "slug": "josh-gottheimer",
+   "top_positions": [
+    {
+     "ticker": "MSFT",
+     "value": 111040
+    },
+    {
+     "ticker": "AMD",
+     "value": 62144
+    },
+    {
+     "ticker": "PANW",
+     "value": 45397
+    },
+    {
+     "ticker": "GLW",
+     "value": 36211
+    },
+    {
+     "ticker": "TSLA",
+     "value": 35303
+    },
+    {
+     "ticker": "NTRA",
+     "value": 29748
+    },
+    {
+     "ticker": "ABBV",
+     "value": 26768
+    },
+    {
+     "ticker": "MNST",
+     "value": 22268
+    },
+    {
+     "ticker": "TEL",
+     "value": 22018
+    },
+    {
+     "ticker": "DHI",
+     "value": 20534
+    }
+   ],
+   "tracefour_url": "https://tracefour.com/congress/josh-gottheimer",
+   "truncated": true,
+   "watched_sectors": [
+    "defense",
+    "finance",
+    "real_estate_construction",
+    "tech"
+   ],
+   "year": {
+    "bench": 0.0354,
+    "excess": -0.0467,
+    "excess_delayed": -0.082,
+    "gap": 0.058,
+    "median_lag_days": 32,
+    "ret": -0.0113,
+    "ret_delayed": -0.0693,
+    "trades": 66
+   }
+  },
+  {
+   "chamber": "senate",
+   "checks": {
+    "active": false,
+    "beats_index": false,
+    "copyable": false,
+    "portfolio": false
+   },
+   "committees": [
+    {
+     "code": "SSFR",
+     "name": "Senate Committee on Foreign Relations"
+    },
+    {
+     "code": "SSGA",
+     "name": "Senate Committee on Homeland Security and Governmental Affairs"
+    },
+    {
+     "code": "SSHR",
+     "name": "Senate Committee on Health, Education, Labor, and Pensions"
+    },
+    {
+     "code": "SSSB",
+     "name": "Senate Committee on Small Business and Entrepreneurship"
+    }
+   ],
+   "coverage_start": "2026-11-05",
+   "curve": [
+    {
+     "bench": 0.0,
+     "date": "2026-11-05",
+     "ret": 0.0
+    },
+    {
+     "bench": -0.0175,
+     "date": "2026-12-01",
+     "ret": -0.1508
+    }
+   ],
+   "curve_delayed": [
+    {
+     "bench": 0.0226,
+     "date": "2026-12-01",
+     "ret": 0.0218
+    }
+   ],
+   "district": "KY",
+   "global": {
+    "bench": -0.0175,
+    "excess": -0.1332,
+    "excess_delayed": -0.0009,
+    "invested": 24003,
+    "ret": -0.1508,
+    "ret_delayed": 0.0218,
+    "trades": 3
+   },
+   "last_disclosure": "2026-11-25",
+   "name": "Rand Paul",
+   "overlap_pct_12m": 1.0,
+   "party": "R",
+   "portfolio_usd": 20384,
+   "recent_trades": [
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "NVIDIA Corporation - Common Stock",
+     "assetType": "Stock",
+     "disclosureDate": "2026-11-25",
+     "overlap": true,
+     "owner": "Self",
+     "sectors": [
+      "tech"
+     ],
+     "sourceLink": "https://efdsearch.senate.gov/search/view/ptr/99dc7269-2f99-4c8b-8d0c-a3a91328af84/",
+     "ticker": "NVDA",
+     "transactionDate": "2026-11-09",
+     "type": "Purchase"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "NVIDIA Corporation - Common Stock",
+     "assetType": "Stock",
+     "disclosureDate": "2026-11-25",
+     "overlap": true,
+     "owner": "Self",
+     "sectors": [
+      "tech"
+     ],
+     "sourceLink": "https://efdsearch.senate.gov/search/view/ptr/99dc7269-2f99-4c8b-8d0c-a3a91328af84/",
+     "ticker": "NVDA",
+     "transactionDate": "2026-11-07",
+     "type": "Purchase"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "NVIDIA Corporation - Common Stock",
+     "assetType": "Stock",
+     "disclosureDate": "2026-11-25",
+     "overlap": true,
+     "owner": "Self",
+     "sectors": [
+      "tech"
+     ],
+     "sourceLink": "https://efdsearch.senate.gov/search/view/ptr/99dc7269-2f99-4c8b-8d0c-a3a91328af84/",
+     "ticker": "NVDA",
+     "transactionDate": "2026-11-05",
+     "type": "Purchase"
+    }
+   ],
+   "selected": false,
+   "skipped_trades": 0,
+   "slug": "rand-paul",
+   "top_positions": [
+    {
+     "ticker": "NVDA",
+     "value": 20384
+    }
+   ],
+   "tracefour_url": "https://tracefour.com/congress/rand-paul",
+   "truncated": false,
+   "watched_sectors": [
+    "defense",
+    "health",
+    "tech"
+   ],
+   "year": {
+    "bench": -0.0175,
+    "excess": -0.1332,
+    "excess_delayed": -0.0009,
+    "gap": 0.1726,
+    "median_lag_days": 18,
+    "ret": -0.1508,
+    "ret_delayed": 0.0218,
+    "trades": 3
+   }
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+# Critères de sélection des élus « copiables ». Toutes les valeurs sont ajustables.
+
+# Début de la période pour la surperformance globale (critère 1).
+start_date: "2020-01-01"
+
+# Critère 1 : surperformance globale minimale vs miroir SPY (0.0 = battre le S&P 500).
+min_excess_return: 0.0
+
+# Critère 2 : valeur estimée minimale des positions ouvertes, en dollars.
+min_portfolio_usd: 1000000
+
+# Critère 3 : écart maximal entre retour réel et retour délai-ajusté sur 12 mois glissants (0.05 = 5 points).
+max_delay_gap: 0.05
+
+# Critère 4 : nombre minimal de trades (actions) sur 12 mois glissants.
+min_trades_12m: 10
+
+# Indice de référence.
+benchmark: "SPY"

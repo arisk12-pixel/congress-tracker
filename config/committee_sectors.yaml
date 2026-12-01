@@ -1,0 +1,42 @@
+# Commission (code thomas_id du projet congress-legislators) → secteurs qu'elle surveille.
+# Les secteurs sont définis par plages de codes SIC dans src/tracker/sources/sectors.py.
+# Un trade est « en chevauchement » si l'élu siège dans une commission qui surveille le secteur du titre.
+# Mapping volontairement simple : à affiner au fil de l'usage.
+
+# Chambre des représentants
+HSAG: [agriculture_food]                       # Agriculture
+HSAP: [defense, health, transport]             # Appropriations (budget des grands postes de dépense)
+HSAS: [defense]                                # Armed Services
+HSBA: [finance, real_estate_construction]      # Financial Services
+HSED: [health]                                 # Education and Workforce
+HSFA: [defense]                                # Foreign Affairs
+HSHM: [defense, tech]                          # Homeland Security
+HSIF: [energy, health, telecom_media, tech, utilities]  # Energy and Commerce
+HSII: [energy, materials_mining, utilities]    # Natural Resources
+HLIG: [defense, tech]                          # Intelligence
+HSJU: [tech]                                   # Judiciary (antitrust)
+HSPW: [transport, real_estate_construction, utilities]  # Transportation and Infrastructure
+HSSY: [tech, defense]                          # Science, Space, and Technology
+HSVR: [health]                                 # Veterans' Affairs
+HSWM: [health, finance]                        # Ways and Means (fiscalité, Medicare)
+HSZS: [tech, defense]                          # Select Committee on the CCP
+
+# Sénat
+SSAF: [agriculture_food]                       # Agriculture, Nutrition, and Forestry
+SSAP: [defense, health, transport]             # Appropriations
+SSAS: [defense]                                # Armed Services
+SSBK: [finance, real_estate_construction]      # Banking, Housing, and Urban Affairs
+SSCM: [telecom_media, tech, transport]         # Commerce, Science, and Transportation
+SSEG: [energy, materials_mining, utilities]    # Energy and Natural Resources
+SSEV: [transport, real_estate_construction, utilities]  # Environment and Public Works
+SSFI: [health, finance]                        # Finance
+SSFR: [defense]                                # Foreign Relations
+SSGA: [defense, tech]                          # Homeland Security and Governmental Affairs
+SSHR: [health]                                 # Health, Education, Labor, and Pensions
+SSJU: [tech]                                   # Judiciary
+SLIN: [defense, tech]                          # Intelligence
+SSVA: [health]                                 # Veterans' Affairs
+SPAG: [health]                                 # Aging
+
+# Commissions mixtes
+JSTX: [finance]                                # Taxation

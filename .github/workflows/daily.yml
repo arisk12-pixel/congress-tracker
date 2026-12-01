@@ -1,0 +1,66 @@
+name: Mise à jour quotidienne
+
+on:
+  schedule:
+    - cron: "17 6 * * *"   # chaque jour à 06:17 UTC (les déclarations du Clerk sont publiées la veille)
+  workflow_dispatch:
+    inputs:
+      budget:
+        description: "Nombre maximal d'élus interrogés sur Tracefour (vide = défaut)"
+        required: false
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: daily
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      # Les cours ne sont pas commités (trop volumineux) : on les garde d'une exécution à l'autre dans le cache.
+      - name: Restaurer le cache des cours
+        uses: actions/cache@v4
+        with:
+          path: data/prices
+          key: prices-${{ github.run_id }}
+          restore-keys: prices-
+
+      - name: Installer
+        run: pip install -e ".[dev]"
+
+      - name: Tests
+        run: pytest -q
+
+      - name: Récupérer, calculer, alerter
+        env:
+          TRACEFOUR_API_KEY: ${{ secrets.TRACEFOUR_API_KEY }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: python -m tracker run ${{ inputs.budget && format('--budget {0}', inputs.budget) || '' }}
+
+      - name: Commiter les caches et data.json
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data site/data.json
+          git diff --cached --quiet || git commit -m "data: daily update $(date -u +%F)"
+          git push
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: deploy
+        uses: actions/deploy-pages@v4
