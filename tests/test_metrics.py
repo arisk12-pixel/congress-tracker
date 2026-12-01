@@ -85,7 +85,7 @@ def test_options_and_unknown_prices_are_excluded():
 
 def test_evaluate_checks():
     crit = Criteria(start_date=date(2020, 1, 1), min_excess_return=0.0, min_portfolio_usd=1000,
-                    max_delay_gap=0.7, min_trades_12m=1)  # écart réel : 1.0 − 0.333 = 0.667
+                    max_median_lag_days=15, min_trades_12m=1)  # délai du trade : 2 jours
     out = evaluate([trade("Purchase", "2026-01-05", "2026-01-07")], price, crit, AS_OF)
     # Un seul mois d'historique : tout est vert sauf l'historique minimal (365 jours par défaut).
     assert out["checks"] == {"beats_index": True, "portfolio": True, "copyable": True, "active": True,
@@ -96,7 +96,6 @@ def test_evaluate_checks():
     assert out["year"]["gap"] == pytest.approx(1.0 - (20 / 15 - 1), abs=1e-4)
     assert out["year"]["median_lag_days"] == 2
 
-    strict = Criteria(start_date=date(2020, 1, 1), min_excess_return=0.0, min_portfolio_usd=1000,
-                      max_delay_gap=0.05, min_trades_12m=1)
-    assert evaluate([trade("Purchase", "2026-01-05", "2026-01-07")], price, strict, AS_OF)[
-        "checks"]["copyable"] is False
+    slow = trade("Purchase", "2026-01-05", "2026-02-02")  # publié 28 jours après le trade
+    assert evaluate([slow], price, crit, AS_OF)["checks"]["copyable"] is False
+    assert evaluate([], price, crit, AS_OF)["checks"]["copyable"] is None  # aucun trade : non applicable

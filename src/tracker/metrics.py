@@ -155,7 +155,7 @@ class Criteria:
     start_date: date
     min_excess_return: float
     min_portfolio_usd: float
-    max_delay_gap: float
+    max_median_lag_days: int
     min_trades_12m: int
     min_history_days: int = 365
     benchmark: str = "SPY"
@@ -163,7 +163,8 @@ class Criteria:
     @classmethod
     def from_dict(cls, d: dict) -> Criteria:
         return cls(start_date=_d(str(d["start_date"])), min_excess_return=float(d["min_excess_return"]),
-                   min_portfolio_usd=float(d["min_portfolio_usd"]), max_delay_gap=float(d["max_delay_gap"]),
+                   min_portfolio_usd=float(d["min_portfolio_usd"]),
+                   max_median_lag_days=int(d["max_median_lag_days"]),
                    min_trades_12m=int(d["min_trades_12m"]),
                    min_history_days=int(d.get("min_history_days", 365)), benchmark=d.get("benchmark", "SPY"))
 
@@ -182,13 +183,14 @@ def evaluate(trades: list[dict], price: PriceFn, crit: Criteria, as_of: date) ->
 
     first = min((_d(t[REAL]) for t in trades if t.get(REAL)), default=None)  # plus ancien trade connu
     gap = (abs(y_real.ret - y_delay.ret) if y_real.ret is not None and y_delay.ret is not None else None)
-    lags = [(_d(t[DELAYED]) - _d(t[REAL])).days for t in year
-            if is_stock_trade(t) and t.get(DELAYED)]
+    lags = sorted((_d(t[DELAYED]) - _d(t[REAL])).days for t in year
+                  if is_stock_trade(t) and t.get(DELAYED))
+    median_lag = lags[len(lags) // 2] if lags else None
     checks = {
         "beats_index": g_real.excess is not None and g_real.excess > crit.min_excess_return,
         "portfolio": full.value >= crit.min_portfolio_usd,
-        # None = non applicable : aucun achat d'actions sur 12 mois, l'écart ne peut pas être calculé.
-        "copyable": None if gap is None else gap <= crit.max_delay_gap,
+        # Copiable = l'élu publie vite. None = non applicable : aucun trade d'actions sur 12 mois.
+        "copyable": None if median_lag is None else median_lag <= crit.max_median_lag_days,
         "active": y_real.n_trades >= crit.min_trades_12m,
         "history": first is not None and (as_of - first).days >= crit.min_history_days,
     }
@@ -203,7 +205,7 @@ def evaluate(trades: list[dict], price: PriceFn, crit: Criteria, as_of: date) ->
         "year": {"ret": r(y_real.ret), "ret_delayed": r(y_delay.ret), "bench": r(y_real.bench_ret),
                  "excess": r(y_real.excess), "excess_delayed": r(y_delay.excess), "gap": r(gap),
                  "trades": y_real.n_trades,
-                 "median_lag_days": sorted(lags)[len(lags) // 2] if lags else None},
+                 "median_lag_days": median_lag},
         "portfolio_usd": round(full.value),
         "top_positions": sorted(({"ticker": k, "value": round(v)} for k, v in full.positions.items()),
                                 key=lambda x: -x["value"])[:10],
