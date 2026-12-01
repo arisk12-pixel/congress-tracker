@@ -10,11 +10,11 @@
   "max_delay_gap": 0.05,
   "min_excess_return": 0.0,
   "min_history_days": 365,
-  "min_portfolio_usd": 1000000.0,
+  "min_portfolio_usd": 500000.0,
   "min_trades_12m": 5,
   "start_date": "2020-01-01"
  },
- "generated_at": "2026-12-01T14:10+00:00",
+ "generated_at": "2026-12-01T14:24+00:00",
  "members": [
   {
    "chamber": "house",
@@ -1240,6 +1240,1295 @@
    }
   },
   {
+   "chamber": "senate",
+   "checks": {
+    "active": true,
+    "beats_index": true,
+    "copyable": true,
+    "history": true,
+    "portfolio": true
+   },
+   "committees": [
+    {
+     "code": "JSLC",
+     "name": "Joint Committee of Congress on the Library"
+    },
+    {
+     "code": "JSPR",
+     "name": "Joint Committee on Printing"
+    },
+    {
+     "code": "SSAF",
+     "name": "Senate Committee on Agriculture, Nutrition, and Forestry"
+    },
+    {
+     "code": "SSAP",
+     "name": "Senate Committee on Appropriations"
+    },
+    {
+     "code": "SSRA",
+     "name": "Senate Committee on Rules and Administration"
+    }
+   ],
+   "coverage_start": "2017-09-07",
+   "curve": [
+    {
+     "bench": 0.0,
+     "date": "2020-03-04",
+     "ret": -0.0
+    },
+    {
+     "bench": -0.202,
+     "date": "2020-04-03",
+     "ret": -0.3664
+    },
+    {
+     "bench": -0.0883,
+     "date": "2020-05-03",
+     "ret": -0.3394
+    },
+    {
+     "bench": -0.0095,
+     "date": "2020-06-02",
+     "ret": -0.3247
+    },
+    {
+     "bench": 0.0064,
+     "date": "2020-07-02",
+     "ret": -0.2483
+    },
+    {
+     "bench": 0.0598,
+     "date": "2020-08-01",
+     "ret": -0.2794
+    },
+    {
+     "bench": 0.1259,
+     "date": "2020-08-31",
+     "ret": -0.2806
+    },
+    {
+     "bench": 0.0358,
+     "date": "2020-09-30",
+     "ret": -0.2142
+    },
+    {
+     "bench": 0.01,
+     "date": "2020-10-30",
+     "ret": -0.283
+    },
+    {
+     "bench": 0.1199,
+     "date": "2020-11-29",
+     "ret": -0.0816
+    },
+    {
+     "bench": 0.1197,
+     "date": "2020-12-29",
+     "ret": 0.0053
+    },
+    {
+     "bench": 0.1383,
+     "date": "2021-01-28",
+     "ret": 0.0401
+    },
+    {
+     "bench": 0.1743,
+     "date": "2021-02-27",
+     "ret": 0.256
+    },
+    {
+     "bench": 0.1658,
+     "date": "2021-03-29",
+     "ret": 0.2454
+    },
+    {
+     "bench": 0.2294,
+     "date": "2021-04-28",
+     "ret": 0.4605
+    },
+    {
+     "bench": 0.2372,
+     "date": "2021-05-28",
+     "ret": 0.5169
+    },
+    {
+     "bench": 0.2234,
+     "date": "2021-06-27",
+     "ret": 0.4032
+    },
+    {
+     "bench": 0.2564,
+     "date": "2021-07-27",
+     "ret": 0.3833
+    },
+    {
+     "bench": 0.2771,
+     "date": "2021-08-26",
+     "ret": 0.5097
+    },
+    {
+     "bench": 0.2708,
+     "date": "2021-09-25",
+     "ret": 0.4638
+    },
+    {
+     "bench": 0.3079,
+     "date": "2021-10-25",
+     "ret": 0.558
+    },
+    {
+     "bench": 0.3478,
+     "date": "2021-11-24",
+     "ret": 0.5853
+    },
+    {
+     "bench": 0.3295,
+     "date": "2021-12-24",
+     "ret": 0.4375
+    },
+    {
+     "bench": 0.2253,
+     "date": "2022-01-23",
+     "ret": 0.5716
+    },
+    {
+     "bench": 0.1967,
+     "date": "2022-02-22",
+     "ret": 0.6367
+    },
+    {
+     "bench": 0.2311,
+     "date": "2022-03-24",
+     "ret": 0.455
+    },
+    {
+     "bench": 0.1711,
+     "date": "2022-04-23",
+     "ret": 0.2991
+    },
+    {
+     "bench": 0.0847,
+     "date": "2022-05-23",
+     "ret": 0.2489
+    },
+    {
+     "bench": 0.0152,
+     "date": "2022-06-22",
+     "ret": 0.0736
+    },
+    {
+     "bench": 0.0713,
+     "date": "2022-07-22",
+     "ret": 0.2007
+    },
+    {
+     "bench": 0.1208,
+     "date": "2022-08-21",
+     "ret": 0.2437
+    },
+    {
+     "bench": 0.0399,
+     "date": "2022-09-20",
+     "ret": 0.1953
+    },
+    {
+     "bench": -0.0107,
+     "date": "2022-10-20",
+     "ret": 0.2019
+    },
+    {
+     "bench": 0.0683,
+     "date": "2022-11-19",
+     "ret": 0.2981
+    },
+    {
+     "bench": 0.0214,
+     "date": "2022-12-19",
+     "ret": 0.1206
+    },
+    {
+     "bench": 0.0523,
+     "date": "2023-01-18",
+     "ret": 0.1611
+    },
+    {
+     "bench": 0.0946,
+     "date": "2023-02-17",
+     "ret": 0.2697
+    },
+    {
+     "bench": 0.0558,
+     "date": "2023-03-19",
+     "ret": 0.0063
+    },
+    {
+     "bench": 0.1107,
+     "date": "2023-04-18",
+     "ret": 0.1163
+    },
+    {
+     "bench": 0.1242,
+     "date": "2023-05-18",
+     "ret": 0.0856
+    },
+    {
+     "bench": 0.166,
+     "date": "2023-06-17",
+     "ret": 0.116
+    },
+    {
+     "bench": 0.2025,
+     "date": "2023-07-17",
+     "ret": 0.1884
+    },
+    {
+     "bench": 0.1726,
+     "date": "2023-08-16",
+     "ret": 0.1346
+    },
+    {
+     "bench": 0.1733,
+     "date": "2023-09-15",
+     "ret": 0.144
+    },
+    {
+     "bench": 0.1539,
+     "date": "2023-10-15",
+     "ret": 0.1085
+    },
+    {
+     "bench": 0.1875,
+     "date": "2023-11-14",
+     "ret": 0.1291
+    },
+    {
+     "bench": 0.2357,
+     "date": "2023-12-14",
+     "ret": 0.3292
+    },
+    {
+     "bench": 0.2483,
+     "date": "2024-01-13",
+     "ret": 0.2399
+    },
+    {
+     "bench": 0.3168,
+     "date": "2024-02-12",
+     "ret": 0.3007
+    },
+    {
+     "bench": 0.3363,
+     "date": "2024-03-13",
+     "ret": 0.5098
+    },
+    {
+     "bench": 0.3271,
+     "date": "2024-04-12",
+     "ret": 0.475
+    },
+    {
+     "bench": 0.3533,
+     "date": "2024-05-12",
+     "ret": 0.6032
+    },
+    {
+     "bench": 0.3739,
+     "date": "2024-06-11",
+     "ret": 0.4663
+    },
+    {
+     "bench": 0.4285,
+     "date": "2024-07-11",
+     "ret": 0.5425
+    },
+    {
+     "bench": 0.3689,
+     "date": "2024-08-10",
+     "ret": 0.3534
+    },
+    {
+     "bench": 0.3809,
+     "date": "2024-09-09",
+     "ret": 0.3898
+    },
+    {
+     "bench": 0.463,
+     "date": "2024-10-09",
+     "ret": 0.4665
+    },
+    {
+     "bench": 0.5164,
+     "date": "2024-11-08",
+     "ret": 0.7855
+    },
+    {
+     "bench": 0.5063,
+     "date": "2024-12-08",
+     "ret": 0.8027
+    },
+    {
+     "bench": 0.4712,
+     "date": "2025-01-07",
+     "ret": 0.7795
+    },
+    {
+     "bench": 0.5154,
+     "date": "2025-02-06",
+     "ret": 1.0213
+    },
+    {
+     "bench": 0.361,
+     "date": "2025-03-08",
+     "ret": 0.6074
+    },
+    {
+     "bench": 0.2283,
+     "date": "2025-04-07",
+     "ret": 0.4998
+    },
+    {
+     "bench": 0.3665,
+     "date": "2025-05-07",
+     "ret": 0.7597
+    },
+    {
+     "bench": 0.4217,
+     "date": "2025-06-06",
+     "ret": 0.7685
+    },
+    {
+     "bench": 0.4772,
+     "date": "2025-07-06",
+     "ret": 0.9078
+    },
+    {
+     "bench": 0.4945,
+     "date": "2025-08-05",
+     "ret": 0.81
+    },
+    {
+     "bench": 0.5236,
+     "date": "2025-09-04",
+     "ret": 0.8681
+    },
+    {
+     "bench": 0.5808,
+     "date": "2025-10-04",
+     "ret": 0.8402
+    },
+    {
+     "bench": 0.6084,
+     "date": "2025-11-03",
+     "ret": 0.9852
+    },
+    {
+     "bench": 0.5649,
+     "date": "2025-12-03",
+     "ret": 0.9698
+    },
+    {
+     "bench": 0.5679,
+     "date": "2026-01-02",
+     "ret": 1.0927
+    },
+    {
+     "bench": 0.596,
+     "date": "2026-02-01",
+     "ret": 1.0299
+    },
+    {
+     "bench": 0.541,
+     "date": "2026-03-03",
+     "ret": 0.8046
+    },
+    {
+     "bench": 0.4896,
+     "date": "2026-04-02",
+     "ret": 0.7665
+    },
+    {
+     "bench": 0.6308,
+     "date": "2026-05-02",
+     "ret": 0.7327
+    },
+    {
+     "bench": 0.6746,
+     "date": "2026-06-01",
+     "ret": 0.6486
+    },
+    {
+     "bench": 0.6507,
+     "date": "2026-07-01",
+     "ret": 0.827
+    },
+    {
+     "bench": 0.6535,
+     "date": "2026-07-31",
+     "ret": 0.8387
+    },
+    {
+     "bench": 0.6978,
+     "date": "2026-08-30",
+     "ret": 0.8479
+    },
+    {
+     "bench": 0.5486,
+     "date": "2026-09-29",
+     "ret": 0.5542
+    },
+    {
+     "bench": 0.5591,
+     "date": "2026-10-29",
+     "ret": 0.6333
+    },
+    {
+     "bench": 0.4853,
+     "date": "2026-11-28",
+     "ret": 0.5847
+    },
+    {
+     "bench": 0.4853,
+     "date": "2026-12-01",
+     "ret": 0.5847
+    }
+   ],
+   "curve_delayed": [
+    {
+     "bench": -0.1344,
+     "date": "2020-04-03",
+     "ret": -0.2523
+    },
+    {
+     "bench": -0.011,
+     "date": "2020-05-03",
+     "ret": -0.2204
+    },
+    {
+     "bench": 0.0744,
+     "date": "2020-06-02",
+     "ret": -0.2031
+    },
+    {
+     "bench": 0.0494,
+     "date": "2020-07-02",
+     "ret": -0.1682
+    },
+    {
+     "bench": 0.1051,
+     "date": "2020-08-01",
+     "ret": -0.2027
+    },
+    {
+     "bench": 0.1741,
+     "date": "2020-08-31",
+     "ret": -0.204
+    },
+    {
+     "bench": 0.0891,
+     "date": "2020-09-30",
+     "ret": -0.1562
+    },
+    {
+     "bench": 0.0619,
+     "date": "2020-10-30",
+     "ret": -0.2301
+    },
+    {
+     "bench": 0.1774,
+     "date": "2020-11-29",
+     "ret": -0.0139
+    },
+    {
+     "bench": 0.1625,
+     "date": "2020-12-29",
+     "ret": 0.059
+    },
+    {
+     "bench": 0.1819,
+     "date": "2021-01-28",
+     "ret": 0.0957
+    },
+    {
+     "bench": 0.2193,
+     "date": "2021-02-27",
+     "ret": 0.3232
+    },
+    {
+     "bench": 0.1945,
+     "date": "2021-03-29",
+     "ret": 0.2907
+    },
+    {
+     "bench": 0.2598,
+     "date": "2021-04-28",
+     "ret": 0.5137
+    },
+    {
+     "bench": 0.2677,
+     "date": "2021-05-28",
+     "ret": 0.5722
+    },
+    {
+     "bench": 0.2479,
+     "date": "2021-06-27",
+     "ret": 0.4461
+    },
+    {
+     "bench": 0.2816,
+     "date": "2021-07-27",
+     "ret": 0.4255
+    },
+    {
+     "bench": 0.3028,
+     "date": "2021-08-26",
+     "ret": 0.5558
+    },
+    {
+     "bench": 0.2964,
+     "date": "2021-09-25",
+     "ret": 0.5085
+    },
+    {
+     "bench": 0.3342,
+     "date": "2021-10-25",
+     "ret": 0.6056
+    },
+    {
+     "bench": 0.3749,
+     "date": "2021-11-24",
+     "ret": 0.6337
+    },
+    {
+     "bench": 0.3477,
+     "date": "2021-12-24",
+     "ret": 0.4734
+    },
+    {
+     "bench": 0.242,
+     "date": "2022-01-23",
+     "ret": 0.6108
+    },
+    {
+     "bench": 0.213,
+     "date": "2022-02-22",
+     "ret": 0.6775
+    },
+    {
+     "bench": 0.252,
+     "date": "2022-03-24",
+     "ret": 0.4917
+    },
+    {
+     "bench": 0.1909,
+     "date": "2022-04-23",
+     "ret": 0.3318
+    },
+    {
+     "bench": 0.1031,
+     "date": "2022-05-23",
+     "ret": 0.2804
+    },
+    {
+     "bench": 0.0403,
+     "date": "2022-06-22",
+     "ret": 0.1125
+    },
+    {
+     "bench": 0.0978,
+     "date": "2022-07-22",
+     "ret": 0.2443
+    },
+    {
+     "bench": 0.1485,
+     "date": "2022-08-21",
+     "ret": 0.2888
+    },
+    {
+     "bench": 0.0716,
+     "date": "2022-09-20",
+     "ret": 0.2598
+    },
+    {
+     "bench": 0.0179,
+     "date": "2022-10-20",
+     "ret": 0.2492
+    },
+    {
+     "bench": 0.0991,
+     "date": "2022-11-19",
+     "ret": 0.3491
+    },
+    {
+     "bench": 0.0634,
+     "date": "2022-12-19",
+     "ret": 0.2045
+    },
+    {
+     "bench": 0.0862,
+     "date": "2023-01-18",
+     "ret": 0.2137
+    },
+    {
+     "bench": 0.1299,
+     "date": "2023-02-17",
+     "ret": 0.3267
+    },
+    {
+     "bench": 0.0966,
+     "date": "2023-03-19",
+     "ret": 0.0708
+    },
+    {
+     "bench": 0.1452,
+     "date": "2023-04-18",
+     "ret": 0.1814
+    },
+    {
+     "bench": 0.1591,
+     "date": "2023-05-18",
+     "ret": 0.1491
+    },
+    {
+     "bench": 0.1983,
+     "date": "2023-06-17",
+     "ret": 0.1728
+    },
+    {
+     "bench": 0.2358,
+     "date": "2023-07-17",
+     "ret": 0.2487
+    },
+    {
+     "bench": 0.2051,
+     "date": "2023-08-16",
+     "ret": 0.1925
+    },
+    {
+     "bench": 0.2041,
+     "date": "2023-09-15",
+     "ret": 0.1964
+    },
+    {
+     "bench": 0.1842,
+     "date": "2023-10-15",
+     "ret": 0.1593
+    },
+    {
+     "bench": 0.2187,
+     "date": "2023-11-14",
+     "ret": 0.1807
+    },
+    {
+     "bench": 0.2819,
+     "date": "2023-12-14",
+     "ret": 0.4027
+    },
+    {
+     "bench": 0.277,
+     "date": "2024-01-13",
+     "ret": 0.2865
+    },
+    {
+     "bench": 0.3471,
+     "date": "2024-02-12",
+     "ret": 0.3494
+    },
+    {
+     "bench": 0.3874,
+     "date": "2024-03-13",
+     "ret": 0.5981
+    },
+    {
+     "bench": 0.3554,
+     "date": "2024-04-12",
+     "ret": 0.5271
+    },
+    {
+     "bench": 0.3821,
+     "date": "2024-05-12",
+     "ret": 0.6593
+    },
+    {
+     "bench": 0.4247,
+     "date": "2024-06-11",
+     "ret": 0.5476
+    },
+    {
+     "bench": 0.4563,
+     "date": "2024-07-11",
+     "ret": 0.5958
+    },
+    {
+     "bench": 0.3955,
+     "date": "2024-08-10",
+     "ret": 0.4008
+    },
+    {
+     "bench": 0.4299,
+     "date": "2024-09-09",
+     "ret": 0.4643
+    },
+    {
+     "bench": 0.4894,
+     "date": "2024-10-09",
+     "ret": 0.5202
+    },
+    {
+     "bench": 0.5437,
+     "date": "2024-11-08",
+     "ret": 0.8502
+    },
+    {
+     "bench": 0.5604,
+     "date": "2024-12-08",
+     "ret": 0.9134
+    },
+    {
+     "bench": 0.4976,
+     "date": "2025-01-07",
+     "ret": 0.8448
+    },
+    {
+     "bench": 0.5426,
+     "date": "2025-02-06",
+     "ret": 1.0953
+    },
+    {
+     "bench": 0.4263,
+     "date": "2025-03-08",
+     "ret": 0.7441
+    },
+    {
+     "bench": 0.2526,
+     "date": "2025-04-07",
+     "ret": 0.5628
+    },
+    {
+     "bench": 0.3936,
+     "date": "2025-05-07",
+     "ret": 0.8333
+    },
+    {
+     "bench": 0.488,
+     "date": "2025-06-06",
+     "ret": 0.9125
+    },
+    {
+     "bench": 0.5041,
+     "date": "2025-07-06",
+     "ret": 0.9827
+    },
+    {
+     "bench": 0.5218,
+     "date": "2025-08-05",
+     "ret": 0.8813
+    },
+    {
+     "bench": 0.573,
+     "date": "2025-09-04",
+     "ret": 0.9788
+    },
+    {
+     "bench": 0.6077,
+     "date": "2025-10-04",
+     "ret": 0.9109
+    },
+    {
+     "bench": 0.6358,
+     "date": "2025-11-03",
+     "ret": 1.0611
+    },
+    {
+     "bench": 0.6371,
+     "date": "2025-12-03",
+     "ret": 1.1218
+    },
+    {
+     "bench": 0.5934,
+     "date": "2026-01-02",
+     "ret": 1.163
+    },
+    {
+     "bench": 0.622,
+     "date": "2026-02-01",
+     "ret": 1.0982
+    },
+    {
+     "bench": 0.5868,
+     "date": "2026-03-03",
+     "ret": 0.8969
+    },
+    {
+     "bench": 0.5147,
+     "date": "2026-04-02",
+     "ret": 0.8286
+    },
+    {
+     "bench": 0.6583,
+     "date": "2026-05-02",
+     "ret": 0.7934
+    },
+    {
+     "bench": 0.7519,
+     "date": "2026-06-01",
+     "ret": 0.7541
+    },
+    {
+     "bench": 0.6782,
+     "date": "2026-07-01",
+     "ret": 0.8826
+    },
+    {
+     "bench": 0.6811,
+     "date": "2026-07-31",
+     "ret": 0.8947
+    },
+    {
+     "bench": 0.7262,
+     "date": "2026-08-30",
+     "ret": 0.9042
+    },
+    {
+     "bench": 0.5672,
+     "date": "2026-09-29",
+     "ret": 0.6017
+    },
+    {
+     "bench": 0.5777,
+     "date": "2026-10-29",
+     "ret": 0.6831
+    },
+    {
+     "bench": 0.503,
+     "date": "2026-11-28",
+     "ret": 0.6333
+    },
+    {
+     "bench": 0.503,
+     "date": "2026-12-01",
+     "ret": 0.6333
+    }
+   ],
+   "district": "KY",
+   "global": {
+    "bench": 0.4853,
+    "excess": 0.0994,
+    "excess_delayed": 0.1302,
+    "invested": 305032,
+    "ret": 0.5847,
+    "ret_delayed": 0.6333,
+    "trades": 32
+   },
+   "last_disclosure": "2026-09-21",
+   "name": "Mitch McConnell",
+   "overlap_pct_12m": 0.0,
+   "party": "R",
+   "portfolio_usd": 608127,
+   "recent_trades": [
+    {
+     "amountLabel": "$15,001 - $50,000",
+     "assetDescription": "Wells Fargo & Co",
+     "assetType": "Stock",
+     "disclosureDate": "2026-09-21",
+     "overlap": false,
+     "owner": "Spouse",
+     "sectors": [
+      "finance"
+     ],
+     "sourceLink": "https://efdsearch.senate.gov/search/view/ptr/028aef33-dc0d-44a1-992f-aa35ee42685b/",
+     "ticker": "WFC",
+     "transactionDate": "2026-09-01",
+     "type": "Purchase"
+    },
+    {
+     "amountLabel": "$15,001 - $50,000",
+     "assetDescription": "Wells Fargo & Company Common Stock",
+     "assetType": "Stock",
+     "disclosureDate": "2026-09-20",
+     "overlap": false,
+     "owner": "Spouse",
+     "sectors": [
+      "finance"
+     ],
+     "sourceLink": "https://efdsearch.senate.gov/search/view/ptr/028aef33-dc0d-44a1-992f-aa35ee42685b/",
+     "ticker": "WFC-PY",
+     "transactionDate": "2026-09-01",
+     "type": "Purchase"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "Wells Fargo & Co",
+     "assetType": "Stock",
+     "disclosureDate": "2026-06-30",
+     "overlap": false,
+     "owner": "Spouse",
+     "sectors": [
+      "finance"
+     ],
+     "sourceLink": "https://efdsearch.senate.gov/search/view/ptr/36b2e868-6789-43e3-91eb-ebe85aad5699/",
+     "ticker": "WFC",
+     "transactionDate": "2026-06-01",
+     "type": "Purchase"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "Wells Fargo & Co",
+     "assetType": "Stock",
+     "disclosureDate": "2026-06-30",
+     "overlap": false,
+     "owner": "Spouse",
+     "sectors": [
+      "finance"
+     ],
+     "sourceLink": "https://efdsearch.senate.gov/search/view/ptr/36b2e868-6789-43e3-91eb-ebe85aad5699/",
+     "ticker": "WFC",
+     "transactionDate": "2026-06-01",
+     "type": "Purchase"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "Wells Fargo & Co",
+     "assetType": "Stock",
+     "disclosureDate": "2026-03-19",
+     "overlap": false,
+     "owner": "Spouse",
+     "sectors": [
+      "finance"
+     ],
+     "sourceLink": "https://efdsearch.senate.gov/search/view/ptr/8ee57a8c-076d-4e8b-bf04-061edaf0724e/",
+     "ticker": "WFC",
+     "transactionDate": "2026-03-01",
+     "type": "Purchase"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "LUMINAR TECHNOLOGIES INC",
+     "assetType": "Stock",
+     "disclosureDate": "2026-01-13",
+     "overlap": false,
+     "owner": "Spouse",
+     "sectors": [],
+     "sourceLink": "https://efdsearch.senate.gov/search/view/ptr/a71d2e2b-337a-4d0f-bf2f-a4c9a0c1f6dc/",
+     "ticker": "LAZR",
+     "transactionDate": "2025-12-24",
+     "type": "Sale"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "Luminar Technologies Inc",
+     "assetType": "Stock",
+     "disclosureDate": "2026-01-12",
+     "overlap": false,
+     "owner": "Spouse",
+     "sectors": [],
+     "sourceLink": "https://efdsearch.senate.gov/search/view/ptr/a71d2e2b-337a-4d0f-bf2f-a4c9a0c1f6dc/",
+     "ticker": "LAZR",
+     "transactionDate": "2025-12-24",
+     "type": "Other"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "Luminar Technologies Inc",
+     "assetType": "Stock",
+     "disclosureDate": "2026-01-12",
+     "overlap": false,
+     "owner": "Spouse",
+     "sectors": [],
+     "sourceLink": "https://efdsearch.senate.gov/search/view/ptr/a71d2e2b-337a-4d0f-bf2f-a4c9a0c1f6dc/",
+     "ticker": "LAZR",
+     "transactionDate": "2025-12-24",
+     "type": "Other"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "Wells Fargo & Co",
+     "assetType": "Stock",
+     "disclosureDate": "2025-12-19",
+     "overlap": false,
+     "owner": "Spouse",
+     "sectors": [
+      "finance"
+     ],
+     "sourceLink": "https://efdsearch.senate.gov/search/view/ptr/30986bcb-c94b-406a-8c4c-2927590e1d22/",
+     "ticker": "WFC",
+     "transactionDate": "2025-12-01",
+     "type": "Purchase"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "Wells Fargo & Company",
+     "assetType": "Stock",
+     "disclosureDate": "2025-12-18",
+     "overlap": false,
+     "owner": "Spouse",
+     "sectors": [
+      "finance"
+     ],
+     "sourceLink": "https://efdsearch.senate.gov/search/view/ptr/30986bcb-c94b-406a-8c4c-2927590e1d22/",
+     "ticker": "WFC",
+     "transactionDate": "2025-12-01",
+     "type": "Purchase"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "Wells Fargo & Company",
+     "assetType": "Stock",
+     "disclosureDate": "2025-09-11",
+     "overlap": false,
+     "owner": "Spouse",
+     "sectors": [
+      "finance"
+     ],
+     "sourceLink": "https://efdsearch.senate.gov/search/view/ptr/bf5feb82-a589-4318-a3ba-5905269d580a/",
+     "ticker": "WFC",
+     "transactionDate": "2025-09-01",
+     "type": "Purchase"
+    },
+    {
+     "amountLabel": "$15,001 - $50,000",
+     "assetDescription": "LUMINAR TECHNOLOGIES INC",
+     "assetType": "Stock",
+     "disclosureDate": "2025-07-07",
+     "overlap": false,
+     "owner": "Spouse",
+     "sectors": [],
+     "sourceLink": "https://efdsearch.senate.gov/search/view/ptr/321917b2-65f8-4370-9dc8-bf462aab5a9b/",
+     "ticker": "LAZR",
+     "transactionDate": "2025-06-26",
+     "type": "Sale"
+    },
+    {
+     "amountLabel": "$15,001 - $50,000",
+     "assetDescription": "Luminar Technologies Inc",
+     "assetType": "Stock",
+     "disclosureDate": "2025-07-06",
+     "overlap": false,
+     "owner": "Spouse",
+     "sectors": [],
+     "sourceLink": "https://efdsearch.senate.gov/search/view/ptr/321917b2-65f8-4370-9dc8-bf462aab5a9b/",
+     "ticker": "LAZR",
+     "transactionDate": "2025-06-26",
+     "type": "Other"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "Wells Fargo & Co",
+     "assetType": "Stock",
+     "disclosureDate": "2025-06-19",
+     "overlap": false,
+     "owner": "Spouse",
+     "sectors": [
+      "finance"
+     ],
+     "sourceLink": "https://efdsearch.senate.gov/search/view/ptr/d1af8002-3bf0-4188-aca4-87007c729893/",
+     "ticker": "WFC",
+     "transactionDate": "2025-06-01",
+     "type": "Purchase"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "Wells Fargo & Company",
+     "assetType": "Stock",
+     "disclosureDate": "2025-06-18",
+     "overlap": false,
+     "owner": "Spouse",
+     "sectors": [
+      "finance"
+     ],
+     "sourceLink": "https://efdsearch.senate.gov/search/view/ptr/d1af8002-3bf0-4188-aca4-87007c729893/",
+     "ticker": "WFC",
+     "transactionDate": "2025-06-01",
+     "type": "Purchase"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "Wells Fargo & Co",
+     "assetType": "Stock",
+     "disclosureDate": "2025-03-12",
+     "overlap": false,
+     "owner": "Spouse",
+     "sectors": [
+      "finance"
+     ],
+     "sourceLink": "https://efdsearch.senate.gov/search/view/ptr/07155f69-e46a-49db-8341-66a2fab74c3c/",
+     "ticker": "WFC",
+     "transactionDate": "2025-03-03",
+     "type": "Purchase"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "Wells Fargo & Company",
+     "assetType": "Stock",
+     "disclosureDate": "2025-03-11",
+     "overlap": false,
+     "owner": "Spouse",
+     "sectors": [
+      "finance"
+     ],
+     "sourceLink": "https://efdsearch.senate.gov/search/view/ptr/07155f69-e46a-49db-8341-66a2fab74c3c/",
+     "ticker": "WFC",
+     "transactionDate": "2025-03-03",
+     "type": "Purchase"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "Wells Fargo & Company",
+     "assetType": "Stock",
+     "disclosureDate": "2025-01-03",
+     "overlap": false,
+     "owner": "Spouse",
+     "sectors": [
+      "finance"
+     ],
+     "sourceLink": "https://efdsearch.senate.gov/search/view/ptr/de5dbd67-5370-432c-a943-a267f16ef49d/",
+     "ticker": "WFC",
+     "transactionDate": "2024-12-02",
+     "type": "Purchase"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "Wells Fargo & Company",
+     "assetType": "Stock",
+     "disclosureDate": "2024-09-15",
+     "overlap": false,
+     "owner": "Spouse",
+     "sectors": [
+      "finance"
+     ],
+     "sourceLink": "https://efdsearch.senate.gov/search/view/ptr/53191e77-cbc8-4155-ad7f-3a720b83da89/",
+     "ticker": "WFC",
+     "transactionDate": "2024-09-01",
+     "type": "Purchase"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "Wells Fargo & Company",
+     "assetType": "Stock",
+     "disclosureDate": "2024-06-12",
+     "overlap": false,
+     "owner": "Spouse",
+     "sectors": [
+      "finance"
+     ],
+     "sourceLink": "https://efdsearch.senate.gov/search/view/ptr/33379f87-4267-4484-baa7-1f48a4375f65/",
+     "ticker": "WFC",
+     "transactionDate": "2024-06-04",
+     "type": "Purchase"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "Wells Fargo & Company",
+     "assetType": "Stock",
+     "disclosureDate": "2024-03-18",
+     "overlap": false,
+     "owner": "Spouse",
+     "sectors": [
+      "finance"
+     ],
+     "sourceLink": "https://efdsearch.senate.gov/search/view/ptr/4ab7f389-ca00-4a1e-b9e7-6eb91b8c3ebe/",
+     "ticker": "WFC",
+     "transactionDate": "2024-03-05",
+     "type": "Purchase"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "Wells Fargo & Company Common Stock",
+     "assetType": "Stock",
+     "disclosureDate": "2023-12-17",
+     "overlap": false,
+     "owner": "Spouse",
+     "sectors": [
+      "finance"
+     ],
+     "sourceLink": "https://efdsearch.senate.gov/search/view/ptr/87e49767-79f9-4e2f-8ad1-30585d4bd673/",
+     "ticker": "WFC",
+     "transactionDate": "2023-12-05",
+     "type": "Purchase"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "Wells Fargo & Company Common Stock",
+     "assetType": "Stock",
+     "disclosureDate": "2023-09-14",
+     "overlap": false,
+     "owner": "Spouse",
+     "sectors": [
+      "finance"
+     ],
+     "sourceLink": "https://efdsearch.senate.gov/search/view/ptr/14405c0d-7a4a-4c50-a5dd-375441a0f996/",
+     "ticker": "WFC",
+     "transactionDate": "2023-09-01",
+     "type": "Purchase"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "Wells Fargo & Company Common Stock",
+     "assetType": "Stock",
+     "disclosureDate": "2023-06-13",
+     "overlap": false,
+     "owner": "Spouse",
+     "sectors": [
+      "finance"
+     ],
+     "sourceLink": "https://efdsearch.senate.gov/search/view/ptr/6d943dc9-5d3f-467a-8a6b-133eb6440190/",
+     "ticker": "WFC",
+     "transactionDate": "2023-06-05",
+     "type": "Purchase"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "Wells Fargo & Company Common Stock",
+     "assetType": "Stock",
+     "disclosureDate": "2023-03-27",
+     "overlap": false,
+     "owner": "Spouse",
+     "sectors": [
+      "finance"
+     ],
+     "sourceLink": "https://efdsearch.senate.gov/search/view/ptr/4333a18b-8e9d-41e9-98e1-d73006ccfe04/",
+     "ticker": "WFC",
+     "transactionDate": "2023-03-03",
+     "type": "Purchase"
+    }
+   ],
+   "selected": true,
+   "skipped_trades": 4,
+   "slug": "mitch-mcconnell",
+   "top_positions": [
+    {
+     "ticker": "WFC",
+     "value": 566070
+    },
+    {
+     "ticker": "WFC-PY",
+     "value": 30166
+    },
+    {
+     "ticker": "KR",
+     "value": 11891
+    }
+   ],
+   "tracefour_url": "https://tracefour.com/congress/mitch-mcconnell",
+   "truncated": false,
+   "watched_sectors": [
+    "agriculture_food",
+    "defense",
+    "health",
+    "transport"
+   ],
+   "year": {
+    "bench": -0.007,
+    "excess": -0.0271,
+    "excess_delayed": -0.0206,
+    "gap": 0.0013,
+    "median_lag_days": 20,
+    "ret": -0.0341,
+    "ret_delayed": -0.0327,
+    "trades": 7
+   }
+  },
+  {
    "chamber": "house",
    "checks": {
     "active": true,
@@ -1929,6 +3218,967 @@
     "ret": 0.0906,
     "ret_delayed": 0.0742,
     "trades": 177
+   }
+  },
+  {
+   "chamber": "house",
+   "checks": {
+    "active": true,
+    "beats_index": true,
+    "copyable": true,
+    "history": true,
+    "portfolio": true
+   },
+   "committees": [
+    {
+     "code": "HSFA",
+     "name": "House Committee on Foreign Affairs"
+    },
+    {
+     "code": "HSIF",
+     "name": "House Committee on Energy and Commerce"
+    }
+   ],
+   "coverage_start": "2023-01-10",
+   "curve": [
+    {
+     "bench": 0.0,
+     "date": "2023-01-18",
+     "ret": 0.0
+    },
+    {
+     "bench": 0.0403,
+     "date": "2023-02-17",
+     "ret": 0.09
+    },
+    {
+     "bench": 0.0001,
+     "date": "2023-03-19",
+     "ret": -0.0051
+    },
+    {
+     "bench": 0.0448,
+     "date": "2023-04-18",
+     "ret": 0.0318
+    },
+    {
+     "bench": 0.0511,
+     "date": "2023-05-18",
+     "ret": 0.023
+    },
+    {
+     "bench": 0.0892,
+     "date": "2023-06-17",
+     "ret": 0.1494
+    },
+    {
+     "bench": 0.1232,
+     "date": "2023-07-17",
+     "ret": 0.1937
+    },
+    {
+     "bench": 0.0804,
+     "date": "2023-08-16",
+     "ret": 0.0869
+    },
+    {
+     "bench": 0.0934,
+     "date": "2023-09-15",
+     "ret": 0.1017
+    },
+    {
+     "bench": 0.0754,
+     "date": "2023-10-15",
+     "ret": 0.0267
+    },
+    {
+     "bench": 0.1066,
+     "date": "2023-11-14",
+     "ret": 0.0731
+    },
+    {
+     "bench": 0.1478,
+     "date": "2023-12-14",
+     "ret": 0.2029
+    },
+    {
+     "bench": 0.1448,
+     "date": "2024-01-13",
+     "ret": 0.1722
+    },
+    {
+     "bench": 0.1921,
+     "date": "2024-02-12",
+     "ret": 0.2148
+    },
+    {
+     "bench": 0.2116,
+     "date": "2024-03-13",
+     "ret": 0.1564
+    },
+    {
+     "bench": 0.2033,
+     "date": "2024-04-12",
+     "ret": 0.1295
+    },
+    {
+     "bench": 0.2009,
+     "date": "2024-05-12",
+     "ret": 0.1634
+    },
+    {
+     "bench": 0.2111,
+     "date": "2024-06-11",
+     "ret": 0.1502
+    },
+    {
+     "bench": 0.2592,
+     "date": "2024-07-11",
+     "ret": 0.1133
+    },
+    {
+     "bench": 0.1831,
+     "date": "2024-08-10",
+     "ret": 0.103
+    },
+    {
+     "bench": 0.2122,
+     "date": "2024-09-09",
+     "ret": 0.1456
+    },
+    {
+     "bench": 0.2843,
+     "date": "2024-10-09",
+     "ret": 0.2059
+    },
+    {
+     "bench": 0.3171,
+     "date": "2024-11-08",
+     "ret": 0.2704
+    },
+    {
+     "bench": 0.3314,
+     "date": "2024-12-08",
+     "ret": 0.2644
+    },
+    {
+     "bench": 0.1819,
+     "date": "2025-01-07",
+     "ret": 0.1264
+    },
+    {
+     "bench": 0.1951,
+     "date": "2025-02-06",
+     "ret": 0.1523
+    },
+    {
+     "bench": 0.093,
+     "date": "2025-03-08",
+     "ret": 0.0912
+    },
+    {
+     "bench": -0.0252,
+     "date": "2025-04-07",
+     "ret": -0.0412
+    },
+    {
+     "bench": 0.0778,
+     "date": "2025-05-07",
+     "ret": 0.0614
+    },
+    {
+     "bench": 0.1437,
+     "date": "2025-06-06",
+     "ret": 0.1235
+    },
+    {
+     "bench": 0.1836,
+     "date": "2025-07-06",
+     "ret": 0.1905
+    },
+    {
+     "bench": 0.1777,
+     "date": "2025-08-05",
+     "ret": 0.1583
+    },
+    {
+     "bench": 0.2035,
+     "date": "2025-09-04",
+     "ret": 0.1784
+    },
+    {
+     "bench": 0.2426,
+     "date": "2025-10-04",
+     "ret": 0.192
+    },
+    {
+     "bench": 0.2629,
+     "date": "2025-11-03",
+     "ret": 0.2177
+    },
+    {
+     "bench": 0.2602,
+     "date": "2025-12-03",
+     "ret": 0.2398
+    },
+    {
+     "bench": 0.2625,
+     "date": "2026-01-02",
+     "ret": 0.2482
+    },
+    {
+     "bench": 0.2796,
+     "date": "2026-02-01",
+     "ret": 0.2755
+    },
+    {
+     "bench": 0.247,
+     "date": "2026-03-03",
+     "ret": 0.2524
+    },
+    {
+     "bench": 0.203,
+     "date": "2026-04-02",
+     "ret": 0.1903
+    },
+    {
+     "bench": 0.2984,
+     "date": "2026-05-02",
+     "ret": 0.2672
+    },
+    {
+     "bench": 0.3393,
+     "date": "2026-06-01",
+     "ret": 0.2855
+    },
+    {
+     "bench": 0.3085,
+     "date": "2026-07-01",
+     "ret": 0.2839
+    },
+    {
+     "bench": 0.2903,
+     "date": "2026-07-31",
+     "ret": 0.3133
+    },
+    {
+     "bench": 0.3106,
+     "date": "2026-08-30",
+     "ret": 0.3204
+    },
+    {
+     "bench": 0.303,
+     "date": "2026-09-29",
+     "ret": 0.3225
+    },
+    {
+     "bench": 0.3097,
+     "date": "2026-10-29",
+     "ret": 0.3646
+    },
+    {
+     "bench": 0.2622,
+     "date": "2026-11-28",
+     "ret": 0.2985
+    },
+    {
+     "bench": 0.2622,
+     "date": "2026-12-01",
+     "ret": 0.2985
+    }
+   ],
+   "curve_delayed": [
+    {
+     "bench": -0.0135,
+     "date": "2023-02-17",
+     "ret": 0.0101
+    },
+    {
+     "bench": -0.0426,
+     "date": "2023-03-19",
+     "ret": 0.0443
+    },
+    {
+     "bench": 0.0029,
+     "date": "2023-04-18",
+     "ret": 0.0602
+    },
+    {
+     "bench": 0.015,
+     "date": "2023-05-18",
+     "ret": 0.0455
+    },
+    {
+     "bench": 0.0624,
+     "date": "2023-06-17",
+     "ret": 0.2456
+    },
+    {
+     "bench": 0.0956,
+     "date": "2023-07-17",
+     "ret": 0.2817
+    },
+    {
+     "bench": 0.0684,
+     "date": "2023-08-16",
+     "ret": 0.1388
+    },
+    {
+     "bench": 0.0812,
+     "date": "2023-09-15",
+     "ret": 0.1544
+    },
+    {
+     "bench": 0.0278,
+     "date": "2023-10-15",
+     "ret": 0.0095
+    },
+    {
+     "bench": 0.0578,
+     "date": "2023-11-14",
+     "ret": 0.057
+    },
+    {
+     "bench": 0.1126,
+     "date": "2023-12-14",
+     "ret": 0.2111
+    },
+    {
+     "bench": 0.1241,
+     "date": "2024-01-13",
+     "ret": 0.1862
+    },
+    {
+     "bench": 0.17,
+     "date": "2024-02-12",
+     "ret": 0.2307
+    },
+    {
+     "bench": 0.1774,
+     "date": "2024-03-13",
+     "ret": 0.142
+    },
+    {
+     "bench": 0.1561,
+     "date": "2024-04-12",
+     "ret": 0.1065
+    },
+    {
+     "bench": 0.1789,
+     "date": "2024-05-12",
+     "ret": 0.1683
+    },
+    {
+     "bench": 0.2018,
+     "date": "2024-06-11",
+     "ret": 0.1673
+    },
+    {
+     "bench": 0.2207,
+     "date": "2024-07-11",
+     "ret": 0.1186
+    },
+    {
+     "bench": 0.1576,
+     "date": "2024-08-10",
+     "ret": 0.1092
+    },
+    {
+     "bench": 0.1745,
+     "date": "2024-09-09",
+     "ret": 0.1407
+    },
+    {
+     "bench": 0.2324,
+     "date": "2024-10-09",
+     "ret": 0.1909
+    },
+    {
+     "bench": 0.2773,
+     "date": "2024-11-08",
+     "ret": 0.2673
+    },
+    {
+     "bench": 0.2912,
+     "date": "2024-12-08",
+     "ret": 0.2581
+    },
+    {
+     "bench": 0.2468,
+     "date": "2025-01-07",
+     "ret": 0.1808
+    },
+    {
+     "bench": 0.1896,
+     "date": "2025-02-06",
+     "ret": 0.1431
+    },
+    {
+     "bench": 0.0691,
+     "date": "2025-03-08",
+     "ret": 0.0665
+    },
+    {
+     "bench": -0.0387,
+     "date": "2025-04-07",
+     "ret": -0.06
+    },
+    {
+     "bench": 0.0716,
+     "date": "2025-05-07",
+     "ret": 0.0532
+    },
+    {
+     "bench": 0.1155,
+     "date": "2025-06-06",
+     "ret": 0.0909
+    },
+    {
+     "bench": 0.1502,
+     "date": "2025-07-06",
+     "ret": 0.1578
+    },
+    {
+     "bench": 0.1608,
+     "date": "2025-08-05",
+     "ret": 0.1567
+    },
+    {
+     "bench": 0.1842,
+     "date": "2025-09-04",
+     "ret": 0.1761
+    },
+    {
+     "bench": 0.2171,
+     "date": "2025-10-04",
+     "ret": 0.1828
+    },
+    {
+     "bench": 0.2278,
+     "date": "2025-11-03",
+     "ret": 0.2069
+    },
+    {
+     "bench": 0.2288,
+     "date": "2025-12-03",
+     "ret": 0.2292
+    },
+    {
+     "bench": 0.2278,
+     "date": "2026-01-02",
+     "ret": 0.232
+    },
+    {
+     "bench": 0.2484,
+     "date": "2026-02-01",
+     "ret": 0.2645
+    },
+    {
+     "bench": 0.2199,
+     "date": "2026-03-03",
+     "ret": 0.241
+    },
+    {
+     "bench": 0.1771,
+     "date": "2026-04-02",
+     "ret": 0.1804
+    },
+    {
+     "bench": 0.2735,
+     "date": "2026-05-02",
+     "ret": 0.2628
+    },
+    {
+     "bench": 0.3305,
+     "date": "2026-06-01",
+     "ret": 0.2937
+    },
+    {
+     "bench": 0.2986,
+     "date": "2026-07-01",
+     "ret": 0.287
+    },
+    {
+     "bench": 0.2832,
+     "date": "2026-07-31",
+     "ret": 0.3172
+    },
+    {
+     "bench": 0.2894,
+     "date": "2026-08-30",
+     "ret": 0.3116
+    },
+    {
+     "bench": 0.2822,
+     "date": "2026-09-29",
+     "ret": 0.3165
+    },
+    {
+     "bench": 0.2889,
+     "date": "2026-10-29",
+     "ret": 0.3521
+    },
+    {
+     "bench": 0.2365,
+     "date": "2026-11-28",
+     "ret": 0.2764
+    },
+    {
+     "bench": 0.2365,
+     "date": "2026-12-01",
+     "ret": 0.2764
+    }
+   ],
+   "district": "NJ07",
+   "global": {
+    "bench": 0.2622,
+    "excess": 0.0363,
+    "excess_delayed": 0.0399,
+    "invested": 777091,
+    "ret": 0.2985,
+    "ret_delayed": 0.2764,
+    "trades": 119
+   },
+   "last_disclosure": "2026-11-19",
+   "name": "Thomas H. Kean, Jr.",
+   "overlap_pct_12m": 0.576,
+   "party": "R",
+   "portfolio_usd": 776166,
+   "recent_trades": [
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "Johnson & Johnson Common Stock",
+     "assetType": "Stock",
+     "disclosureDate": "2026-11-19",
+     "overlap": true,
+     "owner": "Other",
+     "sectors": [
+      "health"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036844.pdf",
+     "ticker": "JNJ",
+     "transactionDate": "2026-10-27",
+     "type": "Other"
+    },
+    {
+     "amountLabel": "$15,001 - $50,000",
+     "assetDescription": "Microsoft Corporation - Common Stock",
+     "assetType": "Stock",
+     "disclosureDate": "2026-11-19",
+     "overlap": true,
+     "owner": "Other",
+     "sectors": [
+      "tech"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036844.pdf",
+     "ticker": "MSFT",
+     "transactionDate": "2026-10-27",
+     "type": "Other"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "Stryker Corporation Common Stock",
+     "assetType": "Stock",
+     "disclosureDate": "2026-11-19",
+     "overlap": true,
+     "owner": "Other",
+     "sectors": [
+      "health"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036844.pdf",
+     "ticker": "SYK",
+     "transactionDate": "2026-10-27",
+     "type": "Other"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "Warner Bros. Discovery, Inc. - Series A Common Stock",
+     "assetType": "Stock",
+     "disclosureDate": "2026-11-19",
+     "overlap": false,
+     "owner": "Other",
+     "sectors": [],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036844.pdf",
+     "ticker": "WBD",
+     "transactionDate": "2026-10-07",
+     "type": "Other"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "Warner Bros. Discovery, Inc. - Series A Common Stock",
+     "assetType": "Stock",
+     "disclosureDate": "2026-11-19",
+     "overlap": false,
+     "owner": "Spouse",
+     "sectors": [],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036844.pdf",
+     "ticker": "WBD",
+     "transactionDate": "2026-10-07",
+     "type": "Other"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "Johnson & Johnson",
+     "assetType": "Stock",
+     "disclosureDate": "2026-11-02",
+     "overlap": true,
+     "owner": "Other",
+     "sectors": [
+      "health"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035591.pdf",
+     "ticker": "JNJ",
+     "transactionDate": "2026-09-30",
+     "type": "Sale"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "Stryker Corp",
+     "assetType": "Stock",
+     "disclosureDate": "2026-11-02",
+     "overlap": true,
+     "owner": "Other",
+     "sectors": [
+      "health"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035591.pdf",
+     "ticker": "SYK",
+     "transactionDate": "2026-09-30",
+     "type": "Sale"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "Mondelez International Inc",
+     "assetType": "Stock",
+     "disclosureDate": "2026-11-02",
+     "overlap": false,
+     "owner": "Other",
+     "sectors": [
+      "agriculture_food"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035591.pdf",
+     "ticker": "MDLZ",
+     "transactionDate": "2026-09-23",
+     "type": "Sale"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "Abbott Laboratories",
+     "assetType": "Stock",
+     "disclosureDate": "2026-11-02",
+     "overlap": true,
+     "owner": "Other",
+     "sectors": [
+      "health"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035591.pdf",
+     "ticker": "ABT",
+     "transactionDate": "2026-09-17",
+     "type": "Sale"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "Texas Instruments Inc",
+     "assetType": "Stock",
+     "disclosureDate": "2026-11-02",
+     "overlap": true,
+     "owner": "Other",
+     "sectors": [
+      "tech"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035591.pdf",
+     "ticker": "TXN",
+     "transactionDate": "2026-09-17",
+     "type": "Purchase"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "Johnson & Johnson Common Stock",
+     "assetType": "Stock",
+     "disclosureDate": "2026-10-30",
+     "overlap": true,
+     "owner": "Other",
+     "sectors": [
+      "health"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035591.pdf",
+     "ticker": "JNJ",
+     "transactionDate": "2026-09-30",
+     "type": "Other"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "Stryker Corporation Common Stock",
+     "assetType": "Stock",
+     "disclosureDate": "2026-10-30",
+     "overlap": true,
+     "owner": "Other",
+     "sectors": [
+      "health"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035591.pdf",
+     "ticker": "SYK",
+     "transactionDate": "2026-09-30",
+     "type": "Other"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "ESAB Corporation Common Stock",
+     "assetType": "Stock",
+     "disclosureDate": "2026-10-30",
+     "overlap": false,
+     "owner": "Other",
+     "sectors": [
+      "industrial"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035591.pdf",
+     "ticker": "ESAB",
+     "transactionDate": "2026-09-29",
+     "type": "Purchase"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "Mondelez International, Inc. - Class A Common Stock",
+     "assetType": "Stock",
+     "disclosureDate": "2026-10-30",
+     "overlap": false,
+     "owner": "Other",
+     "sectors": [
+      "agriculture_food"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035591.pdf",
+     "ticker": "MDLZ",
+     "transactionDate": "2026-09-23",
+     "type": "Other"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "Abbott Laboratories Common Stock",
+     "assetType": "Stock",
+     "disclosureDate": "2026-10-30",
+     "overlap": true,
+     "owner": "Other",
+     "sectors": [
+      "health"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035591.pdf",
+     "ticker": "ABT",
+     "transactionDate": "2026-09-17",
+     "type": "Other"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "Alphabet Inc",
+     "assetType": "Stock",
+     "disclosureDate": "2026-09-14",
+     "overlap": true,
+     "owner": "Other",
+     "sectors": [
+      "tech"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035431.pdf",
+     "ticker": "GOOGL",
+     "transactionDate": "2026-08-27",
+     "type": "Sale"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "Johnson & Johnson",
+     "assetType": "Stock",
+     "disclosureDate": "2026-09-14",
+     "overlap": true,
+     "owner": "Other",
+     "sectors": [
+      "health"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035431.pdf",
+     "ticker": "JNJ",
+     "transactionDate": "2026-08-27",
+     "type": "Sale"
+    },
+    {
+     "amountLabel": "$15,001 - $50,000",
+     "assetDescription": "Microsoft Corp",
+     "assetType": "Stock",
+     "disclosureDate": "2026-09-14",
+     "overlap": true,
+     "owner": "Other",
+     "sectors": [
+      "tech"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035431.pdf",
+     "ticker": "MSFT",
+     "transactionDate": "2026-08-27",
+     "type": "Sale"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "MasTec Inc",
+     "assetType": "Stock",
+     "disclosureDate": "2026-09-14",
+     "overlap": false,
+     "owner": "Other",
+     "sectors": [
+      "real_estate_construction"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035431.pdf",
+     "ticker": "MTZ",
+     "transactionDate": "2026-08-21",
+     "type": "Purchase"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "Amcor PLC",
+     "assetType": "Stock",
+     "disclosureDate": "2026-09-14",
+     "overlap": false,
+     "owner": "Other",
+     "sectors": [],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035431.pdf",
+     "ticker": "AMCR",
+     "transactionDate": "2026-08-10",
+     "type": "Sale"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "Linde PLC",
+     "assetType": "Stock",
+     "disclosureDate": "2026-09-14",
+     "overlap": false,
+     "owner": "Other",
+     "sectors": [
+      "materials_mining"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035431.pdf",
+     "ticker": "LIN",
+     "transactionDate": "2026-08-10",
+     "type": "Purchase"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "Alphabet Inc",
+     "assetType": "Stock",
+     "disclosureDate": "2026-08-19",
+     "overlap": true,
+     "owner": "Other",
+     "sectors": [
+      "tech"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035273.pdf",
+     "ticker": "GOOGL",
+     "transactionDate": "2026-07-22",
+     "type": "Sale"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "Stryker Corp",
+     "assetType": "Stock",
+     "disclosureDate": "2026-08-19",
+     "overlap": true,
+     "owner": "Other",
+     "sectors": [
+      "health"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035273.pdf",
+     "ticker": "SYK",
+     "transactionDate": "2026-07-22",
+     "type": "Sale"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "Stryker Corp",
+     "assetType": "Stock",
+     "disclosureDate": "2026-08-19",
+     "overlap": true,
+     "owner": "Other",
+     "sectors": [
+      "health"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035273.pdf",
+     "ticker": "SYK",
+     "transactionDate": "2026-07-22",
+     "type": "Sale"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "Alphabet Inc",
+     "assetType": "Stock",
+     "disclosureDate": "2026-08-19",
+     "overlap": true,
+     "owner": "Other",
+     "sectors": [
+      "tech"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035273.pdf",
+     "ticker": "GOOGL",
+     "transactionDate": "2026-07-22",
+     "type": "Sale"
+    }
+   ],
+   "selected": true,
+   "skipped_trades": 52,
+   "slug": "thomas-kean",
+   "top_positions": [
+    {
+     "ticker": "ILMN",
+     "value": 101875
+    },
+    {
+     "ticker": "AMZN",
+     "value": 67292
+    },
+    {
+     "ticker": "CP",
+     "value": 52029
+    },
+    {
+     "ticker": "TXN",
+     "value": 44034
+    },
+    {
+     "ticker": "WCC",
+     "value": 42979
+    },
+    {
+     "ticker": "EQT",
+     "value": 38899
+    },
+    {
+     "ticker": "NVT",
+     "value": 37210
+    },
+    {
+     "ticker": "ABT",
+     "value": 31180
+    },
+    {
+     "ticker": "AMCR",
+     "value": 30512
+    },
+    {
+     "ticker": "PLD",
+     "value": 30036
+    }
+   ],
+   "tracefour_url": "https://tracefour.com/congress/thomas-kean",
+   "truncated": false,
+   "watched_sectors": [
+    "defense",
+    "energy",
+    "health",
+    "tech",
+    "telecom_media",
+    "utilities"
+   ],
+   "year": {
+    "bench": 0.0037,
+    "excess": 0.0574,
+    "excess_delayed": 0.0345,
+    "gap": 0.0308,
+    "median_lag_days": 33,
+    "ret": 0.061,
+    "ret_delayed": 0.0303,
+    "trades": 31
    }
   },
   {
@@ -2818,7 +5068,7 @@
    "checks": {
     "active": false,
     "beats_index": true,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -3639,9 +5889,9 @@
    "checks": {
     "active": false,
     "beats_index": true,
-    "copyable": false,
+    "copyable": null,
     "history": true,
-    "portfolio": false
+    "portfolio": true
    },
    "committees": [
     {
@@ -4587,7 +6837,7 @@
    "checks": {
     "active": false,
     "beats_index": true,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": true
    },
@@ -5238,7 +7488,7 @@
    "checks": {
     "active": false,
     "beats_index": true,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -6368,7 +8618,7 @@
    "checks": {
     "active": false,
     "beats_index": true,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": true
    },
@@ -7668,7 +9918,7 @@
    "checks": {
     "active": false,
     "beats_index": true,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": true
    },
@@ -8974,7 +11224,7 @@
    "checks": {
     "active": false,
     "beats_index": true,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -10036,7 +12286,7 @@
    "checks": {
     "active": false,
     "beats_index": true,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": true
    },
@@ -11321,7 +13571,7 @@
    "checks": {
     "active": false,
     "beats_index": true,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": true
    },
@@ -12544,7 +14794,7 @@
    "checks": {
     "active": false,
     "beats_index": true,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -13687,7 +15937,7 @@
    "checks": {
     "active": false,
     "beats_index": true,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -14910,9 +17160,9 @@
    "checks": {
     "active": false,
     "beats_index": true,
-    "copyable": false,
+    "copyable": null,
     "history": true,
-    "portfolio": false
+    "portfolio": true
    },
    "committees": [
     {
@@ -16146,9 +18396,9 @@
    "checks": {
     "active": false,
     "beats_index": true,
-    "copyable": false,
+    "copyable": null,
     "history": true,
-    "portfolio": false
+    "portfolio": true
    },
    "committees": [
     {
@@ -17212,7 +19462,7 @@
    "checks": {
     "active": false,
     "beats_index": true,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -18392,7 +20642,7 @@
    "checks": {
     "active": false,
     "beats_index": true,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": true
    },
@@ -19574,7 +21824,7 @@
    "checks": {
     "active": false,
     "beats_index": true,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": true
    },
@@ -20303,7 +22553,7 @@
    "checks": {
     "active": false,
     "beats_index": true,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -20855,7 +23105,7 @@
    "checks": {
     "active": false,
     "beats_index": true,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": true
    },
@@ -22839,7 +25089,7 @@
    "checks": {
     "active": false,
     "beats_index": true,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -23749,7 +25999,7 @@
    "checks": {
     "active": false,
     "beats_index": true,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -24846,7 +27096,7 @@
    "checks": {
     "active": false,
     "beats_index": true,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": true
    },
@@ -26175,7 +28425,7 @@
    "checks": {
     "active": false,
     "beats_index": true,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -27082,7 +29332,7 @@
    "checks": {
     "active": false,
     "beats_index": true,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": true
    },
@@ -28242,7 +30492,7 @@
    "checks": {
     "active": false,
     "beats_index": true,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": true
    },
@@ -29544,7 +31794,7 @@
    "checks": {
     "active": false,
     "beats_index": true,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": true
    },
@@ -30743,7 +32993,7 @@
    "checks": {
     "active": false,
     "beats_index": true,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -31359,7 +33609,7 @@
    "checks": {
     "active": false,
     "beats_index": true,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": true
    },
@@ -32544,7 +34794,7 @@
    "checks": {
     "active": false,
     "beats_index": true,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -33386,9 +35636,9 @@
    "checks": {
     "active": false,
     "beats_index": true,
-    "copyable": false,
+    "copyable": null,
     "history": true,
-    "portfolio": false
+    "portfolio": true
    },
    "committees": [
     {
@@ -34371,7 +36621,7 @@
    "checks": {
     "active": false,
     "beats_index": true,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": true
    },
@@ -35680,7 +37930,7 @@
    "checks": {
     "active": false,
     "beats_index": true,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -36314,9 +38564,9 @@
    "checks": {
     "active": false,
     "beats_index": true,
-    "copyable": false,
+    "copyable": null,
     "history": true,
-    "portfolio": false
+    "portfolio": true
    },
    "committees": [
     {
@@ -37289,9 +39539,9 @@
    "checks": {
     "active": false,
     "beats_index": true,
-    "copyable": false,
+    "copyable": null,
     "history": true,
-    "portfolio": false
+    "portfolio": true
    },
    "committees": [
     {
@@ -38554,9 +40804,9 @@
    "checks": {
     "active": false,
     "beats_index": true,
-    "copyable": false,
+    "copyable": null,
     "history": true,
-    "portfolio": false
+    "portfolio": true
    },
    "committees": [
     {
@@ -39441,205 +41691,6 @@
     }
    ],
    "coverage_start": "2023-01-24",
-   "curve": [
-    {
-     "bench": 0.0,
-     "date": "2025-05-15",
-     "ret": 0.0
-    },
-    {
-     "bench": 0.0207,
-     "date": "2025-06-14",
-     "ret": 0.0783
-    },
-    {
-     "bench": 0.0571,
-     "date": "2025-07-14",
-     "ret": 0.0972
-    },
-    {
-     "bench": 0.0911,
-     "date": "2025-08-13",
-     "ret": 0.1818
-    },
-    {
-     "bench": 0.1123,
-     "date": "2025-09-12",
-     "ret": 0.3595
-    },
-    {
-     "bench": 0.1249,
-     "date": "2025-10-12",
-     "ret": 0.3761
-    },
-    {
-     "bench": 0.1588,
-     "date": "2025-11-11",
-     "ret": 0.5768
-    },
-    {
-     "bench": 0.1692,
-     "date": "2025-12-11",
-     "ret": 0.6672
-    },
-    {
-     "bench": 0.1829,
-     "date": "2026-01-10",
-     "ret": 0.756
-    },
-    {
-     "bench": 0.1808,
-     "date": "2026-02-09",
-     "ret": 0.7208
-    },
-    {
-     "bench": 0.1508,
-     "date": "2026-03-11",
-     "ret": 0.6141
-    },
-    {
-     "bench": 0.0997,
-     "date": "2026-04-10",
-     "ret": 0.2844
-    },
-    {
-     "bench": 0.1965,
-     "date": "2026-05-10",
-     "ret": 0.5184
-    },
-    {
-     "bench": 0.1929,
-     "date": "2026-06-09",
-     "ret": 0.521
-    },
-    {
-     "bench": 0.2198,
-     "date": "2026-07-09",
-     "ret": 0.5464
-    },
-    {
-     "bench": 0.2543,
-     "date": "2026-08-08",
-     "ret": 0.6008
-    },
-    {
-     "bench": 0.2429,
-     "date": "2026-09-07",
-     "ret": 0.5866
-    },
-    {
-     "bench": 0.2643,
-     "date": "2026-10-07",
-     "ret": 0.6262
-    },
-    {
-     "bench": 0.1961,
-     "date": "2026-11-06",
-     "ret": 0.4478
-    },
-    {
-     "bench": 0.1922,
-     "date": "2026-12-01",
-     "ret": 0.4377
-    }
-   ],
-   "curve_delayed": [
-    {
-     "bench": 0.005,
-     "date": "2025-06-14",
-     "ret": 0.0028
-    },
-    {
-     "bench": 0.045,
-     "date": "2025-07-14",
-     "ret": 0.0301
-    },
-    {
-     "bench": 0.0646,
-     "date": "2025-08-13",
-     "ret": 0.1013
-    },
-    {
-     "bench": 0.0852,
-     "date": "2025-09-12",
-     "ret": 0.2666
-    },
-    {
-     "bench": 0.0976,
-     "date": "2025-10-12",
-     "ret": 0.2821
-    },
-    {
-     "bench": 0.1306,
-     "date": "2025-11-11",
-     "ret": 0.4688
-    },
-    {
-     "bench": 0.1408,
-     "date": "2025-12-11",
-     "ret": 0.5529
-    },
-    {
-     "bench": 0.1541,
-     "date": "2026-01-10",
-     "ret": 0.6355
-    },
-    {
-     "bench": 0.1521,
-     "date": "2026-02-09",
-     "ret": 0.6028
-    },
-    {
-     "bench": 0.1229,
-     "date": "2026-03-11",
-     "ret": 0.5034
-    },
-    {
-     "bench": 0.0612,
-     "date": "2026-04-10",
-     "ret": 0.1972
-    },
-    {
-     "bench": 0.1546,
-     "date": "2026-05-10",
-     "ret": 0.4052
-    },
-    {
-     "bench": 0.1511,
-     "date": "2026-06-09",
-     "ret": 0.4044
-    },
-    {
-     "bench": 0.177,
-     "date": "2026-07-09",
-     "ret": 0.4269
-    },
-    {
-     "bench": 0.2104,
-     "date": "2026-08-08",
-     "ret": 0.4831
-    },
-    {
-     "bench": 0.1993,
-     "date": "2026-09-07",
-     "ret": 0.4661
-    },
-    {
-     "bench": 0.22,
-     "date": "2026-10-07",
-     "ret": 0.5007
-    },
-    {
-     "bench": 0.1542,
-     "date": "2026-11-06",
-     "ret": 0.3463
-    },
-    {
-     "bench": 0.1504,
-     "date": "2026-12-01",
-     "ret": 0.3362
-    }
-   ],
    "district": "PA",
    "global": {
     "bench": 0.1922,
@@ -39920,605 +41971,6 @@
     }
    ],
    "coverage_start": "2021-12-08",
-   "curve": [
-    {
-     "bench": -0.0059,
-     "date": "2022-02-06",
-     "ret": 0.0105
-    },
-    {
-     "bench": -0.0748,
-     "date": "2022-03-08",
-     "ret": -0.0709
-    },
-    {
-     "bench": 0.0006,
-     "date": "2022-04-07",
-     "ret": 0.0033
-    },
-    {
-     "bench": -0.1123,
-     "date": "2022-05-07",
-     "ret": -0.1727
-    },
-    {
-     "bench": -0.0819,
-     "date": "2022-06-06",
-     "ret": -0.1335
-    },
-    {
-     "bench": -0.1344,
-     "date": "2022-07-06",
-     "ret": -0.1805
-    },
-    {
-     "bench": -0.0662,
-     "date": "2022-08-05",
-     "ret": -0.1199
-    },
-    {
-     "bench": -0.1175,
-     "date": "2022-09-04",
-     "ret": -0.2164
-    },
-    {
-     "bench": -0.123,
-     "date": "2022-10-04",
-     "ret": -0.2132
-    },
-    {
-     "bench": -0.1391,
-     "date": "2022-11-03",
-     "ret": -0.2805
-    },
-    {
-     "bench": -0.0728,
-     "date": "2022-12-03",
-     "ret": -0.1938
-    },
-    {
-     "bench": -0.1123,
-     "date": "2023-01-02",
-     "ret": -0.2388
-    },
-    {
-     "bench": -0.0424,
-     "date": "2023-02-01",
-     "ret": -0.1308
-    },
-    {
-     "bench": -0.0578,
-     "date": "2023-03-03",
-     "ret": -0.1391
-    },
-    {
-     "bench": -0.0384,
-     "date": "2023-04-02",
-     "ret": -0.0857
-    },
-    {
-     "bench": -0.0387,
-     "date": "2023-05-02",
-     "ret": -0.0812
-    },
-    {
-     "bench": -0.013,
-     "date": "2023-06-01",
-     "ret": -0.0047
-    },
-    {
-     "bench": 0.0423,
-     "date": "2023-07-01",
-     "ret": 0.0742
-    },
-    {
-     "bench": 0.0752,
-     "date": "2023-07-31",
-     "ret": 0.1258
-    },
-    {
-     "bench": 0.0593,
-     "date": "2023-08-30",
-     "ret": 0.1157
-    },
-    {
-     "bench": 0.0075,
-     "date": "2023-09-29",
-     "ret": 0.0653
-    },
-    {
-     "bench": -0.0205,
-     "date": "2023-10-29",
-     "ret": 0.0758
-    },
-    {
-     "bench": 0.0722,
-     "date": "2023-11-28",
-     "ret": 0.235
-    },
-    {
-     "bench": 0.1281,
-     "date": "2023-12-28",
-     "ret": 0.3344
-    },
-    {
-     "bench": 0.1342,
-     "date": "2024-01-27",
-     "ret": 0.2986
-    },
-    {
-     "bench": 0.1428,
-     "date": "2024-02-26",
-     "ret": 0.3425
-    },
-    {
-     "bench": 0.1538,
-     "date": "2024-03-27",
-     "ret": 0.3922
-    },
-    {
-     "bench": 0.145,
-     "date": "2024-04-26",
-     "ret": 0.3701
-    },
-    {
-     "bench": 0.1308,
-     "date": "2024-05-26",
-     "ret": 0.2783
-    },
-    {
-     "bench": 0.1443,
-     "date": "2024-06-25",
-     "ret": 0.2986
-    },
-    {
-     "bench": 0.1391,
-     "date": "2024-07-25",
-     "ret": 0.251
-    },
-    {
-     "bench": 0.1571,
-     "date": "2024-08-24",
-     "ret": 0.2919
-    },
-    {
-     "bench": 0.1657,
-     "date": "2024-09-23",
-     "ret": 0.2867
-    },
-    {
-     "bench": 0.1724,
-     "date": "2024-10-23",
-     "ret": 0.2821
-    },
-    {
-     "bench": 0.1866,
-     "date": "2024-11-22",
-     "ret": 0.3544
-    },
-    {
-     "bench": 0.1876,
-     "date": "2024-12-22",
-     "ret": 0.2962
-    },
-    {
-     "bench": 0.1943,
-     "date": "2025-01-21",
-     "ret": 0.3025
-    },
-    {
-     "bench": 0.2003,
-     "date": "2025-02-20",
-     "ret": 0.2935
-    },
-    {
-     "bench": 0.1722,
-     "date": "2025-03-22",
-     "ret": 0.2789
-    },
-    {
-     "bench": 0.1232,
-     "date": "2025-04-21",
-     "ret": 0.177
-    },
-    {
-     "bench": 0.1794,
-     "date": "2025-05-21",
-     "ret": 0.2911
-    },
-    {
-     "bench": 0.1894,
-     "date": "2025-06-20",
-     "ret": 0.3423
-    },
-    {
-     "bench": 0.2177,
-     "date": "2025-07-20",
-     "ret": 0.3617
-    },
-    {
-     "bench": 0.2267,
-     "date": "2025-08-19",
-     "ret": 0.3505
-    },
-    {
-     "bench": 0.2451,
-     "date": "2025-09-18",
-     "ret": 0.3527
-    },
-    {
-     "bench": 0.254,
-     "date": "2025-10-18",
-     "ret": 0.3384
-    },
-    {
-     "bench": 0.2494,
-     "date": "2025-11-17",
-     "ret": 0.3713
-    },
-    {
-     "bench": 0.2541,
-     "date": "2025-12-17",
-     "ret": 0.3901
-    },
-    {
-     "bench": 0.2725,
-     "date": "2026-01-16",
-     "ret": 0.4761
-    },
-    {
-     "bench": 0.2652,
-     "date": "2026-02-15",
-     "ret": 0.486
-    },
-    {
-     "bench": 0.2553,
-     "date": "2026-03-17",
-     "ret": 0.4499
-    },
-    {
-     "bench": 0.2823,
-     "date": "2026-04-16",
-     "ret": 0.5013
-    },
-    {
-     "bench": 0.3129,
-     "date": "2026-05-16",
-     "ret": 0.492
-    },
-    {
-     "bench": 0.3262,
-     "date": "2026-06-15",
-     "ret": 0.4887
-    },
-    {
-     "bench": 0.3278,
-     "date": "2026-07-15",
-     "ret": 0.4623
-    },
-    {
-     "bench": 0.3444,
-     "date": "2026-08-14",
-     "ret": 0.5011
-    },
-    {
-     "bench": 0.3317,
-     "date": "2026-09-13",
-     "ret": 0.395
-    },
-    {
-     "bench": 0.3474,
-     "date": "2026-10-13",
-     "ret": 0.4686
-    },
-    {
-     "bench": 0.3301,
-     "date": "2026-11-12",
-     "ret": 0.5094
-    },
-    {
-     "bench": 0.3101,
-     "date": "2026-12-01",
-     "ret": 0.5471
-    }
-   ],
-   "curve_delayed": [
-    {
-     "bench": -0.0447,
-     "date": "2022-03-08",
-     "ret": -0.0524
-    },
-    {
-     "bench": 0.0332,
-     "date": "2022-04-07",
-     "ret": 0.0234
-    },
-    {
-     "bench": -0.0833,
-     "date": "2022-05-07",
-     "ret": -0.1557
-    },
-    {
-     "bench": -0.052,
-     "date": "2022-06-06",
-     "ret": -0.1158
-    },
-    {
-     "bench": -0.1139,
-     "date": "2022-07-06",
-     "ret": -0.1724
-    },
-    {
-     "bench": -0.0404,
-     "date": "2022-08-05",
-     "ret": -0.1076
-    },
-    {
-     "bench": -0.0931,
-     "date": "2022-09-04",
-     "ret": -0.2053
-    },
-    {
-     "bench": -0.1192,
-     "date": "2022-10-04",
-     "ret": -0.2401
-    },
-    {
-     "bench": -0.1169,
-     "date": "2022-11-03",
-     "ret": -0.2716
-    },
-    {
-     "bench": -0.0489,
-     "date": "2022-12-03",
-     "ret": -0.1835
-    },
-    {
-     "bench": -0.0894,
-     "date": "2023-01-02",
-     "ret": -0.2292
-    },
-    {
-     "bench": -0.0178,
-     "date": "2023-02-01",
-     "ret": -0.1206
-    },
-    {
-     "bench": -0.0336,
-     "date": "2023-03-03",
-     "ret": -0.1293
-    },
-    {
-     "bench": -0.0136,
-     "date": "2023-04-02",
-     "ret": -0.0741
-    },
-    {
-     "bench": -0.0139,
-     "date": "2023-05-02",
-     "ret": -0.0692
-    },
-    {
-     "bench": 0.0124,
-     "date": "2023-06-01",
-     "ret": 0.0089
-    },
-    {
-     "bench": 0.0691,
-     "date": "2023-07-01",
-     "ret": 0.0876
-    },
-    {
-     "bench": 0.1029,
-     "date": "2023-07-31",
-     "ret": 0.1393
-    },
-    {
-     "bench": 0.0865,
-     "date": "2023-08-30",
-     "ret": 0.1291
-    },
-    {
-     "bench": 0.0335,
-     "date": "2023-09-29",
-     "ret": 0.0783
-    },
-    {
-     "bench": 0.0047,
-     "date": "2023-10-29",
-     "ret": 0.0896
-    },
-    {
-     "bench": 0.0998,
-     "date": "2023-11-28",
-     "ret": 0.2507
-    },
-    {
-     "bench": 0.1571,
-     "date": "2023-12-28",
-     "ret": 0.3497
-    },
-    {
-     "bench": 0.1925,
-     "date": "2024-01-27",
-     "ret": 0.344
-    },
-    {
-     "bench": 0.2039,
-     "date": "2024-02-26",
-     "ret": 0.3785
-    },
-    {
-     "bench": 0.2156,
-     "date": "2024-03-27",
-     "ret": 0.429
-    },
-    {
-     "bench": 0.2063,
-     "date": "2024-04-26",
-     "ret": 0.4127
-    },
-    {
-     "bench": 0.2197,
-     "date": "2024-05-26",
-     "ret": 0.3836
-    },
-    {
-     "bench": 0.1916,
-     "date": "2024-06-25",
-     "ret": 0.3497
-    },
-    {
-     "bench": 0.1882,
-     "date": "2024-07-25",
-     "ret": 0.3261
-    },
-    {
-     "bench": 0.1998,
-     "date": "2024-08-24",
-     "ret": 0.3159
-    },
-    {
-     "bench": 0.2054,
-     "date": "2024-09-23",
-     "ret": 0.3063
-    },
-    {
-     "bench": 0.2097,
-     "date": "2024-10-23",
-     "ret": 0.2952
-    },
-    {
-     "bench": 0.2188,
-     "date": "2024-11-22",
-     "ret": 0.3341
-    },
-    {
-     "bench": 0.2194,
-     "date": "2024-12-22",
-     "ret": 0.3362
-    },
-    {
-     "bench": 0.2238,
-     "date": "2025-01-21",
-     "ret": 0.3565
-    },
-    {
-     "bench": 0.2276,
-     "date": "2025-02-20",
-     "ret": 0.3811
-    },
-    {
-     "bench": 0.2096,
-     "date": "2025-03-22",
-     "ret": 0.3502
-    },
-    {
-     "bench": 0.178,
-     "date": "2025-04-21",
-     "ret": 0.2928
-    },
-    {
-     "bench": 0.2142,
-     "date": "2025-05-21",
-     "ret": 0.4322
-    },
-    {
-     "bench": 0.2211,
-     "date": "2025-06-20",
-     "ret": 0.4881
-    },
-    {
-     "bench": 0.2383,
-     "date": "2025-07-20",
-     "ret": 0.4997
-    },
-    {
-     "bench": 0.2442,
-     "date": "2025-08-19",
-     "ret": 0.512
-    },
-    {
-     "bench": 0.2561,
-     "date": "2025-09-18",
-     "ret": 0.5195
-    },
-    {
-     "bench": 0.2618,
-     "date": "2025-10-18",
-     "ret": 0.5074
-    },
-    {
-     "bench": 0.2588,
-     "date": "2025-11-17",
-     "ret": 0.5534
-    },
-    {
-     "bench": 0.2619,
-     "date": "2025-12-17",
-     "ret": 0.5652
-    },
-    {
-     "bench": 0.2737,
-     "date": "2026-01-16",
-     "ret": 0.6447
-    },
-    {
-     "bench": 0.269,
-     "date": "2026-02-15",
-     "ret": 0.6625
-    },
-    {
-     "bench": 0.2626,
-     "date": "2026-03-17",
-     "ret": 0.6274
-    },
-    {
-     "bench": 0.28,
-     "date": "2026-04-16",
-     "ret": 0.6718
-    },
-    {
-     "bench": 0.2998,
-     "date": "2026-05-16",
-     "ret": 0.6437
-    },
-    {
-     "bench": 0.3084,
-     "date": "2026-06-15",
-     "ret": 0.6295
-    },
-    {
-     "bench": 0.3094,
-     "date": "2026-07-15",
-     "ret": 0.6236
-    },
-    {
-     "bench": 0.3209,
-     "date": "2026-08-14",
-     "ret": 0.666
-    },
-    {
-     "bench": 0.3116,
-     "date": "2026-09-13",
-     "ret": 0.554
-    },
-    {
-     "bench": 0.3217,
-     "date": "2026-10-13",
-     "ret": 0.6118
-    },
-    {
-     "bench": 0.3106,
-     "date": "2026-11-12",
-     "ret": 0.6519
-    },
-    {
-     "bench": 0.2976,
-     "date": "2026-12-01",
-     "ret": 0.6878
-    }
-   ],
    "district": "CT",
    "global": {
     "bench": 0.3101,
@@ -40959,7 +42411,7 @@
    "checks": {
     "active": false,
     "beats_index": true,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -41348,7 +42800,7 @@
    "checks": {
     "active": false,
     "beats_index": true,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -41822,7 +43274,7 @@
    "checks": {
     "active": false,
     "beats_index": true,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -41964,7 +43416,7 @@
    "checks": {
     "active": false,
     "beats_index": true,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -42081,7 +43533,7 @@
    "checks": {
     "active": false,
     "beats_index": true,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -42252,7 +43704,7 @@
    "checks": {
     "active": false,
     "beats_index": true,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -42751,7 +44203,7 @@
    "checks": {
     "active": false,
     "beats_index": true,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": true
    },
@@ -43213,7 +44665,7 @@
    "checks": {
     "active": false,
     "beats_index": true,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": true
    },
@@ -43692,7 +45144,7 @@
    "checks": {
     "active": false,
     "beats_index": true,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": true
    },
@@ -44646,7 +46098,7 @@
    "checks": {
     "active": false,
     "beats_index": true,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -44745,7 +46197,7 @@
    "checks": {
     "active": false,
     "beats_index": true,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": true
    },
@@ -45203,7 +46655,7 @@
    "checks": {
     "active": false,
     "beats_index": true,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": true
    },
@@ -46141,7 +47593,7 @@
    "checks": {
     "active": false,
     "beats_index": true,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -46578,461 +48030,11 @@
    }
   },
   {
-   "chamber": "senate",
-   "checks": {
-    "active": true,
-    "beats_index": true,
-    "copyable": true,
-    "history": true,
-    "portfolio": false
-   },
-   "committees": [
-    {
-     "code": "JSLC",
-     "name": "Joint Committee of Congress on the Library"
-    },
-    {
-     "code": "JSPR",
-     "name": "Joint Committee on Printing"
-    },
-    {
-     "code": "SSAF",
-     "name": "Senate Committee on Agriculture, Nutrition, and Forestry"
-    },
-    {
-     "code": "SSAP",
-     "name": "Senate Committee on Appropriations"
-    },
-    {
-     "code": "SSRA",
-     "name": "Senate Committee on Rules and Administration"
-    }
-   ],
-   "coverage_start": "2017-09-07",
-   "district": "KY",
-   "global": {
-    "bench": 0.4853,
-    "excess": 0.0994,
-    "excess_delayed": 0.1302,
-    "invested": 305032,
-    "ret": 0.5847,
-    "ret_delayed": 0.6333,
-    "trades": 32
-   },
-   "last_disclosure": "2026-09-21",
-   "name": "Mitch McConnell",
-   "overlap_pct_12m": 0.0,
-   "party": "R",
-   "portfolio_usd": 608127,
-   "recent_trades": [
-    {
-     "amountLabel": "$15,001 - $50,000",
-     "assetDescription": "Wells Fargo & Co",
-     "assetType": "Stock",
-     "disclosureDate": "2026-09-21",
-     "overlap": false,
-     "owner": "Spouse",
-     "sectors": [
-      "finance"
-     ],
-     "sourceLink": "https://efdsearch.senate.gov/search/view/ptr/028aef33-dc0d-44a1-992f-aa35ee42685b/",
-     "ticker": "WFC",
-     "transactionDate": "2026-09-01",
-     "type": "Purchase"
-    },
-    {
-     "amountLabel": "$15,001 - $50,000",
-     "assetDescription": "Wells Fargo & Company Common Stock",
-     "assetType": "Stock",
-     "disclosureDate": "2026-09-20",
-     "overlap": false,
-     "owner": "Spouse",
-     "sectors": [
-      "finance"
-     ],
-     "sourceLink": "https://efdsearch.senate.gov/search/view/ptr/028aef33-dc0d-44a1-992f-aa35ee42685b/",
-     "ticker": "WFC-PY",
-     "transactionDate": "2026-09-01",
-     "type": "Purchase"
-    },
-    {
-     "amountLabel": "$1,001 - $15,000",
-     "assetDescription": "Wells Fargo & Co",
-     "assetType": "Stock",
-     "disclosureDate": "2026-06-30",
-     "overlap": false,
-     "owner": "Spouse",
-     "sectors": [
-      "finance"
-     ],
-     "sourceLink": "https://efdsearch.senate.gov/search/view/ptr/36b2e868-6789-43e3-91eb-ebe85aad5699/",
-     "ticker": "WFC",
-     "transactionDate": "2026-06-01",
-     "type": "Purchase"
-    },
-    {
-     "amountLabel": "$1,001 - $15,000",
-     "assetDescription": "Wells Fargo & Co",
-     "assetType": "Stock",
-     "disclosureDate": "2026-06-30",
-     "overlap": false,
-     "owner": "Spouse",
-     "sectors": [
-      "finance"
-     ],
-     "sourceLink": "https://efdsearch.senate.gov/search/view/ptr/36b2e868-6789-43e3-91eb-ebe85aad5699/",
-     "ticker": "WFC",
-     "transactionDate": "2026-06-01",
-     "type": "Purchase"
-    },
-    {
-     "amountLabel": "$1,001 - $15,000",
-     "assetDescription": "Wells Fargo & Co",
-     "assetType": "Stock",
-     "disclosureDate": "2026-03-19",
-     "overlap": false,
-     "owner": "Spouse",
-     "sectors": [
-      "finance"
-     ],
-     "sourceLink": "https://efdsearch.senate.gov/search/view/ptr/8ee57a8c-076d-4e8b-bf04-061edaf0724e/",
-     "ticker": "WFC",
-     "transactionDate": "2026-03-01",
-     "type": "Purchase"
-    },
-    {
-     "amountLabel": "$1,001 - $15,000",
-     "assetDescription": "LUMINAR TECHNOLOGIES INC",
-     "assetType": "Stock",
-     "disclosureDate": "2026-01-13",
-     "overlap": false,
-     "owner": "Spouse",
-     "sectors": [],
-     "sourceLink": "https://efdsearch.senate.gov/search/view/ptr/a71d2e2b-337a-4d0f-bf2f-a4c9a0c1f6dc/",
-     "ticker": "LAZR",
-     "transactionDate": "2025-12-24",
-     "type": "Sale"
-    },
-    {
-     "amountLabel": "$1,001 - $15,000",
-     "assetDescription": "Luminar Technologies Inc",
-     "assetType": "Stock",
-     "disclosureDate": "2026-01-12",
-     "overlap": false,
-     "owner": "Spouse",
-     "sectors": [],
-     "sourceLink": "https://efdsearch.senate.gov/search/view/ptr/a71d2e2b-337a-4d0f-bf2f-a4c9a0c1f6dc/",
-     "ticker": "LAZR",
-     "transactionDate": "2025-12-24",
-     "type": "Other"
-    },
-    {
-     "amountLabel": "$1,001 - $15,000",
-     "assetDescription": "Luminar Technologies Inc",
-     "assetType": "Stock",
-     "disclosureDate": "2026-01-12",
-     "overlap": false,
-     "owner": "Spouse",
-     "sectors": [],
-     "sourceLink": "https://efdsearch.senate.gov/search/view/ptr/a71d2e2b-337a-4d0f-bf2f-a4c9a0c1f6dc/",
-     "ticker": "LAZR",
-     "transactionDate": "2025-12-24",
-     "type": "Other"
-    },
-    {
-     "amountLabel": "$1,001 - $15,000",
-     "assetDescription": "Wells Fargo & Co",
-     "assetType": "Stock",
-     "disclosureDate": "2025-12-19",
-     "overlap": false,
-     "owner": "Spouse",
-     "sectors": [
-      "finance"
-     ],
-     "sourceLink": "https://efdsearch.senate.gov/search/view/ptr/30986bcb-c94b-406a-8c4c-2927590e1d22/",
-     "ticker": "WFC",
-     "transactionDate": "2025-12-01",
-     "type": "Purchase"
-    },
-    {
-     "amountLabel": "$1,001 - $15,000",
-     "assetDescription": "Wells Fargo & Company",
-     "assetType": "Stock",
-     "disclosureDate": "2025-12-18",
-     "overlap": false,
-     "owner": "Spouse",
-     "sectors": [
-      "finance"
-     ],
-     "sourceLink": "https://efdsearch.senate.gov/search/view/ptr/30986bcb-c94b-406a-8c4c-2927590e1d22/",
-     "ticker": "WFC",
-     "transactionDate": "2025-12-01",
-     "type": "Purchase"
-    },
-    {
-     "amountLabel": "$1,001 - $15,000",
-     "assetDescription": "Wells Fargo & Company",
-     "assetType": "Stock",
-     "disclosureDate": "2025-09-11",
-     "overlap": false,
-     "owner": "Spouse",
-     "sectors": [
-      "finance"
-     ],
-     "sourceLink": "https://efdsearch.senate.gov/search/view/ptr/bf5feb82-a589-4318-a3ba-5905269d580a/",
-     "ticker": "WFC",
-     "transactionDate": "2025-09-01",
-     "type": "Purchase"
-    },
-    {
-     "amountLabel": "$15,001 - $50,000",
-     "assetDescription": "LUMINAR TECHNOLOGIES INC",
-     "assetType": "Stock",
-     "disclosureDate": "2025-07-07",
-     "overlap": false,
-     "owner": "Spouse",
-     "sectors": [],
-     "sourceLink": "https://efdsearch.senate.gov/search/view/ptr/321917b2-65f8-4370-9dc8-bf462aab5a9b/",
-     "ticker": "LAZR",
-     "transactionDate": "2025-06-26",
-     "type": "Sale"
-    },
-    {
-     "amountLabel": "$15,001 - $50,000",
-     "assetDescription": "Luminar Technologies Inc",
-     "assetType": "Stock",
-     "disclosureDate": "2025-07-06",
-     "overlap": false,
-     "owner": "Spouse",
-     "sectors": [],
-     "sourceLink": "https://efdsearch.senate.gov/search/view/ptr/321917b2-65f8-4370-9dc8-bf462aab5a9b/",
-     "ticker": "LAZR",
-     "transactionDate": "2025-06-26",
-     "type": "Other"
-    },
-    {
-     "amountLabel": "$1,001 - $15,000",
-     "assetDescription": "Wells Fargo & Co",
-     "assetType": "Stock",
-     "disclosureDate": "2025-06-19",
-     "overlap": false,
-     "owner": "Spouse",
-     "sectors": [
-      "finance"
-     ],
-     "sourceLink": "https://efdsearch.senate.gov/search/view/ptr/d1af8002-3bf0-4188-aca4-87007c729893/",
-     "ticker": "WFC",
-     "transactionDate": "2025-06-01",
-     "type": "Purchase"
-    },
-    {
-     "amountLabel": "$1,001 - $15,000",
-     "assetDescription": "Wells Fargo & Company",
-     "assetType": "Stock",
-     "disclosureDate": "2025-06-18",
-     "overlap": false,
-     "owner": "Spouse",
-     "sectors": [
-      "finance"
-     ],
-     "sourceLink": "https://efdsearch.senate.gov/search/view/ptr/d1af8002-3bf0-4188-aca4-87007c729893/",
-     "ticker": "WFC",
-     "transactionDate": "2025-06-01",
-     "type": "Purchase"
-    },
-    {
-     "amountLabel": "$1,001 - $15,000",
-     "assetDescription": "Wells Fargo & Co",
-     "assetType": "Stock",
-     "disclosureDate": "2025-03-12",
-     "overlap": false,
-     "owner": "Spouse",
-     "sectors": [
-      "finance"
-     ],
-     "sourceLink": "https://efdsearch.senate.gov/search/view/ptr/07155f69-e46a-49db-8341-66a2fab74c3c/",
-     "ticker": "WFC",
-     "transactionDate": "2025-03-03",
-     "type": "Purchase"
-    },
-    {
-     "amountLabel": "$1,001 - $15,000",
-     "assetDescription": "Wells Fargo & Company",
-     "assetType": "Stock",
-     "disclosureDate": "2025-03-11",
-     "overlap": false,
-     "owner": "Spouse",
-     "sectors": [
-      "finance"
-     ],
-     "sourceLink": "https://efdsearch.senate.gov/search/view/ptr/07155f69-e46a-49db-8341-66a2fab74c3c/",
-     "ticker": "WFC",
-     "transactionDate": "2025-03-03",
-     "type": "Purchase"
-    },
-    {
-     "amountLabel": "$1,001 - $15,000",
-     "assetDescription": "Wells Fargo & Company",
-     "assetType": "Stock",
-     "disclosureDate": "2025-01-03",
-     "overlap": false,
-     "owner": "Spouse",
-     "sectors": [
-      "finance"
-     ],
-     "sourceLink": "https://efdsearch.senate.gov/search/view/ptr/de5dbd67-5370-432c-a943-a267f16ef49d/",
-     "ticker": "WFC",
-     "transactionDate": "2024-12-02",
-     "type": "Purchase"
-    },
-    {
-     "amountLabel": "$1,001 - $15,000",
-     "assetDescription": "Wells Fargo & Company",
-     "assetType": "Stock",
-     "disclosureDate": "2024-09-15",
-     "overlap": false,
-     "owner": "Spouse",
-     "sectors": [
-      "finance"
-     ],
-     "sourceLink": "https://efdsearch.senate.gov/search/view/ptr/53191e77-cbc8-4155-ad7f-3a720b83da89/",
-     "ticker": "WFC",
-     "transactionDate": "2024-09-01",
-     "type": "Purchase"
-    },
-    {
-     "amountLabel": "$1,001 - $15,000",
-     "assetDescription": "Wells Fargo & Company",
-     "assetType": "Stock",
-     "disclosureDate": "2024-06-12",
-     "overlap": false,
-     "owner": "Spouse",
-     "sectors": [
-      "finance"
-     ],
-     "sourceLink": "https://efdsearch.senate.gov/search/view/ptr/33379f87-4267-4484-baa7-1f48a4375f65/",
-     "ticker": "WFC",
-     "transactionDate": "2024-06-04",
-     "type": "Purchase"
-    },
-    {
-     "amountLabel": "$1,001 - $15,000",
-     "assetDescription": "Wells Fargo & Company",
-     "assetType": "Stock",
-     "disclosureDate": "2024-03-18",
-     "overlap": false,
-     "owner": "Spouse",
-     "sectors": [
-      "finance"
-     ],
-     "sourceLink": "https://efdsearch.senate.gov/search/view/ptr/4ab7f389-ca00-4a1e-b9e7-6eb91b8c3ebe/",
-     "ticker": "WFC",
-     "transactionDate": "2024-03-05",
-     "type": "Purchase"
-    },
-    {
-     "amountLabel": "$1,001 - $15,000",
-     "assetDescription": "Wells Fargo & Company Common Stock",
-     "assetType": "Stock",
-     "disclosureDate": "2023-12-17",
-     "overlap": false,
-     "owner": "Spouse",
-     "sectors": [
-      "finance"
-     ],
-     "sourceLink": "https://efdsearch.senate.gov/search/view/ptr/87e49767-79f9-4e2f-8ad1-30585d4bd673/",
-     "ticker": "WFC",
-     "transactionDate": "2023-12-05",
-     "type": "Purchase"
-    },
-    {
-     "amountLabel": "$1,001 - $15,000",
-     "assetDescription": "Wells Fargo & Company Common Stock",
-     "assetType": "Stock",
-     "disclosureDate": "2023-09-14",
-     "overlap": false,
-     "owner": "Spouse",
-     "sectors": [
-      "finance"
-     ],
-     "sourceLink": "https://efdsearch.senate.gov/search/view/ptr/14405c0d-7a4a-4c50-a5dd-375441a0f996/",
-     "ticker": "WFC",
-     "transactionDate": "2023-09-01",
-     "type": "Purchase"
-    },
-    {
-     "amountLabel": "$1,001 - $15,000",
-     "assetDescription": "Wells Fargo & Company Common Stock",
-     "assetType": "Stock",
-     "disclosureDate": "2023-06-13",
-     "overlap": false,
-     "owner": "Spouse",
-     "sectors": [
-      "finance"
-     ],
-     "sourceLink": "https://efdsearch.senate.gov/search/view/ptr/6d943dc9-5d3f-467a-8a6b-133eb6440190/",
-     "ticker": "WFC",
-     "transactionDate": "2023-06-05",
-     "type": "Purchase"
-    },
-    {
-     "amountLabel": "$1,001 - $15,000",
-     "assetDescription": "Wells Fargo & Company Common Stock",
-     "assetType": "Stock",
-     "disclosureDate": "2023-03-27",
-     "overlap": false,
-     "owner": "Spouse",
-     "sectors": [
-      "finance"
-     ],
-     "sourceLink": "https://efdsearch.senate.gov/search/view/ptr/4333a18b-8e9d-41e9-98e1-d73006ccfe04/",
-     "ticker": "WFC",
-     "transactionDate": "2023-03-03",
-     "type": "Purchase"
-    }
-   ],
-   "selected": false,
-   "skipped_trades": 4,
-   "slug": "mitch-mcconnell",
-   "top_positions": [
-    {
-     "ticker": "WFC",
-     "value": 566070
-    },
-    {
-     "ticker": "WFC-PY",
-     "value": 30166
-    },
-    {
-     "ticker": "KR",
-     "value": 11891
-    }
-   ],
-   "tracefour_url": "https://tracefour.com/congress/mitch-mcconnell",
-   "truncated": false,
-   "watched_sectors": [
-    "agriculture_food",
-    "defense",
-    "health",
-    "transport"
-   ],
-   "year": {
-    "bench": -0.007,
-    "excess": -0.0271,
-    "excess_delayed": -0.0206,
-    "gap": 0.0013,
-    "median_lag_days": 20,
-    "ret": -0.0341,
-    "ret_delayed": -0.0327,
-    "trades": 7
-   }
-  },
-  {
    "chamber": "house",
    "checks": {
     "active": false,
     "beats_index": true,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": true
    },
@@ -47497,7 +48499,7 @@
    "checks": {
     "active": false,
     "beats_index": true,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": true
    },
@@ -47962,7 +48964,7 @@
    "checks": {
     "active": false,
     "beats_index": true,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -48450,7 +49452,7 @@
    "checks": {
     "active": false,
     "beats_index": true,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": true
    },
@@ -49364,9 +50366,9 @@
    "checks": {
     "active": false,
     "beats_index": true,
-    "copyable": false,
+    "copyable": null,
     "history": true,
-    "portfolio": false
+    "portfolio": true
    },
    "committees": [
     {
@@ -50294,7 +51296,7 @@
    "checks": {
     "active": false,
     "beats_index": true,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": true
    },
@@ -51229,481 +52231,9 @@
   {
    "chamber": "house",
    "checks": {
-    "active": true,
-    "beats_index": true,
-    "copyable": true,
-    "history": true,
-    "portfolio": false
-   },
-   "committees": [
-    {
-     "code": "HSFA",
-     "name": "House Committee on Foreign Affairs"
-    },
-    {
-     "code": "HSIF",
-     "name": "House Committee on Energy and Commerce"
-    }
-   ],
-   "coverage_start": "2023-01-10",
-   "district": "NJ07",
-   "global": {
-    "bench": 0.2622,
-    "excess": 0.0363,
-    "excess_delayed": 0.0399,
-    "invested": 777091,
-    "ret": 0.2985,
-    "ret_delayed": 0.2764,
-    "trades": 119
-   },
-   "last_disclosure": "2026-11-19",
-   "name": "Thomas H. Kean, Jr.",
-   "overlap_pct_12m": 0.576,
-   "party": "R",
-   "portfolio_usd": 776166,
-   "recent_trades": [
-    {
-     "amountLabel": "$1,001 - $15,000",
-     "assetDescription": "Johnson & Johnson Common Stock",
-     "assetType": "Stock",
-     "disclosureDate": "2026-11-19",
-     "overlap": true,
-     "owner": "Other",
-     "sectors": [
-      "health"
-     ],
-     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036844.pdf",
-     "ticker": "JNJ",
-     "transactionDate": "2026-10-27",
-     "type": "Other"
-    },
-    {
-     "amountLabel": "$15,001 - $50,000",
-     "assetDescription": "Microsoft Corporation - Common Stock",
-     "assetType": "Stock",
-     "disclosureDate": "2026-11-19",
-     "overlap": true,
-     "owner": "Other",
-     "sectors": [
-      "tech"
-     ],
-     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036844.pdf",
-     "ticker": "MSFT",
-     "transactionDate": "2026-10-27",
-     "type": "Other"
-    },
-    {
-     "amountLabel": "$1,001 - $15,000",
-     "assetDescription": "Stryker Corporation Common Stock",
-     "assetType": "Stock",
-     "disclosureDate": "2026-11-19",
-     "overlap": true,
-     "owner": "Other",
-     "sectors": [
-      "health"
-     ],
-     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036844.pdf",
-     "ticker": "SYK",
-     "transactionDate": "2026-10-27",
-     "type": "Other"
-    },
-    {
-     "amountLabel": "$1,001 - $15,000",
-     "assetDescription": "Warner Bros. Discovery, Inc. - Series A Common Stock",
-     "assetType": "Stock",
-     "disclosureDate": "2026-11-19",
-     "overlap": false,
-     "owner": "Other",
-     "sectors": [],
-     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036844.pdf",
-     "ticker": "WBD",
-     "transactionDate": "2026-10-07",
-     "type": "Other"
-    },
-    {
-     "amountLabel": "$1,001 - $15,000",
-     "assetDescription": "Warner Bros. Discovery, Inc. - Series A Common Stock",
-     "assetType": "Stock",
-     "disclosureDate": "2026-11-19",
-     "overlap": false,
-     "owner": "Spouse",
-     "sectors": [],
-     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036844.pdf",
-     "ticker": "WBD",
-     "transactionDate": "2026-10-07",
-     "type": "Other"
-    },
-    {
-     "amountLabel": "$1,001 - $15,000",
-     "assetDescription": "Johnson & Johnson",
-     "assetType": "Stock",
-     "disclosureDate": "2026-11-02",
-     "overlap": true,
-     "owner": "Other",
-     "sectors": [
-      "health"
-     ],
-     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035591.pdf",
-     "ticker": "JNJ",
-     "transactionDate": "2026-09-30",
-     "type": "Sale"
-    },
-    {
-     "amountLabel": "$1,001 - $15,000",
-     "assetDescription": "Stryker Corp",
-     "assetType": "Stock",
-     "disclosureDate": "2026-11-02",
-     "overlap": true,
-     "owner": "Other",
-     "sectors": [
-      "health"
-     ],
-     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035591.pdf",
-     "ticker": "SYK",
-     "transactionDate": "2026-09-30",
-     "type": "Sale"
-    },
-    {
-     "amountLabel": "$1,001 - $15,000",
-     "assetDescription": "Mondelez International Inc",
-     "assetType": "Stock",
-     "disclosureDate": "2026-11-02",
-     "overlap": false,
-     "owner": "Other",
-     "sectors": [
-      "agriculture_food"
-     ],
-     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035591.pdf",
-     "ticker": "MDLZ",
-     "transactionDate": "2026-09-23",
-     "type": "Sale"
-    },
-    {
-     "amountLabel": "$1,001 - $15,000",
-     "assetDescription": "Abbott Laboratories",
-     "assetType": "Stock",
-     "disclosureDate": "2026-11-02",
-     "overlap": true,
-     "owner": "Other",
-     "sectors": [
-      "health"
-     ],
-     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035591.pdf",
-     "ticker": "ABT",
-     "transactionDate": "2026-09-17",
-     "type": "Sale"
-    },
-    {
-     "amountLabel": "$1,001 - $15,000",
-     "assetDescription": "Texas Instruments Inc",
-     "assetType": "Stock",
-     "disclosureDate": "2026-11-02",
-     "overlap": true,
-     "owner": "Other",
-     "sectors": [
-      "tech"
-     ],
-     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035591.pdf",
-     "ticker": "TXN",
-     "transactionDate": "2026-09-17",
-     "type": "Purchase"
-    },
-    {
-     "amountLabel": "$1,001 - $15,000",
-     "assetDescription": "Johnson & Johnson Common Stock",
-     "assetType": "Stock",
-     "disclosureDate": "2026-10-30",
-     "overlap": true,
-     "owner": "Other",
-     "sectors": [
-      "health"
-     ],
-     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035591.pdf",
-     "ticker": "JNJ",
-     "transactionDate": "2026-09-30",
-     "type": "Other"
-    },
-    {
-     "amountLabel": "$1,001 - $15,000",
-     "assetDescription": "Stryker Corporation Common Stock",
-     "assetType": "Stock",
-     "disclosureDate": "2026-10-30",
-     "overlap": true,
-     "owner": "Other",
-     "sectors": [
-      "health"
-     ],
-     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035591.pdf",
-     "ticker": "SYK",
-     "transactionDate": "2026-09-30",
-     "type": "Other"
-    },
-    {
-     "amountLabel": "$1,001 - $15,000",
-     "assetDescription": "ESAB Corporation Common Stock",
-     "assetType": "Stock",
-     "disclosureDate": "2026-10-30",
-     "overlap": false,
-     "owner": "Other",
-     "sectors": [
-      "industrial"
-     ],
-     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035591.pdf",
-     "ticker": "ESAB",
-     "transactionDate": "2026-09-29",
-     "type": "Purchase"
-    },
-    {
-     "amountLabel": "$1,001 - $15,000",
-     "assetDescription": "Mondelez International, Inc. - Class A Common Stock",
-     "assetType": "Stock",
-     "disclosureDate": "2026-10-30",
-     "overlap": false,
-     "owner": "Other",
-     "sectors": [
-      "agriculture_food"
-     ],
-     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035591.pdf",
-     "ticker": "MDLZ",
-     "transactionDate": "2026-09-23",
-     "type": "Other"
-    },
-    {
-     "amountLabel": "$1,001 - $15,000",
-     "assetDescription": "Abbott Laboratories Common Stock",
-     "assetType": "Stock",
-     "disclosureDate": "2026-10-30",
-     "overlap": true,
-     "owner": "Other",
-     "sectors": [
-      "health"
-     ],
-     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035591.pdf",
-     "ticker": "ABT",
-     "transactionDate": "2026-09-17",
-     "type": "Other"
-    },
-    {
-     "amountLabel": "$1,001 - $15,000",
-     "assetDescription": "Alphabet Inc",
-     "assetType": "Stock",
-     "disclosureDate": "2026-09-14",
-     "overlap": true,
-     "owner": "Other",
-     "sectors": [
-      "tech"
-     ],
-     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035431.pdf",
-     "ticker": "GOOGL",
-     "transactionDate": "2026-08-27",
-     "type": "Sale"
-    },
-    {
-     "amountLabel": "$1,001 - $15,000",
-     "assetDescription": "Johnson & Johnson",
-     "assetType": "Stock",
-     "disclosureDate": "2026-09-14",
-     "overlap": true,
-     "owner": "Other",
-     "sectors": [
-      "health"
-     ],
-     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035431.pdf",
-     "ticker": "JNJ",
-     "transactionDate": "2026-08-27",
-     "type": "Sale"
-    },
-    {
-     "amountLabel": "$15,001 - $50,000",
-     "assetDescription": "Microsoft Corp",
-     "assetType": "Stock",
-     "disclosureDate": "2026-09-14",
-     "overlap": true,
-     "owner": "Other",
-     "sectors": [
-      "tech"
-     ],
-     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035431.pdf",
-     "ticker": "MSFT",
-     "transactionDate": "2026-08-27",
-     "type": "Sale"
-    },
-    {
-     "amountLabel": "$1,001 - $15,000",
-     "assetDescription": "MasTec Inc",
-     "assetType": "Stock",
-     "disclosureDate": "2026-09-14",
-     "overlap": false,
-     "owner": "Other",
-     "sectors": [
-      "real_estate_construction"
-     ],
-     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035431.pdf",
-     "ticker": "MTZ",
-     "transactionDate": "2026-08-21",
-     "type": "Purchase"
-    },
-    {
-     "amountLabel": "$1,001 - $15,000",
-     "assetDescription": "Amcor PLC",
-     "assetType": "Stock",
-     "disclosureDate": "2026-09-14",
-     "overlap": false,
-     "owner": "Other",
-     "sectors": [],
-     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035431.pdf",
-     "ticker": "AMCR",
-     "transactionDate": "2026-08-10",
-     "type": "Sale"
-    },
-    {
-     "amountLabel": "$1,001 - $15,000",
-     "assetDescription": "Linde PLC",
-     "assetType": "Stock",
-     "disclosureDate": "2026-09-14",
-     "overlap": false,
-     "owner": "Other",
-     "sectors": [
-      "materials_mining"
-     ],
-     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035431.pdf",
-     "ticker": "LIN",
-     "transactionDate": "2026-08-10",
-     "type": "Purchase"
-    },
-    {
-     "amountLabel": "$1,001 - $15,000",
-     "assetDescription": "Alphabet Inc",
-     "assetType": "Stock",
-     "disclosureDate": "2026-08-19",
-     "overlap": true,
-     "owner": "Other",
-     "sectors": [
-      "tech"
-     ],
-     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035273.pdf",
-     "ticker": "GOOGL",
-     "transactionDate": "2026-07-22",
-     "type": "Sale"
-    },
-    {
-     "amountLabel": "$1,001 - $15,000",
-     "assetDescription": "Stryker Corp",
-     "assetType": "Stock",
-     "disclosureDate": "2026-08-19",
-     "overlap": true,
-     "owner": "Other",
-     "sectors": [
-      "health"
-     ],
-     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035273.pdf",
-     "ticker": "SYK",
-     "transactionDate": "2026-07-22",
-     "type": "Sale"
-    },
-    {
-     "amountLabel": "$1,001 - $15,000",
-     "assetDescription": "Stryker Corp",
-     "assetType": "Stock",
-     "disclosureDate": "2026-08-19",
-     "overlap": true,
-     "owner": "Other",
-     "sectors": [
-      "health"
-     ],
-     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035273.pdf",
-     "ticker": "SYK",
-     "transactionDate": "2026-07-22",
-     "type": "Sale"
-    },
-    {
-     "amountLabel": "$1,001 - $15,000",
-     "assetDescription": "Alphabet Inc",
-     "assetType": "Stock",
-     "disclosureDate": "2026-08-19",
-     "overlap": true,
-     "owner": "Other",
-     "sectors": [
-      "tech"
-     ],
-     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035273.pdf",
-     "ticker": "GOOGL",
-     "transactionDate": "2026-07-22",
-     "type": "Sale"
-    }
-   ],
-   "selected": false,
-   "skipped_trades": 52,
-   "slug": "thomas-kean",
-   "top_positions": [
-    {
-     "ticker": "ILMN",
-     "value": 101875
-    },
-    {
-     "ticker": "AMZN",
-     "value": 67292
-    },
-    {
-     "ticker": "CP",
-     "value": 52029
-    },
-    {
-     "ticker": "TXN",
-     "value": 44034
-    },
-    {
-     "ticker": "WCC",
-     "value": 42979
-    },
-    {
-     "ticker": "EQT",
-     "value": 38899
-    },
-    {
-     "ticker": "NVT",
-     "value": 37210
-    },
-    {
-     "ticker": "ABT",
-     "value": 31180
-    },
-    {
-     "ticker": "AMCR",
-     "value": 30512
-    },
-    {
-     "ticker": "PLD",
-     "value": 30036
-    }
-   ],
-   "tracefour_url": "https://tracefour.com/congress/thomas-kean",
-   "truncated": false,
-   "watched_sectors": [
-    "defense",
-    "energy",
-    "health",
-    "tech",
-    "telecom_media",
-    "utilities"
-   ],
-   "year": {
-    "bench": 0.0037,
-    "excess": 0.0574,
-    "excess_delayed": 0.0345,
-    "gap": 0.0308,
-    "median_lag_days": 33,
-    "ret": 0.061,
-    "ret_delayed": 0.0303,
-    "trades": 31
-   }
-  },
-  {
-   "chamber": "house",
-   "checks": {
     "active": false,
     "beats_index": true,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -52041,7 +52571,7 @@
    "checks": {
     "active": false,
     "beats_index": true,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -52963,7 +53493,7 @@
    "checks": {
     "active": false,
     "beats_index": true,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -53374,9 +53904,9 @@
    "checks": {
     "active": false,
     "beats_index": true,
-    "copyable": false,
+    "copyable": null,
     "history": true,
-    "portfolio": false
+    "portfolio": true
    },
    "committees": [
     {
@@ -53838,7 +54368,7 @@
    "checks": {
     "active": false,
     "beats_index": true,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -54765,7 +55295,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -55063,18 +55593,18 @@
    "district": "OK",
    "global": {
     "bench": 0.1632,
-    "excess": -0.0093,
-    "excess_delayed": 0.0348,
+    "excess": -0.0088,
+    "excess_delayed": 0.035,
     "invested": 956592,
-    "ret": 0.1539,
-    "ret_delayed": 0.0169,
+    "ret": 0.1544,
+    "ret_delayed": 0.0171,
     "trades": 92
    },
    "last_disclosure": "2026-10-22",
    "name": "Alan Armstrong",
    "overlap_pct_12m": 0.0,
    "party": "R",
-   "portfolio_usd": 1103827,
+   "portfolio_usd": 1104302,
    "recent_trades": [
     {
      "amountLabel": "$250,001 - $500,000",
@@ -55469,12 +55999,12 @@
    "watched_sectors": [],
    "year": {
     "bench": 0.1632,
-    "excess": -0.0093,
-    "excess_delayed": 0.0348,
-    "gap": 0.1371,
+    "excess": -0.0088,
+    "excess_delayed": 0.035,
+    "gap": 0.1374,
     "median_lag_days": 116,
-    "ret": 0.1539,
-    "ret_delayed": 0.0169,
+    "ret": 0.1544,
+    "ret_delayed": 0.0171,
     "trades": 92
    }
   },
@@ -55959,7 +56489,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": true
    },
@@ -56415,9 +56945,9 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
-    "portfolio": false
+    "portfolio": true
    },
    "committees": [],
    "coverage_start": "2017-01-05",
@@ -56866,9 +57396,9 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
-    "portfolio": false
+    "portfolio": true
    },
    "committees": [
     {
@@ -58243,7 +58773,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": true
    },
@@ -58675,7 +59205,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -60255,7 +60785,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": true
    },
@@ -61192,7 +61722,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -61999,9 +62529,9 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
-    "portfolio": false
+    "portfolio": true
    },
    "committees": [
     {
@@ -63393,7 +63923,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -63821,7 +64351,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -64285,7 +64815,7 @@
     "beats_index": false,
     "copyable": true,
     "history": true,
-    "portfolio": false
+    "portfolio": true
    },
    "committees": [
     {
@@ -64761,7 +65291,7 @@
     "beats_index": false,
     "copyable": false,
     "history": true,
-    "portfolio": false
+    "portfolio": true
    },
    "committees": [
     {
@@ -64777,18 +65307,18 @@
    "district": "NJ05",
    "global": {
     "bench": 0.1487,
-    "excess": -0.0763,
-    "excess_delayed": -0.07,
+    "excess": -0.0759,
+    "excess_delayed": -0.0698,
     "invested": 1163137,
-    "ret": 0.0724,
-    "ret_delayed": 0.0476,
+    "ret": 0.0728,
+    "ret_delayed": 0.0479,
     "trades": 186
    },
    "last_disclosure": "2026-11-05",
    "name": "Josh Gottheimer",
    "overlap_pct_12m": 0.464,
    "party": "D",
-   "portfolio_usd": 906214,
+   "portfolio_usd": 906651,
    "recent_trades": [
     {
      "amountLabel": "$1,001 - $15,000",
@@ -65217,12 +65747,12 @@
    ],
    "year": {
     "bench": 0.0354,
-    "excess": -0.0467,
-    "excess_delayed": -0.082,
-    "gap": 0.058,
+    "excess": -0.0458,
+    "excess_delayed": -0.0813,
+    "gap": 0.0582,
     "median_lag_days": 32,
-    "ret": -0.0113,
-    "ret_delayed": -0.0693,
+    "ret": -0.0104,
+    "ret_delayed": -0.0686,
     "trades": 66
    }
   },
@@ -65231,9 +65761,9 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
-    "portfolio": false
+    "portfolio": true
    },
    "committees": [
     {
@@ -65697,7 +66227,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -66614,9 +67144,9 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
-    "portfolio": false
+    "portfolio": true
    },
    "committees": [
     {
@@ -67076,7 +67606,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -67770,7 +68300,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -68404,7 +68934,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": true
    },
@@ -69314,9 +69844,9 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
-    "portfolio": false
+    "portfolio": true
    },
    "committees": [
     {
@@ -71157,9 +71687,9 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
-    "portfolio": false
+    "portfolio": true
    },
    "committees": [
     {
@@ -72692,7 +73222,7 @@
     "beats_index": false,
     "copyable": true,
     "history": true,
-    "portfolio": false
+    "portfolio": true
    },
    "committees": [
     {
@@ -73173,9 +73703,9 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
-    "portfolio": false
+    "portfolio": true
    },
    "committees": [
     {
@@ -73637,7 +74167,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -74041,7 +74571,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -74980,9 +75510,9 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
-    "portfolio": false
+    "portfolio": true
    },
    "committees": [
     {
@@ -75436,9 +75966,9 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
-    "portfolio": false
+    "portfolio": true
    },
    "committees": [
     {
@@ -75909,9 +76439,9 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
-    "portfolio": false
+    "portfolio": true
    },
    "committees": [],
    "coverage_start": "2018-05-17",
@@ -76357,7 +76887,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -78446,7 +78976,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -78533,7 +79063,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": true
    },
@@ -79467,7 +79997,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": true
    },
@@ -80246,7 +80776,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": true
    },
@@ -80698,7 +81228,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -81401,7 +81931,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": true
    },
@@ -81851,7 +82381,7 @@
     "beats_index": false,
     "copyable": true,
     "history": true,
-    "portfolio": false
+    "portfolio": true
    },
    "committees": [],
    "coverage_start": "2021-12-03",
@@ -82312,7 +82842,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -82946,7 +83476,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -83316,7 +83846,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": true
    },
@@ -83788,7 +84318,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": true
    },
@@ -84252,7 +84782,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": true
    },
@@ -85022,7 +85552,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": true
    },
@@ -85483,7 +86013,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -85953,7 +86483,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": true
    },
@@ -86427,7 +86957,7 @@
     "beats_index": false,
     "copyable": false,
     "history": true,
-    "portfolio": false
+    "portfolio": true
    },
    "committees": [
     {
@@ -87340,7 +87870,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -87673,7 +88203,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -88131,7 +88661,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -88498,7 +89028,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -88951,7 +89481,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": true
    },
@@ -89394,7 +89924,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -89480,7 +90010,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -89663,9 +90193,9 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
-    "portfolio": false
+    "portfolio": true
    },
    "committees": [],
    "coverage_start": "2020-09-08",
@@ -90104,9 +90634,9 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
-    "portfolio": false
+    "portfolio": true
    },
    "committees": [
     {
@@ -90532,7 +91062,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -90704,9 +91234,9 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
-    "portfolio": false
+    "portfolio": true
    },
    "committees": [
     {
@@ -91183,7 +91713,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": true
    },
@@ -91627,7 +92157,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": true
    },
@@ -92074,7 +92604,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -92530,7 +93060,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -92964,9 +93494,9 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
-    "portfolio": false
+    "portfolio": true
    },
    "committees": [
     {
@@ -93415,7 +93945,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": true
    },
@@ -93839,7 +94369,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -94212,7 +94742,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -94577,7 +95107,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": true
    },
@@ -95048,7 +95578,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -95171,7 +95701,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -95308,9 +95838,9 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
-    "portfolio": false
+    "portfolio": true
    },
    "committees": [
     {
@@ -96078,7 +96608,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -96212,7 +96742,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -96717,7 +97247,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -97174,7 +97704,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": true
    },
@@ -97631,7 +98161,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": true
    },
@@ -98100,7 +98630,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -98299,9 +98829,9 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
-    "portfolio": false
+    "portfolio": true
    },
    "committees": [
     {
@@ -98767,7 +99297,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -99219,7 +99749,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -99640,7 +100170,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -100055,9 +100585,9 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
-    "portfolio": false
+    "portfolio": true
    },
    "committees": [
     {
@@ -100514,7 +101044,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -100645,7 +101175,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -101105,7 +101635,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -101280,7 +101810,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": true
    },
@@ -101738,7 +102268,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -101926,7 +102456,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -102068,7 +102598,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -102400,7 +102930,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -102472,7 +103002,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": true
    },
@@ -102767,7 +103297,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -102884,7 +103414,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": true
    },
@@ -103361,7 +103891,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -103445,7 +103975,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": true
    },
@@ -103886,7 +104416,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -104155,7 +104685,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -104312,7 +104842,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -104542,7 +105072,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -104941,7 +105471,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": false,
     "portfolio": false
    },
@@ -105089,7 +105619,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -105275,7 +105805,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": false,
     "portfolio": false
    },
@@ -105522,7 +106052,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -105947,7 +106477,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -106024,7 +106554,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -106115,7 +106645,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -106267,7 +106797,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -106413,7 +106943,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -106485,7 +107015,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -106558,7 +107088,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": true
    },
@@ -107019,7 +107549,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -107120,7 +107650,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -107269,7 +107799,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -107489,7 +108019,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -107663,7 +108193,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -107825,7 +108355,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -108256,7 +108786,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -108438,7 +108968,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -108856,7 +109386,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -109298,7 +109828,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -109368,7 +109898,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -109447,7 +109977,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -109584,7 +110114,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -109674,7 +110204,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -109841,7 +110371,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -110033,7 +110563,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": false,
     "portfolio": false
    },
@@ -110138,7 +110668,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -110237,7 +110767,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -110298,7 +110828,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": true
    },
@@ -110742,7 +111272,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -110836,7 +111366,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -110939,7 +111469,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -111041,7 +111571,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -111108,7 +111638,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -111183,7 +111713,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -111607,7 +112137,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -112038,7 +112568,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -112155,7 +112685,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -112243,7 +112773,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -112680,7 +113210,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -112851,7 +113381,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -112952,7 +113482,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -113298,7 +113828,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -113368,7 +113898,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -113620,7 +114150,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -113754,7 +114284,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -113825,7 +114355,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -113899,7 +114429,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -114013,9 +114543,9 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
-    "portfolio": false
+    "portfolio": true
    },
    "committees": [
     {
@@ -114470,7 +115000,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -114569,7 +115099,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -114645,7 +115175,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -114816,7 +115346,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -114892,7 +115422,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -115325,7 +115855,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -115762,7 +116292,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -115834,7 +116364,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -115908,7 +116438,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -115997,7 +116527,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -116073,7 +116603,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -116192,7 +116722,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": false,
     "portfolio": false
    },
@@ -116408,7 +116938,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -116574,7 +117104,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -116719,7 +117249,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": false,
     "portfolio": false
    },
@@ -116970,7 +117500,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -117055,7 +117585,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -117413,7 +117943,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -117508,7 +118038,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -117934,7 +118464,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -118014,7 +118544,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -118087,7 +118617,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -118166,7 +118696,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -118271,7 +118801,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -118346,7 +118876,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -118456,7 +118986,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -118754,7 +119284,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -118815,7 +119345,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": true
    },
@@ -118934,7 +119464,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -119009,7 +119539,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": false,
     "portfolio": false
    },
@@ -119093,7 +119623,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -119181,7 +119711,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -119495,7 +120025,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -119671,7 +120201,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -119798,7 +120328,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -120213,7 +120743,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -120287,7 +120817,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -120385,7 +120915,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -120455,7 +120985,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -120866,7 +121396,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -121131,7 +121661,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -121216,7 +121746,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -121644,9 +122174,9 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
-    "portfolio": false
+    "portfolio": true
    },
    "committees": [
     {
@@ -122094,7 +122624,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -122169,7 +122699,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -122578,7 +123108,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -122667,7 +123197,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -122744,7 +123274,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -122854,7 +123384,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -123303,7 +123833,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
@@ -123407,7 +123937,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": false,
+    "copyable": null,
     "history": true,
     "portfolio": false
    },
