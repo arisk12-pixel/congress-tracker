@@ -7,7 +7,7 @@ start_date: "2020-01-01"
 min_excess_return: 0.0
 
 # Critère 2 : valeur estimée minimale des positions ouvertes, en dollars.
-min_portfolio_usd: 1000000
+min_portfolio_usd: 500000
 
 # Critère 3 : écart maximal entre retour réel et retour délai-ajusté sur 12 mois glissants (0.05 = 5 points).
 max_delay_gap: 0.05

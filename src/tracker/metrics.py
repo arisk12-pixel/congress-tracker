@@ -187,7 +187,8 @@ def evaluate(trades: list[dict], price: PriceFn, crit: Criteria, as_of: date) ->
     checks = {
         "beats_index": g_real.excess is not None and g_real.excess > crit.min_excess_return,
         "portfolio": full.value >= crit.min_portfolio_usd,
-        "copyable": gap is not None and gap <= crit.max_delay_gap,
+        # None = non applicable : aucun achat d'actions sur 12 mois, l'écart ne peut pas être calculé.
+        "copyable": None if gap is None else gap <= crit.max_delay_gap,
         "active": y_real.n_trades >= crit.min_trades_12m,
         "history": first is not None and (as_of - first).days >= crit.min_history_days,
     }
@@ -208,5 +209,5 @@ def evaluate(trades: list[dict], price: PriceFn, crit: Criteria, as_of: date) ->
                                 key=lambda x: -x["value"])[:10],
         "skipped_trades": full.n_skipped,
         "checks": checks,
-        "selected": all(checks.values()),
+        "selected": all(v is True for v in checks.values()),
     }

@@ -112,11 +112,16 @@ function card(m) {
       ${kpi("Portefeuille estimé", usd(m.portfolio_usd), "")}
       ${kpi("Trades en chevauchement", m.overlap_pct_12m == null ? "—" : pct(m.overlap_pct_12m, false), "")}
     </div>
-    <div class="checks">${Object.entries(CHECKS).map(([k, label]) =>
-      `<span class="chip ${m.checks[k] ? "ok" : "ko"}">${m.checks[k] ? "✓" : "✗"} ${label}</span>`).join("")}</div>
+    <div class="checks">${chips(m)}</div>
     ${m.truncated ? `<p class="warn">Historique partiel : données disponibles depuis le ${fmtDate(m.coverage_start)}.</p>` : ""}
   </a>`;
 }
+// true = ✓, false = ✗, null = non applicable (ex. aucun achat sur 12 mois : écart réel/décalé incalculable).
+const chips = (m) => Object.entries(CHECKS).map(([k, label]) => {
+  const v = m.checks[k];
+  if (v == null) return `<span class="chip" title="Pas assez de trades sur 12 mois pour le calculer">– ${label} (n/a)</span>`;
+  return `<span class="chip ${v ? "ok" : "ko"}">${v ? "✓" : "✗"} ${label}</span>`;
+}).join("");
 const kpi = (label, value, c) => `<div class="kpi"><div class="label">${label}</div><div class="value ${c}">${value}</div></div>`;
 
 // ---------- Fiche élu ----------
@@ -128,8 +133,7 @@ function renderMember(m) {
     <h1 class="name" style="font-size:22px;margin:4px 0 0">${esc(m.name)}</h1>
     <p class="meta" style="margin:2px 0 0">${esc(who(m))} · dernière déclaration ${fmtDate(m.last_disclosure)} ·
       <a href="${esc(m.tracefour_url)}" rel="noopener">fiche Tracefour</a></p>
-    <div class="checks">${Object.entries(CHECKS).map(([k, label]) =>
-      `<span class="chip ${m.checks[k] ? "ok" : "ko"}">${m.checks[k] ? "✓" : "✗"} ${label}</span>`).join("")}</div>
+    <div class="checks">${chips(m)}</div>
     ${m.truncated ? `<p class="warn">Historique partiel : l'API ne fournit que les 500 derniers trades. Les retours couvrent la période depuis le ${fmtDate(m.coverage_start)}.</p>` : ""}
 
     <section class="panel">
