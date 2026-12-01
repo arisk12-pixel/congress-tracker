@@ -114,6 +114,7 @@ function card(m) {
     </div>
     <div class="checks">${chips(m)}</div>
     ${m.truncated ? `<p class="warn">Historique partiel : données disponibles depuis le ${fmtDate(m.coverage_start)}.</p>` : ""}
+    ${m.unknown_type_pct > 0.2 ? `<p class="warn">${pct(m.unknown_type_pct, false)} de ses trades ont un type illisible (déclarations scannées ou Sénat) : résultats moins fiables.</p>` : ""}
   </a>`;
 }
 // true = ✓, false = ✗, null = non applicable (ex. aucun achat sur 12 mois : écart réel/décalé incalculable).
@@ -156,7 +157,8 @@ function renderMember(m) {
         </tbody>
       </table>
       <p class="meta" style="margin-top:10px">${g.trades} trades d'actions pris en compte · ${usd(g.invested)} investis (estimation) ·
-        délai médian de publication ${y.median_lag_days ?? "—"} jours · ${m.skipped_trades} trades ignorés (cours introuvable ou vente sans achat connu)</p>
+        délai médian de publication ${y.median_lag_days ?? "—"} jours · ${m.skipped_trades} trades ignorés (cours introuvable ou vente sans achat connu)
+        ${m.unknown_type_pct ? ` · ${pct(m.unknown_type_pct, false)} de trades de type inconnu (achat ou vente illisible), exclus des calculs` : ""}</p>
     </section>
 
     <section class="panel">
@@ -177,7 +179,8 @@ function renderMember(m) {
         const s = sideOf(t);
         return `<li>
           <div class="trade-top">
-            <span><span class="side-${s}">${s === "buy" ? "Achat" : s === "sell" ? "Vente" : esc(t.type)}</span>
+            <span><span class="side-${s}">${s === "buy" ? "Achat" : s === "sell" ? (/partial/i.test(t.type) ? "Vente partielle" : "Vente")
+              : t.type === "Exchange" ? "Échange" : `<span title="Type illisible dans la déclaration : trade ignoré dans les calculs">Type inconnu</span>`}</span>
               <strong>${esc(t.ticker || "—")}</strong> <span class="meta">${esc(t.assetType || "")}</span></span>
             <span>${esc(t.amountLabel || "")}</span>
           </div>

@@ -12,7 +12,7 @@ from tracker import CONFIG, SITE
 
 from . import alerts
 from .metrics import REAL, Criteria, curve, evaluate, is_stock_trade, price_on_or_after, window
-from .sources import committees, prices, sectors, tracefour
+from .sources import committees, house_pdf, prices, sectors, tracefour
 from .sources.http import read_json, write_json
 
 log = logging.getLogger(__name__)
@@ -43,6 +43,14 @@ def run(members: list[str] | None = None, *, offline: bool = False, budget: int 
         tracefour.refresh(members, priority=_previously_selected(), budget=budget)
     slugs = members or tracefour.cached_slugs()
     raw = {s: d for s in slugs if (d := tracefour.load_member(s))}
+
+    # Reclassification des trades « Other » grâce aux PDF officiels de la Chambre (en mémoire seulement).
+    pdf_urls = [t["sourceLink"] for d in raw.values() for t in d["trades"]
+                if t.get("type") == "Other" and "ptr-pdfs" in (t.get("sourceLink") or "")]
+    ptr_cache = house_pdf.update(pdf_urls) if not offline else read_json(house_pdf.CACHE, {})
+    n_fixed = sum(house_pdf.reclassify(d["trades"], ptr_cache) for d in raw.values())
+    log.info("%d trades « Other » reclassés depuis les PDF de la Chambre", n_fixed)
+
     tickers = sorted({t["ticker"].upper() for d in raw.values() for t in d["trades"] if is_stock_trade(t)})
     if not offline:
         prices.update([*tickers, crit.benchmark])
@@ -94,6 +102,9 @@ def run(members: list[str] | None = None, *, offline: bool = False, budget: int 
             "overlap_pct_12m": None if overlap_pct is None else round(overlap_pct, 3),
             # Historique incomplet : les retours ne couvrent que la période depuis coverage_start.
             "truncated": len(trades) >= tracefour.MAX_TRADES or bool(d.get("truncated")),
+            # Part des trades dont le type (achat/vente) reste inconnu : ils sont ignorés dans les calculs.
+            "unknown_type_pct": round(sum(t.get("type") == "Other" for t in trades) / len(trades), 3)
+            if trades else None,
             "coverage_start": min((t[REAL][:10] for t in trades if t.get(REAL)), default=None),
             **metrics,
             "recent_trades": [{k: t.get(k) for k in (

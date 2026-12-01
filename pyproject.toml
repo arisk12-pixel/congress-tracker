@@ -7,6 +7,8 @@ dependencies = [
     "requests>=2.32",
     "pandas>=2.2",
     "pyyaml>=6.0",
+    "pypdf>=5.0",
+    "cryptography>=43",  # déchiffrement des PDF du House Clerk (chiffrés sans mot de passe)
 ]
 
 [project.optional-dependencies]
