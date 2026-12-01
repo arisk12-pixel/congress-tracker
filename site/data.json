@@ -9,11 +9,12 @@
   "benchmark": "SPY",
   "max_delay_gap": 0.05,
   "min_excess_return": 0.0,
+  "min_history_days": 365,
   "min_portfolio_usd": 1000000.0,
   "min_trades_12m": 10,
   "start_date": "2020-01-01"
  },
- "generated_at": "2026-12-01T09:50+00:00",
+ "generated_at": "2026-12-01T10:00+00:00",
  "members": [
   {
    "chamber": "house",
@@ -21,6 +22,7 @@
     "active": true,
     "beats_index": true,
     "copyable": true,
+    "history": true,
     "portfolio": true
    },
    "committees": [],
@@ -1238,504 +1240,10 @@
   {
    "chamber": "house",
    "checks": {
-    "active": true,
-    "beats_index": true,
-    "copyable": true,
-    "portfolio": true
-   },
-   "committees": [
-    {
-     "code": "HSAS",
-     "name": "House Committee on Armed Services"
-    },
-    {
-     "code": "HSGO",
-     "name": "House Committee on Oversight and Government Reform"
-    },
-    {
-     "code": "HSZS",
-     "name": "House Select Committee on the Strategic Competition Between the United States and the Chinese Communist Party"
-    }
-   ],
-   "coverage_start": "2026-09-04",
-   "curve": [
-    {
-     "bench": 0.0,
-     "date": "2026-09-04",
-     "ret": 0.0
-    },
-    {
-     "bench": 0.0093,
-     "date": "2026-10-04",
-     "ret": -0.0086
-    },
-    {
-     "bench": -0.0168,
-     "date": "2026-11-03",
-     "ret": 0.035
-    },
-    {
-     "bench": -0.0393,
-     "date": "2026-12-01",
-     "ret": 0.0352
-    }
-   ],
-   "curve_delayed": [
-    {
-     "bench": -0.025,
-     "date": "2026-11-03",
-     "ret": 0.0572
-    },
-    {
-     "bench": -0.0266,
-     "date": "2026-12-01",
-     "ret": 0.0428
-    }
-   ],
-   "district": "CA17",
-   "global": {
-    "bench": -0.0393,
-    "excess": 0.0745,
-    "excess_delayed": 0.0694,
-    "invested": 2802240,
-    "ret": 0.0352,
-    "ret_delayed": 0.0428,
-    "trades": 291
-   },
-   "last_disclosure": "2026-11-09",
-   "name": "Ro Khanna",
-   "overlap_pct_12m": 0.201,
-   "party": "D",
-   "portfolio_usd": 2392553,
-   "recent_trades": [
-    {
-     "amountLabel": "$1,001 - $15,000",
-     "assetDescription": "Zimmer Biomet Holdings Inc",
-     "assetType": "Stock",
-     "disclosureDate": "2026-11-05",
-     "overlap": false,
-     "owner": "Other",
-     "sectors": [
-      "health"
-     ],
-     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116399.pdf",
-     "ticker": "ZBH",
-     "transactionDate": "2026-10-30",
-     "type": "Sale"
-    },
-    {
-     "amountLabel": "$1,001 - $15,000",
-     "assetDescription": "The Cooper Cos Inc",
-     "assetType": "Stock",
-     "disclosureDate": "2026-11-05",
-     "overlap": false,
-     "owner": "Spouse",
-     "sectors": [
-      "health"
-     ],
-     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116399.pdf",
-     "ticker": "COO",
-     "transactionDate": "2026-10-30",
-     "type": "Purchase"
-    },
-    {
-     "amountLabel": "$1,001 - $15,000",
-     "assetDescription": "Zimmer Biomet Holdings Inc",
-     "assetType": "Stock",
-     "disclosureDate": "2026-11-05",
-     "overlap": false,
-     "owner": "Spouse",
-     "sectors": [
-      "health"
-     ],
-     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116399.pdf",
-     "ticker": "ZBH",
-     "transactionDate": "2026-10-30",
-     "type": "Sale"
-    },
-    {
-     "amountLabel": "$1,001 - $15,000",
-     "assetDescription": "TENABLE HOLDINGS INC",
-     "assetType": "Stock",
-     "disclosureDate": "2026-11-05",
-     "overlap": true,
-     "owner": "Spouse",
-     "sectors": [
-      "tech"
-     ],
-     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116399.pdf",
-     "ticker": "TENB",
-     "transactionDate": "2026-10-29",
-     "type": "Sale"
-    },
-    {
-     "amountLabel": "$1,001 - $15,000",
-     "assetDescription": "Graphic Packaging Holding Co",
-     "assetType": "Stock",
-     "disclosureDate": "2026-11-05",
-     "overlap": false,
-     "owner": "Other",
-     "sectors": [],
-     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116399.pdf",
-     "ticker": "GPK",
-     "transactionDate": "2026-10-28",
-     "type": "Sale"
-    },
-    {
-     "amountLabel": "$1,001 - $15,000",
-     "assetDescription": "Graphic Packaging Holding Co",
-     "assetType": "Stock",
-     "disclosureDate": "2026-11-05",
-     "overlap": false,
-     "owner": "Spouse",
-     "sectors": [],
-     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116399.pdf",
-     "ticker": "GPK",
-     "transactionDate": "2026-10-28",
-     "type": "Sale"
-    },
-    {
-     "amountLabel": "$1,001 - $15,000",
-     "assetDescription": "TENABLE HOLDINGS INC",
-     "assetType": "Stock",
-     "disclosureDate": "2026-11-05",
-     "overlap": true,
-     "owner": "Spouse",
-     "sectors": [
-      "tech"
-     ],
-     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116399.pdf",
-     "ticker": "TENB",
-     "transactionDate": "2026-10-28",
-     "type": "Sale"
-    },
-    {
-     "amountLabel": "$1,001 - $15,000",
-     "assetDescription": "Meta Platforms Inc",
-     "assetType": "Stock",
-     "disclosureDate": "2026-11-05",
-     "overlap": true,
-     "owner": "Other",
-     "sectors": [
-      "tech"
-     ],
-     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116399.pdf",
-     "ticker": "META",
-     "transactionDate": "2026-10-28",
-     "type": "Purchase"
-    },
-    {
-     "amountLabel": "$1,001 - $15,000",
-     "assetDescription": "Alphabet Inc",
-     "assetType": "Stock",
-     "disclosureDate": "2026-11-05",
-     "overlap": true,
-     "owner": "Other",
-     "sectors": [
-      "tech"
-     ],
-     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116399.pdf",
-     "ticker": "GOOGL",
-     "transactionDate": "2026-10-28",
-     "type": "Purchase"
-    },
-    {
-     "amountLabel": "$1,001 - $15,000",
-     "assetDescription": "LUMENTUM HOLDINGSING CMN",
-     "assetType": "Stock",
-     "disclosureDate": "2026-11-05",
-     "overlap": true,
-     "owner": "Other",
-     "sectors": [
-      "tech"
-     ],
-     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116399.pdf",
-     "ticker": "LITE",
-     "transactionDate": "2026-10-28",
-     "type": "Purchase"
-    },
-    {
-     "amountLabel": "$1,001 - $15,000",
-     "assetDescription": "Dell Technologies Inc",
-     "assetType": "Stock",
-     "disclosureDate": "2026-11-05",
-     "overlap": true,
-     "owner": "Other",
-     "sectors": [
-      "tech"
-     ],
-     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116399.pdf",
-     "ticker": "DELL",
-     "transactionDate": "2026-10-28",
-     "type": "Sale"
-    },
-    {
-     "amountLabel": "$1,001 - $15,000",
-     "assetDescription": "Microsoft Corp",
-     "assetType": "Stock",
-     "disclosureDate": "2026-11-05",
-     "overlap": true,
-     "owner": "Other",
-     "sectors": [
-      "tech"
-     ],
-     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116399.pdf",
-     "ticker": "MSFT",
-     "transactionDate": "2026-10-28",
-     "type": "Sale"
-    },
-    {
-     "amountLabel": "$1,001 - $15,000",
-     "assetDescription": "Graphic Packaging Holding Co",
-     "assetType": "Stock",
-     "disclosureDate": "2026-11-05",
-     "overlap": false,
-     "owner": "Other",
-     "sectors": [],
-     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116399.pdf",
-     "ticker": "GPK",
-     "transactionDate": "2026-10-27",
-     "type": "Sale"
-    },
-    {
-     "amountLabel": "$1,001 - $15,000",
-     "assetDescription": "Graphic Packaging Holding Co",
-     "assetType": "Stock",
-     "disclosureDate": "2026-11-05",
-     "overlap": false,
-     "owner": "Spouse",
-     "sectors": [],
-     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116399.pdf",
-     "ticker": "GPK",
-     "transactionDate": "2026-10-27",
-     "type": "Sale"
-    },
-    {
-     "amountLabel": "$1,001 - $15,000",
-     "assetDescription": "TENABLE HOIDINGS INC CMN",
-     "assetType": "Stock",
-     "disclosureDate": "2026-11-05",
-     "overlap": true,
-     "owner": "Spouse",
-     "sectors": [
-      "tech"
-     ],
-     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116399.pdf",
-     "ticker": "TENB",
-     "transactionDate": "2026-10-27",
-     "type": "Sale"
-    },
-    {
-     "amountLabel": "$1,001 - $15,000",
-     "assetDescription": "TENABLE HOLDINGS INC",
-     "assetType": "Stock",
-     "disclosureDate": "2026-11-05",
-     "overlap": true,
-     "owner": "Other",
-     "sectors": [
-      "tech"
-     ],
-     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116399.pdf",
-     "ticker": "TENB",
-     "transactionDate": "2026-10-26",
-     "type": "Sale"
-    },
-    {
-     "amountLabel": "$1,001 - $15,000",
-     "assetDescription": "TENABLE HOLDINGS INC",
-     "assetType": "Stock",
-     "disclosureDate": "2026-11-05",
-     "overlap": true,
-     "owner": "Spouse",
-     "sectors": [
-      "tech"
-     ],
-     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116399.pdf",
-     "ticker": "TENB",
-     "transactionDate": "2026-10-26",
-     "type": "Sale"
-    },
-    {
-     "amountLabel": "$1,001 - $15,000",
-     "assetDescription": "FactSet Research Systems Inc",
-     "assetType": "Stock",
-     "disclosureDate": "2026-11-05",
-     "overlap": true,
-     "owner": "Other",
-     "sectors": [
-      "tech"
-     ],
-     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116399.pdf",
-     "ticker": "FDS",
-     "transactionDate": "2026-10-22",
-     "type": "Sale"
-    },
-    {
-     "amountLabel": "$1,001 - $15,000",
-     "assetDescription": "FactSet Research Systems Inc",
-     "assetType": "Stock",
-     "disclosureDate": "2026-11-05",
-     "overlap": true,
-     "owner": "Spouse",
-     "sectors": [
-      "tech"
-     ],
-     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116399.pdf",
-     "ticker": "FDS",
-     "transactionDate": "2026-10-22",
-     "type": "Sale"
-    },
-    {
-     "amountLabel": "$1,001 - $15,000",
-     "assetDescription": "Graphic Packaging Holding Co",
-     "assetType": "Stock",
-     "disclosureDate": "2026-11-05",
-     "overlap": false,
-     "owner": "Other",
-     "sectors": [],
-     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116399.pdf",
-     "ticker": "GPK",
-     "transactionDate": "2026-10-21",
-     "type": "Sale"
-    },
-    {
-     "amountLabel": "$1,001 - $15,000",
-     "assetDescription": "MAPLEBEAR INC",
-     "assetType": "Stock",
-     "disclosureDate": "2026-11-05",
-     "overlap": false,
-     "owner": "Other",
-     "sectors": [],
-     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116399.pdf",
-     "ticker": "CART",
-     "transactionDate": "2026-10-21",
-     "type": "Sale"
-    },
-    {
-     "amountLabel": "$1,001 - $15,000",
-     "assetDescription": "The Cooper Cos Inc",
-     "assetType": "Stock",
-     "disclosureDate": "2026-11-05",
-     "overlap": false,
-     "owner": "Spouse",
-     "sectors": [
-      "health"
-     ],
-     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116399.pdf",
-     "ticker": "COO",
-     "transactionDate": "2026-10-21",
-     "type": "Purchase"
-    },
-    {
-     "amountLabel": "$1,001 - $15,000",
-     "assetDescription": "Graphic Packaging Holding Co",
-     "assetType": "Stock",
-     "disclosureDate": "2026-11-05",
-     "overlap": false,
-     "owner": "Spouse",
-     "sectors": [],
-     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116399.pdf",
-     "ticker": "GPK",
-     "transactionDate": "2026-10-21",
-     "type": "Sale"
-    },
-    {
-     "amountLabel": "$1,001 - $15,000",
-     "assetDescription": "MAPLEBEAR INC",
-     "assetType": "Stock",
-     "disclosureDate": "2026-11-05",
-     "overlap": false,
-     "owner": "Spouse",
-     "sectors": [],
-     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116399.pdf",
-     "ticker": "CART",
-     "transactionDate": "2026-10-21",
-     "type": "Sale"
-    },
-    {
-     "amountLabel": "$1,001 - $15,000",
-     "assetDescription": "TENABLE HOLDINGS INC",
-     "assetType": "Stock",
-     "disclosureDate": "2026-11-05",
-     "overlap": true,
-     "owner": "Spouse",
-     "sectors": [
-      "tech"
-     ],
-     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116399.pdf",
-     "ticker": "TENB",
-     "transactionDate": "2026-10-21",
-     "type": "Sale"
-    }
-   ],
-   "selected": true,
-   "skipped_trades": 206,
-   "slug": "ro-khanna",
-   "top_positions": [
-    {
-     "ticker": "TSLA",
-     "value": 83668
-    },
-    {
-     "ticker": "TJX",
-     "value": 78739
-    },
-    {
-     "ticker": "COO",
-     "value": 78033
-    },
-    {
-     "ticker": "COST",
-     "value": 67087
-    },
-    {
-     "ticker": "PEP",
-     "value": 66056
-    },
-    {
-     "ticker": "IDXX",
-     "value": 56423
-    },
-    {
-     "ticker": "MTD",
-     "value": 55168
-    },
-    {
-     "ticker": "DHI",
-     "value": 54724
-    },
-    {
-     "ticker": "PFE",
-     "value": 50138
-    },
-    {
-     "ticker": "CHWY",
-     "value": 49266
-    }
-   ],
-   "tracefour_url": "https://tracefour.com/congress/ro-khanna",
-   "truncated": true,
-   "watched_sectors": [
-    "defense",
-    "tech"
-   ],
-   "year": {
-    "bench": -0.0393,
-    "excess": 0.0745,
-    "excess_delayed": 0.0694,
-    "gap": 0.0075,
-    "median_lag_days": 23,
-    "ret": 0.0352,
-    "ret_delayed": 0.0428,
-    "trades": 291
-   }
-  },
-  {
-   "chamber": "house",
-   "checks": {
     "active": false,
     "beats_index": true,
     "copyable": false,
+    "history": true,
     "portfolio": true
    },
    "committees": [
@@ -2924,8 +2432,505 @@
    "chamber": "house",
    "checks": {
     "active": true,
+    "beats_index": true,
+    "copyable": true,
+    "history": false,
+    "portfolio": true
+   },
+   "committees": [
+    {
+     "code": "HSAS",
+     "name": "House Committee on Armed Services"
+    },
+    {
+     "code": "HSGO",
+     "name": "House Committee on Oversight and Government Reform"
+    },
+    {
+     "code": "HSZS",
+     "name": "House Select Committee on the Strategic Competition Between the United States and the Chinese Communist Party"
+    }
+   ],
+   "coverage_start": "2026-09-04",
+   "curve": [
+    {
+     "bench": 0.0,
+     "date": "2026-09-04",
+     "ret": 0.0
+    },
+    {
+     "bench": 0.0093,
+     "date": "2026-10-04",
+     "ret": -0.0086
+    },
+    {
+     "bench": -0.0168,
+     "date": "2026-11-03",
+     "ret": 0.035
+    },
+    {
+     "bench": -0.0393,
+     "date": "2026-12-01",
+     "ret": 0.0352
+    }
+   ],
+   "curve_delayed": [
+    {
+     "bench": -0.025,
+     "date": "2026-11-03",
+     "ret": 0.0572
+    },
+    {
+     "bench": -0.0266,
+     "date": "2026-12-01",
+     "ret": 0.0428
+    }
+   ],
+   "district": "CA17",
+   "global": {
+    "bench": -0.0393,
+    "excess": 0.0745,
+    "excess_delayed": 0.0694,
+    "invested": 2802240,
+    "ret": 0.0352,
+    "ret_delayed": 0.0428,
+    "trades": 291
+   },
+   "last_disclosure": "2026-11-09",
+   "name": "Ro Khanna",
+   "overlap_pct_12m": 0.201,
+   "party": "D",
+   "portfolio_usd": 2392553,
+   "recent_trades": [
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "Zimmer Biomet Holdings Inc",
+     "assetType": "Stock",
+     "disclosureDate": "2026-11-05",
+     "overlap": false,
+     "owner": "Other",
+     "sectors": [
+      "health"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116399.pdf",
+     "ticker": "ZBH",
+     "transactionDate": "2026-10-30",
+     "type": "Sale"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "The Cooper Cos Inc",
+     "assetType": "Stock",
+     "disclosureDate": "2026-11-05",
+     "overlap": false,
+     "owner": "Spouse",
+     "sectors": [
+      "health"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116399.pdf",
+     "ticker": "COO",
+     "transactionDate": "2026-10-30",
+     "type": "Purchase"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "Zimmer Biomet Holdings Inc",
+     "assetType": "Stock",
+     "disclosureDate": "2026-11-05",
+     "overlap": false,
+     "owner": "Spouse",
+     "sectors": [
+      "health"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116399.pdf",
+     "ticker": "ZBH",
+     "transactionDate": "2026-10-30",
+     "type": "Sale"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "TENABLE HOLDINGS INC",
+     "assetType": "Stock",
+     "disclosureDate": "2026-11-05",
+     "overlap": true,
+     "owner": "Spouse",
+     "sectors": [
+      "tech"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116399.pdf",
+     "ticker": "TENB",
+     "transactionDate": "2026-10-29",
+     "type": "Sale"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "Graphic Packaging Holding Co",
+     "assetType": "Stock",
+     "disclosureDate": "2026-11-05",
+     "overlap": false,
+     "owner": "Other",
+     "sectors": [],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116399.pdf",
+     "ticker": "GPK",
+     "transactionDate": "2026-10-28",
+     "type": "Sale"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "Graphic Packaging Holding Co",
+     "assetType": "Stock",
+     "disclosureDate": "2026-11-05",
+     "overlap": false,
+     "owner": "Spouse",
+     "sectors": [],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116399.pdf",
+     "ticker": "GPK",
+     "transactionDate": "2026-10-28",
+     "type": "Sale"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "TENABLE HOLDINGS INC",
+     "assetType": "Stock",
+     "disclosureDate": "2026-11-05",
+     "overlap": true,
+     "owner": "Spouse",
+     "sectors": [
+      "tech"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116399.pdf",
+     "ticker": "TENB",
+     "transactionDate": "2026-10-28",
+     "type": "Sale"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "Meta Platforms Inc",
+     "assetType": "Stock",
+     "disclosureDate": "2026-11-05",
+     "overlap": true,
+     "owner": "Other",
+     "sectors": [
+      "tech"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116399.pdf",
+     "ticker": "META",
+     "transactionDate": "2026-10-28",
+     "type": "Purchase"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "Alphabet Inc",
+     "assetType": "Stock",
+     "disclosureDate": "2026-11-05",
+     "overlap": true,
+     "owner": "Other",
+     "sectors": [
+      "tech"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116399.pdf",
+     "ticker": "GOOGL",
+     "transactionDate": "2026-10-28",
+     "type": "Purchase"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "LUMENTUM HOLDINGSING CMN",
+     "assetType": "Stock",
+     "disclosureDate": "2026-11-05",
+     "overlap": true,
+     "owner": "Other",
+     "sectors": [
+      "tech"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116399.pdf",
+     "ticker": "LITE",
+     "transactionDate": "2026-10-28",
+     "type": "Purchase"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "Dell Technologies Inc",
+     "assetType": "Stock",
+     "disclosureDate": "2026-11-05",
+     "overlap": true,
+     "owner": "Other",
+     "sectors": [
+      "tech"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116399.pdf",
+     "ticker": "DELL",
+     "transactionDate": "2026-10-28",
+     "type": "Sale"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "Microsoft Corp",
+     "assetType": "Stock",
+     "disclosureDate": "2026-11-05",
+     "overlap": true,
+     "owner": "Other",
+     "sectors": [
+      "tech"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116399.pdf",
+     "ticker": "MSFT",
+     "transactionDate": "2026-10-28",
+     "type": "Sale"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "Graphic Packaging Holding Co",
+     "assetType": "Stock",
+     "disclosureDate": "2026-11-05",
+     "overlap": false,
+     "owner": "Other",
+     "sectors": [],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116399.pdf",
+     "ticker": "GPK",
+     "transactionDate": "2026-10-27",
+     "type": "Sale"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "Graphic Packaging Holding Co",
+     "assetType": "Stock",
+     "disclosureDate": "2026-11-05",
+     "overlap": false,
+     "owner": "Spouse",
+     "sectors": [],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116399.pdf",
+     "ticker": "GPK",
+     "transactionDate": "2026-10-27",
+     "type": "Sale"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "TENABLE HOIDINGS INC CMN",
+     "assetType": "Stock",
+     "disclosureDate": "2026-11-05",
+     "overlap": true,
+     "owner": "Spouse",
+     "sectors": [
+      "tech"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116399.pdf",
+     "ticker": "TENB",
+     "transactionDate": "2026-10-27",
+     "type": "Sale"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "TENABLE HOLDINGS INC",
+     "assetType": "Stock",
+     "disclosureDate": "2026-11-05",
+     "overlap": true,
+     "owner": "Other",
+     "sectors": [
+      "tech"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116399.pdf",
+     "ticker": "TENB",
+     "transactionDate": "2026-10-26",
+     "type": "Sale"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "TENABLE HOLDINGS INC",
+     "assetType": "Stock",
+     "disclosureDate": "2026-11-05",
+     "overlap": true,
+     "owner": "Spouse",
+     "sectors": [
+      "tech"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116399.pdf",
+     "ticker": "TENB",
+     "transactionDate": "2026-10-26",
+     "type": "Sale"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "FactSet Research Systems Inc",
+     "assetType": "Stock",
+     "disclosureDate": "2026-11-05",
+     "overlap": true,
+     "owner": "Other",
+     "sectors": [
+      "tech"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116399.pdf",
+     "ticker": "FDS",
+     "transactionDate": "2026-10-22",
+     "type": "Sale"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "FactSet Research Systems Inc",
+     "assetType": "Stock",
+     "disclosureDate": "2026-11-05",
+     "overlap": true,
+     "owner": "Spouse",
+     "sectors": [
+      "tech"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116399.pdf",
+     "ticker": "FDS",
+     "transactionDate": "2026-10-22",
+     "type": "Sale"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "Graphic Packaging Holding Co",
+     "assetType": "Stock",
+     "disclosureDate": "2026-11-05",
+     "overlap": false,
+     "owner": "Other",
+     "sectors": [],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116399.pdf",
+     "ticker": "GPK",
+     "transactionDate": "2026-10-21",
+     "type": "Sale"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "MAPLEBEAR INC",
+     "assetType": "Stock",
+     "disclosureDate": "2026-11-05",
+     "overlap": false,
+     "owner": "Other",
+     "sectors": [],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116399.pdf",
+     "ticker": "CART",
+     "transactionDate": "2026-10-21",
+     "type": "Sale"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "The Cooper Cos Inc",
+     "assetType": "Stock",
+     "disclosureDate": "2026-11-05",
+     "overlap": false,
+     "owner": "Spouse",
+     "sectors": [
+      "health"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116399.pdf",
+     "ticker": "COO",
+     "transactionDate": "2026-10-21",
+     "type": "Purchase"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "Graphic Packaging Holding Co",
+     "assetType": "Stock",
+     "disclosureDate": "2026-11-05",
+     "overlap": false,
+     "owner": "Spouse",
+     "sectors": [],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116399.pdf",
+     "ticker": "GPK",
+     "transactionDate": "2026-10-21",
+     "type": "Sale"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "MAPLEBEAR INC",
+     "assetType": "Stock",
+     "disclosureDate": "2026-11-05",
+     "overlap": false,
+     "owner": "Spouse",
+     "sectors": [],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116399.pdf",
+     "ticker": "CART",
+     "transactionDate": "2026-10-21",
+     "type": "Sale"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "TENABLE HOLDINGS INC",
+     "assetType": "Stock",
+     "disclosureDate": "2026-11-05",
+     "overlap": true,
+     "owner": "Spouse",
+     "sectors": [
+      "tech"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116399.pdf",
+     "ticker": "TENB",
+     "transactionDate": "2026-10-21",
+     "type": "Sale"
+    }
+   ],
+   "selected": false,
+   "skipped_trades": 206,
+   "slug": "ro-khanna",
+   "top_positions": [
+    {
+     "ticker": "TSLA",
+     "value": 83668
+    },
+    {
+     "ticker": "TJX",
+     "value": 78739
+    },
+    {
+     "ticker": "COO",
+     "value": 78033
+    },
+    {
+     "ticker": "COST",
+     "value": 67087
+    },
+    {
+     "ticker": "PEP",
+     "value": 66056
+    },
+    {
+     "ticker": "IDXX",
+     "value": 56423
+    },
+    {
+     "ticker": "MTD",
+     "value": 55168
+    },
+    {
+     "ticker": "DHI",
+     "value": 54724
+    },
+    {
+     "ticker": "PFE",
+     "value": 50138
+    },
+    {
+     "ticker": "CHWY",
+     "value": 49266
+    }
+   ],
+   "tracefour_url": "https://tracefour.com/congress/ro-khanna",
+   "truncated": true,
+   "watched_sectors": [
+    "defense",
+    "tech"
+   ],
+   "year": {
+    "bench": -0.0393,
+    "excess": 0.0745,
+    "excess_delayed": 0.0694,
+    "gap": 0.0075,
+    "median_lag_days": 23,
+    "ret": 0.0352,
+    "ret_delayed": 0.0428,
+    "trades": 291
+   }
+  },
+  {
+   "chamber": "house",
+   "checks": {
+    "active": true,
     "beats_index": false,
     "copyable": false,
+    "history": true,
     "portfolio": false
    },
    "committees": [
@@ -3681,6 +3686,7 @@
     "active": false,
     "beats_index": false,
     "copyable": false,
+    "history": false,
     "portfolio": false
    },
    "committees": [

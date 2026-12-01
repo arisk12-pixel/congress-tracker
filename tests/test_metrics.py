@@ -87,8 +87,12 @@ def test_evaluate_checks():
     crit = Criteria(start_date=date(2020, 1, 1), min_excess_return=0.0, min_portfolio_usd=1000,
                     max_delay_gap=0.7, min_trades_12m=1)  # écart réel : 1.0 − 0.333 = 0.667
     out = evaluate([trade("Purchase", "2026-01-05", "2026-01-07")], price, crit, AS_OF)
-    assert out["checks"] == {"beats_index": True, "portfolio": True, "copyable": True, "active": True}
-    assert out["selected"] is True
+    # Un seul mois d'historique : tout est vert sauf l'historique minimal (365 jours par défaut).
+    assert out["checks"] == {"beats_index": True, "portfolio": True, "copyable": True, "active": True,
+                             "history": False}
+    assert out["selected"] is False
+    crit.min_history_days = 20
+    assert evaluate([trade("Purchase", "2026-01-05", "2026-01-07")], price, crit, AS_OF)["selected"] is True
     assert out["year"]["gap"] == pytest.approx(1.0 - (20 / 15 - 1), abs=1e-4)
     assert out["year"]["median_lag_days"] == 2
 

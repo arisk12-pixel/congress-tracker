@@ -8,6 +8,7 @@ const CHECKS = {
   portfolio: "Portefeuille > seuil",
   copyable: "Copiable (écart réel/décalé)",
   active: "Actif sur 12 mois",
+  history: "Historique ≥ 12 mois",
 };
 const SECTOR_FR = {
   defense: "défense", finance: "finance", real_estate_construction: "immobilier/BTP", health: "santé",
@@ -86,6 +87,7 @@ function renderList() {
         <li>Portefeuille estimé &gt; ${usd(c.min_portfolio_usd)} (sous-estimé : seuls les titres achetés et déclarés depuis 2018 sont connus)</li>
         <li>Sur 12 mois, écart entre retour réel et retour délai-ajusté ≤ ${pct(c.max_delay_gap, false)}</li>
         <li>Au moins ${c.min_trades_12m} trades d'actions sur 12 mois</li>
+        <li>Au moins ${Math.round((c.min_history_days ?? 365) / 30.4)} mois d'historique disponible (sinon les retours ne sont pas représentatifs)</li>
       </ol>
       <p>« Délai-ajusté » = le résultat si l'on avait acheté/vendu le jour de la <em>publication</em> de la déclaration :
         c'est ce que vous obtenez en copiant l'élu.</p>

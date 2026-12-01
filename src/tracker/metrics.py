@@ -157,13 +157,15 @@ class Criteria:
     min_portfolio_usd: float
     max_delay_gap: float
     min_trades_12m: int
+    min_history_days: int = 365
     benchmark: str = "SPY"
 
     @classmethod
     def from_dict(cls, d: dict) -> Criteria:
         return cls(start_date=_d(str(d["start_date"])), min_excess_return=float(d["min_excess_return"]),
                    min_portfolio_usd=float(d["min_portfolio_usd"]), max_delay_gap=float(d["max_delay_gap"]),
-                   min_trades_12m=int(d["min_trades_12m"]), benchmark=d.get("benchmark", "SPY"))
+                   min_trades_12m=int(d["min_trades_12m"]),
+                   min_history_days=int(d.get("min_history_days", 365)), benchmark=d.get("benchmark", "SPY"))
 
 
 def evaluate(trades: list[dict], price: PriceFn, crit: Criteria, as_of: date) -> dict:
@@ -178,6 +180,7 @@ def evaluate(trades: list[dict], price: PriceFn, crit: Criteria, as_of: date) ->
     y_delay = simulate(year, DELAYED, price, bench, as_of)
     full = simulate(trades, REAL, price, bench, as_of)
 
+    first = min((_d(t[REAL]) for t in trades if t.get(REAL)), default=None)  # plus ancien trade connu
     gap = (abs(y_real.ret - y_delay.ret) if y_real.ret is not None and y_delay.ret is not None else None)
     lags = [(_d(t[DELAYED]) - _d(t[REAL])).days for t in year
             if is_stock_trade(t) and t.get(DELAYED)]
@@ -186,6 +189,7 @@ def evaluate(trades: list[dict], price: PriceFn, crit: Criteria, as_of: date) ->
         "portfolio": full.value >= crit.min_portfolio_usd,
         "copyable": gap is not None and gap <= crit.max_delay_gap,
         "active": y_real.n_trades >= crit.min_trades_12m,
+        "history": first is not None and (as_of - first).days >= crit.min_history_days,
     }
 
     def r(x: float | None) -> float | None:
