@@ -1,6 +1,13 @@
 [
  {
   "chamber": "house",
+  "district": "MA09",
+  "name": "William R. Keating",
+  "slug": "william-r-keating",
+  "url": "https://tracefour.com/congress/william-r-keating"
+ },
+ {
+  "chamber": "house",
   "district": "OH02",
   "name": "David J. Taylor",
   "slug": "david-taylor",
@@ -677,13 +684,6 @@
   "name": "Thomas R. Suozzi",
   "slug": "thomas-suozzi",
   "url": "https://tracefour.com/congress/thomas-suozzi"
- },
- {
-  "chamber": "house",
-  "district": "MA09",
-  "name": "William R. Keating",
-  "slug": "william-r-keating",
-  "url": "https://tracefour.com/congress/william-r-keating"
  },
  {
   "chamber": "house",
