@@ -1,6 +1,13 @@
 [
  {
   "chamber": "house",
+  "district": "MI06",
+  "name": "Debbie Dingell",
+  "slug": "debbie-dingell",
+  "url": "https://tracefour.com/congress/debbie-dingell"
+ },
+ {
+  "chamber": "house",
   "district": "MA09",
   "name": "William R. Keating",
   "slug": "william-r-keating",
@@ -453,13 +460,6 @@
   "name": "Dan Crenshaw",
   "slug": "dan-crenshaw",
   "url": "https://tracefour.com/congress/dan-crenshaw"
- },
- {
-  "chamber": "house",
-  "district": "MI12",
-  "name": "Debbie Dingell",
-  "slug": "john-david-dingell",
-  "url": "https://tracefour.com/congress/john-david-dingell"
  },
  {
   "chamber": "house",
