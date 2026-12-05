@@ -1,6 +1,13 @@
 [
  {
   "chamber": "house",
+  "district": "WY-AL",
+  "name": "Harriet M. Hageman",
+  "slug": "harriet-hageman",
+  "url": "https://tracefour.com/congress/harriet-hageman"
+ },
+ {
+  "chamber": "house",
   "district": "MI06",
   "name": "Debbie Dingell",
   "slug": "debbie-dingell",
@@ -33,13 +40,6 @@
   "name": "Rand Paul",
   "slug": "rand-paul",
   "url": "https://tracefour.com/congress/rand-paul"
- },
- {
-  "chamber": "house",
-  "district": "WY-AL",
-  "name": "Harriet M. Hageman",
-  "slug": "harriet-hageman",
-  "url": "https://tracefour.com/congress/harriet-hageman"
  },
  {
   "chamber": "house",
