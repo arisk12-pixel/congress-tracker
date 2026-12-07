@@ -1,6 +1,27 @@
 [
  {
   "chamber": "house",
+  "district": "FL17",
+  "name": "W. Gregory Steube",
+  "slug": "w-gregory-steube",
+  "url": "https://tracefour.com/congress/w-gregory-steube"
+ },
+ {
+  "chamber": "house",
+  "district": "PA16",
+  "name": "Mike Kelly",
+  "slug": "mike-kelly",
+  "url": "https://tracefour.com/congress/mike-kelly"
+ },
+ {
+  "chamber": "house",
+  "district": "TX37",
+  "name": "Lloyd Doggett",
+  "slug": "lloyd-doggett",
+  "url": "https://tracefour.com/congress/lloyd-doggett"
+ },
+ {
+  "chamber": "house",
   "district": "WY-AL",
   "name": "Harriet M. Hageman",
   "slug": "harriet-hageman",
@@ -124,13 +145,6 @@
   "name": "Rick W. Allen",
   "slug": "rick-allen",
   "url": "https://tracefour.com/congress/rick-allen"
- },
- {
-  "chamber": "house",
-  "district": "TX37",
-  "name": "Lloyd Doggett",
-  "slug": "lloyd-doggett",
-  "url": "https://tracefour.com/congress/lloyd-doggett"
  },
  {
   "chamber": "house",
@@ -386,13 +400,6 @@
  },
  {
   "chamber": "house",
-  "district": "PA16",
-  "name": "Mike Kelly",
-  "slug": "mike-kelly",
-  "url": "https://tracefour.com/congress/mike-kelly"
- },
- {
-  "chamber": "house",
   "district": "TN01",
   "name": "Diana Harshbarger",
   "slug": "diana-harshbarger",
@@ -635,13 +642,6 @@
   "name": "Sheri Biggs",
   "slug": "sheri-biggs",
   "url": "https://tracefour.com/congress/sheri-biggs"
- },
- {
-  "chamber": "house",
-  "district": "FL17",
-  "name": "W. Gregory Steube",
-  "slug": "w-greg-steube",
-  "url": "https://tracefour.com/congress/w-greg-steube"
  },
  {
   "chamber": "senate",
