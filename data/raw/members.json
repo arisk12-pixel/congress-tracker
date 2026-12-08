@@ -1,6 +1,13 @@
 [
  {
   "chamber": "house",
+  "district": "WV01",
+  "name": "Carol D. Miller",
+  "slug": "carol-devine-miller",
+  "url": "https://tracefour.com/congress/carol-devine-miller"
+ },
+ {
+  "chamber": "house",
   "district": "FL17",
   "name": "W. Gregory Steube",
   "slug": "w-gregory-steube",
@@ -236,13 +243,6 @@
   "name": "Sheldon Whitehouse",
   "slug": "sheldon-whitehouse",
   "url": "https://tracefour.com/congress/sheldon-whitehouse"
- },
- {
-  "chamber": "house",
-  "district": "WV01",
-  "name": "Carol D. Miller",
-  "slug": "carol-devine-miller",
-  "url": "https://tracefour.com/congress/carol-devine-miller"
  },
  {
   "chamber": "house",

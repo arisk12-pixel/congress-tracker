@@ -119169,5 +119169,14 @@
    "transactionDate": "2026-11-19",
    "type": "Sale (Partial)"
   }
+ ],
+ "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037961.pdf": [
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "assetCode": "ST",
+   "ticker": "MCD",
+   "transactionDate": "2026-11-12",
+   "type": "Sale"
+  }
  ]
 }
