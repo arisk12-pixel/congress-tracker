@@ -119170,6 +119170,15 @@
    "type": "Sale (Partial)"
   }
  ],
+ "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037942.pdf": [
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "assetCode": "ST",
+   "ticker": "TBLA",
+   "transactionDate": "2026-11-16",
+   "type": "Sale"
+  }
+ ],
  "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037961.pdf": [
   {
    "amountLabel": "$1,001 - $15,000",

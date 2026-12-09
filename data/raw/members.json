@@ -1,6 +1,27 @@
 [
  {
   "chamber": "house",
+  "district": "VA05",
+  "name": "John J. McGuire III",
+  "slug": "john-mcguire",
+  "url": "https://tracefour.com/congress/john-mcguire"
+ },
+ {
+  "chamber": "house",
+  "district": "FL27",
+  "name": "Maria Elvira Salazar",
+  "slug": "maria-elvira-salazar",
+  "url": "https://tracefour.com/congress/maria-elvira-salazar"
+ },
+ {
+  "chamber": "house",
+  "district": "NY10",
+  "name": "Daniel S. Goldman",
+  "slug": "daniel-goldman",
+  "url": "https://tracefour.com/congress/daniel-goldman"
+ },
+ {
+  "chamber": "house",
   "district": "WV01",
   "name": "Carol D. Miller",
   "slug": "carol-devine-miller",
@@ -190,13 +211,6 @@
  },
  {
   "chamber": "house",
-  "district": "VA05",
-  "name": "John J. McGuire III",
-  "slug": "john-mcguire",
-  "url": "https://tracefour.com/congress/john-mcguire"
- },
- {
-  "chamber": "house",
   "district": "CA17",
   "name": "Ro Khanna",
   "slug": "ro-khanna",
@@ -215,13 +229,6 @@
   "name": "Josh Gottheimer",
   "slug": "josh-gottheimer",
   "url": "https://tracefour.com/congress/josh-gottheimer"
- },
- {
-  "chamber": "house",
-  "district": "FL27",
-  "name": "Maria Elvira Salazar",
-  "slug": "maria-elvira-salazar",
-  "url": "https://tracefour.com/congress/maria-elvira-salazar"
  },
  {
   "chamber": "senate",
@@ -971,13 +978,6 @@
   "name": "John K. Delaney",
   "slug": "john-delaney",
   "url": "https://tracefour.com/congress/john-delaney"
- },
- {
-  "chamber": "house",
-  "district": "NY10",
-  "name": "Daniel S. Goldman",
-  "slug": "daniel-goldman",
-  "url": "https://tracefour.com/congress/daniel-goldman"
  },
  {
   "chamber": "house",
