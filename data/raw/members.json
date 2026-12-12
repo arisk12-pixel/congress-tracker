@@ -1,6 +1,20 @@
 [
  {
   "chamber": "house",
+  "district": "MA04",
+  "name": "Jake Auchincloss",
+  "slug": "jake-auchincloss",
+  "url": "https://tracefour.com/congress/jake-auchincloss"
+ },
+ {
+  "chamber": "house",
+  "district": "OH02",
+  "name": "David J. Taylor",
+  "slug": "david-taylor",
+  "url": "https://tracefour.com/congress/david-taylor"
+ },
+ {
+  "chamber": "house",
   "district": "VA05",
   "name": "John J. McGuire III",
   "slug": "john-mcguire",
@@ -68,13 +82,6 @@
   "name": "William R. Keating",
   "slug": "william-r-keating",
   "url": "https://tracefour.com/congress/william-r-keating"
- },
- {
-  "chamber": "house",
-  "district": "OH02",
-  "name": "David J. Taylor",
-  "slug": "david-taylor",
-  "url": "https://tracefour.com/congress/david-taylor"
  },
  {
   "chamber": "senate",
@@ -579,13 +586,6 @@
   "name": "Christian D. Menefee",
   "slug": "christian-menefee",
   "url": "https://tracefour.com/congress/christian-menefee"
- },
- {
-  "chamber": "house",
-  "district": "MA04",
-  "name": "Jake Auchincloss",
-  "slug": "jake-auchincloss",
-  "url": "https://tracefour.com/congress/jake-auchincloss"
  },
  {
   "chamber": "senate",
