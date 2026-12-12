@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-11",
+ "as_of": "2026-12-12",
  "attribution": {
   "license": "CC BY 4.0",
   "name": "Tracefour",
@@ -14,7 +14,7 @@
   "min_trades_12m": 5,
   "start_date": "2020-01-01"
  },
- "generated_at": "2026-12-12T00:25+00:00",
+ "generated_at": "2026-12-12T23:05+00:00",
  "members": [
   {
    "chamber": "house",
@@ -149,7 +149,7 @@
     },
     {
      "bench": 0.0189,
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "ret": 0.1037
     }
    ],
@@ -256,7 +256,7 @@
     },
     {
      "bench": 0.0197,
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "ret": 0.0858
     }
    ],
@@ -852,7 +852,7 @@
     },
     {
      "bench": 0.0241,
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "ret": 0.0711
     }
    ],
@@ -969,7 +969,7 @@
     },
     {
      "bench": 0.0243,
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "ret": 0.0522
     }
    ],
@@ -987,7 +987,7 @@
    "name": "Tim Moore",
    "overlap_pct_12m": 0.182,
    "party": "R",
-   "portfolio_usd": 822042,
+   "portfolio_usd": 822047,
    "recent_trades": [
     {
      "amountLabel": "$50,001 - $100,000",
@@ -1824,7 +1824,7 @@
     },
     {
      "bench": 1.2412,
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "ret": 9.1747
     }
    ],
@@ -2156,7 +2156,7 @@
     },
     {
      "bench": 0.7047,
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "ret": 5.514
     }
    ],
@@ -2681,7 +2681,7 @@
     },
     {
      "bench": 2.2251,
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "ret": 5.4382
     }
    ],
@@ -3073,7 +3073,7 @@
     },
     {
      "bench": 1.2794,
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "ret": 2.7556
     }
    ],
@@ -3504,7 +3504,7 @@
     },
     {
      "bench": 0.8247,
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "ret": 3.5603
     }
    ],
@@ -3781,7 +3781,7 @@
     },
     {
      "bench": 0.9528,
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "ret": 3.9564
     }
    ],
@@ -4307,7 +4307,7 @@
     },
     {
      "bench": 1.7421,
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "ret": 3.2684
     }
    ],
@@ -4734,7 +4734,7 @@
     },
     {
      "bench": 2.0624,
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "ret": 4.0958
     }
    ],
@@ -5445,7 +5445,7 @@
     },
     {
      "bench": 1.4805,
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "ret": 2.8567
     }
    ],
@@ -5857,7 +5857,7 @@
     },
     {
      "bench": 1.4173,
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "ret": 2.7754
     }
    ],
@@ -6740,7 +6740,7 @@
     },
     {
      "bench": 1.45,
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "ret": 2.6799
     }
    ],
@@ -7163,11 +7163,11 @@
     {
      "bench": 1.5878,
      "date": "2026-12-04",
-     "ret": 2.7982
+     "ret": 2.7981
     },
     {
      "bench": 1.5068,
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "ret": 2.6186
     }
    ],
@@ -8066,7 +8066,7 @@
     },
     {
      "bench": 0.4678,
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "ret": 1.5001
     }
    ],
@@ -8388,7 +8388,7 @@
     },
     {
      "bench": 0.3119,
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "ret": 0.6492
     }
    ],
@@ -9284,7 +9284,7 @@
     },
     {
      "bench": 1.3942,
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "ret": 2.4173
     }
    ],
@@ -9696,7 +9696,7 @@
     },
     {
      "bench": 1.6922,
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "ret": 4.0227
     }
    ],
@@ -10282,7 +10282,7 @@
     },
     {
      "bench": 0.8813,
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "ret": 1.8111
     }
    ],
@@ -10644,7 +10644,7 @@
     },
     {
      "bench": 0.8847,
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "ret": 1.7475
     }
    ],
@@ -11242,7 +11242,7 @@
     },
     {
      "bench": 1.0111,
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "ret": 1.9379
     }
    ],
@@ -11649,7 +11649,7 @@
     },
     {
      "bench": 1.0546,
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "ret": 2.0665
     }
    ],
@@ -12362,7 +12362,7 @@
     },
     {
      "bench": 0.7233,
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "ret": 1.4557
     }
    ],
@@ -12749,7 +12749,7 @@
     },
     {
      "bench": 0.7031,
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "ret": 1.4549
     }
    ],
@@ -13576,7 +13576,7 @@
     },
     {
      "bench": 1.485,
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "ret": 2.1987
     }
    ],
@@ -13908,7 +13908,7 @@
     },
     {
      "bench": 0.5155,
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "ret": 0.4745
     }
    ],
@@ -14478,7 +14478,12 @@
     },
     {
      "bench": 0.2268,
-     "date": "2026-12-11",
+     "date": "2026-12-12",
+     "ret": 0.9124
+    },
+    {
+     "bench": 0.2268,
+     "date": "2026-12-12",
      "ret": 0.9124
     }
    ],
@@ -14595,7 +14600,12 @@
     },
     {
      "bench": 0.2322,
-     "date": "2026-12-11",
+     "date": "2026-12-12",
+     "ret": 0.9881
+    },
+    {
+     "bench": 0.2322,
+     "date": "2026-12-12",
      "ret": 0.9881
     }
    ],
@@ -15483,7 +15493,7 @@
     },
     {
      "bench": 1.9115,
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "ret": 2.5956
     }
    ],
@@ -15895,7 +15905,7 @@
     },
     {
      "bench": 1.6864,
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "ret": 2.5367
     }
    ],
@@ -16586,7 +16596,7 @@
     },
     {
      "bench": 0.7592,
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "ret": 1.4317
     }
    ],
@@ -17003,7 +17013,7 @@
     },
     {
      "bench": 0.7609,
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "ret": 1.5134
     }
    ],
@@ -17837,7 +17847,7 @@
     },
     {
      "bench": 0.8911,
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "ret": 1.5621
     }
    ],
@@ -18264,7 +18274,7 @@
     },
     {
      "bench": 0.89,
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "ret": 1.5574
     }
    ],
@@ -19156,7 +19166,7 @@
     },
     {
      "bench": 1.5562,
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "ret": 2.196
     }
    ],
@@ -19563,7 +19573,7 @@
     },
     {
      "bench": 1.4124,
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "ret": 2.311
     }
    ],
@@ -20296,7 +20306,7 @@
     },
     {
      "bench": 0.5993,
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "ret": 1.2305
     }
    ],
@@ -20453,7 +20463,7 @@
     },
     {
      "bench": 0.2222,
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "ret": -0.0042
     }
    ],
@@ -21081,7 +21091,7 @@
     },
     {
      "bench": 0.2221,
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "ret": 0.811
     }
    ],
@@ -21308,7 +21318,7 @@
     },
     {
      "bench": 0.1844,
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "ret": 0.6847
     }
    ],
@@ -22055,7 +22065,7 @@
     },
     {
      "bench": 0.6333,
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "ret": 1.1789
     }
    ],
@@ -22357,7 +22367,7 @@
     },
     {
      "bench": 0.6826,
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "ret": 1.3051
     }
    ],
@@ -23053,7 +23063,7 @@
     },
     {
      "bench": 0.8736,
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "ret": 1.4176
     }
    ],
@@ -23285,7 +23295,7 @@
     },
     {
      "bench": 0.7871,
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "ret": 1.2785
     }
    ],
@@ -23771,7 +23781,7 @@
     },
     {
      "bench": 0.358,
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "ret": 0.8538
     }
    ],
@@ -24163,7 +24173,7 @@
     },
     {
      "bench": 0.2445,
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "ret": -0.1661
     }
    ],
@@ -24181,7 +24191,7 @@
    "name": "Brian J. Mast",
    "overlap_pct_12m": null,
    "party": "R",
-   "portfolio_usd": 1236011,
+   "portfolio_usd": 1236012,
    "recent_trades": [
     {
      "amountLabel": "$172.00",
@@ -25004,7 +25014,7 @@
     },
     {
      "bench": 0.6503,
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "ret": 1.109
     }
    ],
@@ -25381,7 +25391,7 @@
     },
     {
      "bench": 0.652,
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "ret": 1.1412
     }
    ],
@@ -26254,7 +26264,7 @@
     },
     {
      "bench": 1.497,
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "ret": 1.9508
     }
    ],
@@ -26681,7 +26691,7 @@
     },
     {
      "bench": 1.3556,
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "ret": 1.6845
     }
    ],
@@ -27286,7 +27296,7 @@
     },
     {
      "bench": 0.1577,
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "ret": 0.5989
     }
    ],
@@ -27428,7 +27438,7 @@
     },
     {
      "bench": 0.1446,
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "ret": 0.4752
     }
    ],
@@ -28054,7 +28064,7 @@
     },
     {
      "bench": 0.7545,
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "ret": 1.1293
     }
    ],
@@ -28351,7 +28361,7 @@
     },
     {
      "bench": 0.8053,
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "ret": 1.2009
     }
    ],
@@ -28992,7 +29002,12 @@
     },
     {
      "bench": 0.2344,
-     "date": "2026-12-11",
+     "date": "2026-12-12",
+     "ret": 0.5923
+    },
+    {
+     "bench": 0.2344,
+     "date": "2026-12-12",
      "ret": 0.5923
     }
    ],
@@ -29384,7 +29399,12 @@
     },
     {
      "bench": 0.2255,
-     "date": "2026-12-11",
+     "date": "2026-12-12",
+     "ret": 0.5326
+    },
+    {
+     "bench": 0.2255,
+     "date": "2026-12-12",
      "ret": 0.5326
     }
    ],
@@ -30156,7 +30176,7 @@
     },
     {
      "bench": 0.6444,
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "ret": 1.0021
     }
    ],
@@ -30418,7 +30438,7 @@
     },
     {
      "bench": 0.6142,
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "ret": 0.8249
     }
    ],
@@ -31122,7 +31142,7 @@
     },
     {
      "bench": 0.839,
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "ret": 1.1603
     }
    ],
@@ -31374,7 +31394,7 @@
     },
     {
      "bench": 0.8349,
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "ret": 1.0761
     }
    ],
@@ -32271,7 +32291,7 @@
     },
     {
      "bench": 0.8984,
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "ret": 1.1957
     }
    ],
@@ -32698,7 +32718,7 @@
     },
     {
      "bench": 0.8616,
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "ret": 1.1328
     }
    ],
@@ -32716,7 +32736,7 @@
    "name": "Kurt Schrader",
    "overlap_pct_12m": null,
    "party": "D",
-   "portfolio_usd": 2710709,
+   "portfolio_usd": 2710705,
    "recent_trades": [
     {
      "amountLabel": "$1,001 - $15,000",
@@ -33520,7 +33540,7 @@
     },
     {
      "bench": 0.4801,
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "ret": 0.7771
     }
    ],
@@ -33867,7 +33887,7 @@
     },
     {
      "bench": 0.4613,
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "ret": 0.7553
     }
    ],
@@ -34752,8 +34772,8 @@
     },
     {
      "bench": 1.899,
-     "date": "2026-12-11",
-     "ret": 2.1937
+     "date": "2026-12-12",
+     "ret": 2.1924
     }
    ],
    "curve_delayed": [
@@ -35169,25 +35189,25 @@
     },
     {
      "bench": 1.413,
-     "date": "2026-12-11",
-     "ret": 1.6777
+     "date": "2026-12-12",
+     "ret": 1.6764
     }
    ],
    "district": "GA",
    "global": {
     "bench": 1.899,
-    "excess": 0.2948,
-    "excess_delayed": 0.2648,
+    "excess": 0.2935,
+    "excess_delayed": 0.2634,
     "invested": 1140588,
-    "ret": 2.1937,
-    "ret_delayed": 1.6777,
+    "ret": 2.1924,
+    "ret_delayed": 1.6764,
     "trades": 88
    },
    "last_disclosure": "2021-05-02",
    "name": "David Perdue",
    "overlap_pct_12m": null,
    "party": "R",
-   "portfolio_usd": 3642737,
+   "portfolio_usd": 3641251,
    "recent_trades": [
     {
      "amountLabel": "$15,001 - $50,000",
@@ -35588,12 +35608,12 @@
      "value": 111549
     },
     {
-     "ticker": "BOIVF",
-     "value": 76161
-    },
-    {
      "ticker": "LNG",
      "value": 75065
+    },
+    {
+     "ticker": "BOIVF",
+     "value": 74675
     },
     {
      "ticker": "TRP",
@@ -36048,7 +36068,7 @@
     },
     {
      "bench": 1.2701,
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "ret": 1.5543
     }
    ],
@@ -36460,7 +36480,7 @@
     },
     {
      "bench": 1.1739,
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "ret": 1.4489
     }
    ],
@@ -37175,7 +37195,7 @@
     },
     {
      "bench": 0.8403,
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "ret": 1.1118
     }
    ],
@@ -37442,7 +37462,7 @@
     },
     {
      "bench": 1.0189,
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "ret": 1.2969
     }
    ],
@@ -37965,7 +37985,12 @@
     },
     {
      "bench": 0.4137,
-     "date": "2026-12-11",
+     "date": "2026-12-12",
+     "ret": 0.6783
+    },
+    {
+     "bench": 0.4137,
+     "date": "2026-12-12",
      "ret": 0.6783
     }
    ],
@@ -38367,7 +38392,12 @@
     },
     {
      "bench": 0.3443,
-     "date": "2026-12-11",
+     "date": "2026-12-12",
+     "ret": 0.6312
+    },
+    {
+     "bench": 0.3443,
+     "date": "2026-12-12",
      "ret": 0.6312
     }
    ],
@@ -39161,7 +39191,7 @@
     },
     {
      "bench": 0.6642,
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "ret": 0.9105
     }
    ],
@@ -39478,7 +39508,7 @@
     },
     {
      "bench": 0.6095,
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "ret": 0.9897
     }
    ],
@@ -39959,7 +39989,7 @@
     },
     {
      "bench": 0.557,
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "ret": 0.8014
     }
    ],
@@ -40266,7 +40296,7 @@
     },
     {
      "bench": 0.6605,
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "ret": 0.4742
     }
    ],
@@ -41016,7 +41046,7 @@
     },
     {
      "bench": 0.0735,
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "ret": 0.3176
     }
    ],
@@ -41358,7 +41388,7 @@
     },
     {
      "bench": 0.1354,
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "ret": 0.3537
     }
    ],
@@ -42877,18 +42907,18 @@
    "district": "CA53",
    "global": {
     "bench": 1.4918,
-    "excess": 0.1689,
-    "excess_delayed": -0.2946,
+    "excess": 0.1685,
+    "excess_delayed": -0.2951,
     "invested": 243012,
-    "ret": 1.6607,
-    "ret_delayed": 1.2563,
+    "ret": 1.6603,
+    "ret_delayed": 1.2559,
     "trades": 13
    },
    "last_disclosure": "2020-11-30",
    "name": "Susan A. Davis",
    "overlap_pct_12m": null,
    "party": "D",
-   "portfolio_usd": 666179,
+   "portfolio_usd": 666083,
    "recent_trades": [
     {
      "amountLabel": "$15,001 - $50,000",
@@ -43270,7 +43300,7 @@
     },
     {
      "ticker": "VWDRY",
-     "value": 35610
+     "value": 35514
     },
     {
      "ticker": "BIDU",
@@ -44571,18 +44601,18 @@
    "district": "MN-08",
    "global": {
     "bench": 0.0404,
-    "excess": 0.1479,
-    "excess_delayed": 0.7291,
+    "excess": 0.1489,
+    "excess_delayed": 0.7307,
     "invested": 32501,
-    "ret": 0.1882,
-    "ret_delayed": 0.8108,
+    "ret": 0.1893,
+    "ret_delayed": 0.8124,
     "trades": 1
    },
    "last_disclosure": "2025-11-21",
    "name": "Pete Stauber",
    "overlap_pct_12m": null,
    "party": "R",
-   "portfolio_usd": 38619,
+   "portfolio_usd": 38653,
    "recent_trades": [
     {
      "amountLabel": "$15,001 - $50,000",
@@ -44604,7 +44634,7 @@
    "top_positions": [
     {
      "ticker": "NWL",
-     "value": 38619
+     "value": 38653
     }
    ],
    "tracefour_url": "https://tracefour.com/congress/peter-stauber",
@@ -46016,7 +46046,7 @@
    "name": "Marjorie Taylor Greene",
    "overlap_pct_12m": null,
    "party": "R",
-   "portfolio_usd": 6063255,
+   "portfolio_usd": 6063237,
    "recent_trades": [
     {
      "amountLabel": "$1,001 - $15,000",
@@ -53067,18 +53097,18 @@
    "district": "NJ07",
    "global": {
     "bench": 0.2154,
-    "excess": 0.0508,
-    "excess_delayed": 0.068,
+    "excess": 0.0507,
+    "excess_delayed": 0.0679,
     "invested": 777091,
-    "ret": 0.2662,
-    "ret_delayed": 0.255,
+    "ret": 0.2661,
+    "ret_delayed": 0.2549,
     "trades": 124
    },
    "last_disclosure": "2026-11-19",
    "name": "Thomas H. Kean, Jr.",
    "overlap_pct_12m": 0.6,
    "party": "R",
-   "portfolio_usd": 720387,
+   "portfolio_usd": 720356,
    "recent_trades": [
     {
      "amountLabel": "$1,001 - $15,000",
@@ -53551,7 +53581,7 @@
    "name": "Julia Letlow",
    "overlap_pct_12m": 0.182,
    "party": "R",
-   "portfolio_usd": 839393,
+   "portfolio_usd": 839392,
    "recent_trades": [
     {
      "amountLabel": "$1,001 - $15,000",
@@ -56334,7 +56364,7 @@
    "name": "Bruce Westerman",
    "overlap_pct_12m": null,
    "party": "R",
-   "portfolio_usd": 205211,
+   "portfolio_usd": 205214,
    "recent_trades": [
     {
      "amountLabel": "$1,001 - $15,000",
@@ -56798,7 +56828,7 @@
    "name": "Gilbert Ray Cisneros, Jr.",
    "overlap_pct_12m": 0.015,
    "party": "D",
-   "portfolio_usd": 2782437,
+   "portfolio_usd": 2782471,
    "recent_trades": [
     {
      "amountLabel": "$1,001 - $15,000",
@@ -57263,18 +57293,18 @@
    "district": "AR",
    "global": {
     "bench": 0.0823,
-    "excess": 0.0112,
-    "excess_delayed": 0.0197,
+    "excess": 0.0103,
+    "excess_delayed": 0.0188,
     "invested": 1684683,
-    "ret": 0.0935,
-    "ret_delayed": 0.0655,
+    "ret": 0.0926,
+    "ret_delayed": 0.0646,
     "trades": 194
    },
    "last_disclosure": "2026-11-17",
    "name": "John Boozman",
-   "overlap_pct_12m": 0.136,
+   "overlap_pct_12m": 0.142,
    "party": "R",
-   "portfolio_usd": 1758846,
+   "portfolio_usd": 1757238,
    "recent_trades": [
     {
      "amountLabel": "$1,001 - $15,000",
@@ -57626,7 +57656,7 @@
     },
     {
      "ticker": "RNWGX",
-     "value": 87892
+     "value": 87977
     },
     {
      "ticker": "SPYM",
@@ -57673,14 +57703,14 @@
     "utilities"
    ],
    "year": {
-    "bench": 0.0061,
-    "excess": 0.0073,
-    "excess_delayed": 0.0091,
-    "gap": 0.0018,
-    "median_lag_days": 27,
-    "ret": 0.0134,
-    "ret_delayed": 0.0116,
-    "trades": 86
+    "bench": 0.0053,
+    "excess": 0.0046,
+    "excess_delayed": 0.0026,
+    "gap": 0.0056,
+    "median_lag_days": 26,
+    "ret": 0.0099,
+    "ret_delayed": 0.0044,
+    "trades": 81
    }
   },
   {
@@ -59492,7 +59522,7 @@
    },
    "last_disclosure": "2026-07-20",
    "name": "Dan Newhouse",
-   "overlap_pct_12m": 0.568,
+   "overlap_pct_12m": 0.623,
    "party": "R",
    "portfolio_usd": 572476,
    "recent_trades": [
@@ -59923,14 +59953,14 @@
     "transport"
    ],
    "year": {
-    "bench": -0.0255,
-    "excess": -0.0196,
-    "excess_delayed": -0.0245,
-    "gap": 0.0012,
+    "bench": -0.0458,
+    "excess": 0.0125,
+    "excess_delayed": 0.009,
+    "gap": 0.0074,
     "median_lag_days": 10,
-    "ret": -0.0451,
-    "ret_delayed": -0.0438,
-    "trades": 41
+    "ret": -0.0333,
+    "ret_delayed": -0.0259,
+    "trades": 30
    }
   },
   {
@@ -59947,18 +59977,18 @@
    "district": "OK",
    "global": {
     "bench": 0.1194,
-    "excess": -0.0023,
-    "excess_delayed": 0.041,
+    "excess": -0.0024,
+    "excess_delayed": 0.0409,
     "invested": 956592,
-    "ret": 0.1171,
-    "ret_delayed": -0.0139,
+    "ret": 0.1169,
+    "ret_delayed": -0.0141,
     "trades": 92
    },
    "last_disclosure": "2026-10-22",
    "name": "Alan Armstrong",
    "overlap_pct_12m": 0.0,
    "party": "R",
-   "portfolio_usd": 1068570,
+   "portfolio_usd": 1068451,
    "recent_trades": [
     {
      "amountLabel": "$250,001 - $500,000",
@@ -60309,7 +60339,7 @@
    "top_positions": [
     {
      "ticker": "DTEGY",
-     "value": 52806
+     "value": 52824
     },
     {
      "ticker": "UNH",
@@ -60325,7 +60355,7 @@
     },
     {
      "ticker": "DBSDY",
-     "value": 37373
+     "value": 37328
     },
     {
      "ticker": "RTX",
@@ -60354,12 +60384,12 @@
    "watched_sectors": [],
    "year": {
     "bench": 0.1194,
-    "excess": -0.0023,
-    "excess_delayed": 0.041,
+    "excess": -0.0024,
+    "excess_delayed": 0.0409,
     "gap": 0.131,
     "median_lag_days": 116,
-    "ret": 0.1171,
-    "ret_delayed": -0.0139,
+    "ret": 0.1169,
+    "ret_delayed": -0.0141,
     "trades": 92
    }
   },
@@ -60388,7 +60418,7 @@
    "name": "Markwayne Mullin",
    "overlap_pct_12m": 0.0,
    "party": "R",
-   "portfolio_usd": 12987804,
+   "portfolio_usd": 12987805,
    "recent_trades": [
     {
      "amountLabel": "$50,001 - $100,000",
@@ -62705,18 +62735,18 @@
    "district": "VA08",
    "global": {
     "bench": 0.1881,
-    "excess": -0.0205,
-    "excess_delayed": -0.0244,
+    "excess": -0.0202,
+    "excess_delayed": -0.0241,
     "invested": 1576694,
-    "ret": 0.1676,
-    "ret_delayed": 0.1768,
+    "ret": 0.1679,
+    "ret_delayed": 0.177,
     "trades": 362
    },
    "last_disclosure": "2022-04-01",
    "name": "Donald S. Beyer, Jr.",
    "overlap_pct_12m": null,
    "party": "D",
-   "portfolio_usd": 440160,
+   "portfolio_usd": 440593,
    "recent_trades": [
     {
      "amountLabel": "$1,001 - $15,000",
@@ -63115,11 +63145,11 @@
     },
     {
      "ticker": "LVMUY",
-     "value": 24926
+     "value": 24893
     },
     {
      "ticker": "FANUF",
-     "value": 22796
+     "value": 23464
     },
     {
      "ticker": "TJX",
@@ -63296,7 +63326,7 @@
    "name": "Mikie Sherrill",
    "overlap_pct_12m": null,
    "party": "D",
-   "portfolio_usd": 38123,
+   "portfolio_usd": 38608,
    "recent_trades": [
     {
      "amountLabel": "$250,001 - $500,000",
@@ -63664,7 +63694,7 @@
    "top_positions": [
     {
      "ticker": "LLDTF",
-     "value": 13824
+     "value": 14309
     },
     {
      "ticker": "CVS",
@@ -65588,7 +65618,7 @@
    "checks": {
     "active": false,
     "beats_index": false,
-    "copyable": true,
+    "copyable": null,
     "history": true,
     "portfolio": true
    },
@@ -65619,7 +65649,7 @@
    },
    "last_disclosure": "2025-12-22",
    "name": "Robert P. Bresnahan, Jr.",
-   "overlap_pct_12m": 0.0,
+   "overlap_pct_12m": null,
    "party": "R",
    "portfolio_usd": 2294387,
    "recent_trades": [
@@ -66034,7 +66064,7 @@
     "excess": null,
     "excess_delayed": null,
     "gap": null,
-    "median_lag_days": 11,
+    "median_lag_days": null,
     "ret": null,
     "ret_delayed": null,
     "trades": 0
@@ -67940,7 +67970,7 @@
    "name": "John W. Hickenlooper",
    "overlap_pct_12m": 0.143,
    "party": "D",
-   "portfolio_usd": 2979675,
+   "portfolio_usd": 2979676,
    "recent_trades": [
     {
      "amountLabel": "$100,001 - $250,000",
@@ -70450,14 +70480,14 @@
     "excess_delayed": -0.0266,
     "invested": 2113755,
     "ret": 0.0902,
-    "ret_delayed": 0.0,
+    "ret_delayed": 0.0001,
     "trades": 428
    },
    "last_disclosure": "2026-05-18",
    "name": "Val T. Hoyle",
    "overlap_pct_12m": null,
    "party": "D",
-   "portfolio_usd": 855238,
+   "portfolio_usd": 855255,
    "recent_trades": [
     {
      "amountLabel": "$1,001 - $15,000",
@@ -70925,9 +70955,9 @@
    },
    "last_disclosure": "2026-11-05",
    "name": "Josh Gottheimer",
-   "overlap_pct_12m": 0.472,
+   "overlap_pct_12m": 0.475,
    "party": "D",
-   "portfolio_usd": 815409,
+   "portfolio_usd": 815394,
    "recent_trades": [
     {
      "amountLabel": "$1,001 - $15,000",
@@ -72579,14 +72609,14 @@
     "excess_delayed": -0.0875,
     "invested": 913108,
     "ret": 0.1317,
-    "ret_delayed": 0.1795,
+    "ret_delayed": 0.1796,
     "trades": 184
    },
    "last_disclosure": "2023-06-06",
    "name": "Zoe Lofgren",
    "overlap_pct_12m": null,
    "party": "D",
-   "portfolio_usd": 457474,
+   "portfolio_usd": 457476,
    "recent_trades": [
     {
      "amountLabel": "$1,001 - $15,000",
@@ -73069,7 +73099,7 @@
    "name": "Sheldon Whitehouse",
    "overlap_pct_12m": 0.559,
    "party": "D",
-   "portfolio_usd": 2705316,
+   "portfolio_usd": 2705415,
    "recent_trades": [
     {
      "amountLabel": "$15,001 - $50,000",
@@ -73467,7 +73497,7 @@
     },
     {
      "ticker": "SIEGY",
-     "value": 98370
+     "value": 98469
     },
     {
      "ticker": "T",
@@ -75325,18 +75355,18 @@
    "district": "TX10",
    "global": {
     "bench": 0.0474,
-    "excess": -0.1129,
-    "excess_delayed": -0.0763,
+    "excess": -0.1137,
+    "excess_delayed": -0.077,
     "invested": 8213745,
-    "ret": -0.0656,
-    "ret_delayed": -0.0371,
+    "ret": -0.0663,
+    "ret_delayed": -0.0378,
     "trades": 286
    },
    "last_disclosure": "2026-07-13",
    "name": "Michael T. McCaul",
    "overlap_pct_12m": 0.253,
    "party": "R",
-   "portfolio_usd": 7164962,
+   "portfolio_usd": 7159006,
    "recent_trades": [
     {
      "amountLabel": "$1,001 - $15,000",
@@ -78967,7 +78997,7 @@
    },
    "last_disclosure": "2026-10-02",
    "name": "Cleo Fields",
-   "overlap_pct_12m": 0.065,
+   "overlap_pct_12m": 0.077,
    "party": "D",
    "portfolio_usd": 23175053,
    "recent_trades": [
@@ -79400,14 +79430,14 @@
     "real_estate_construction"
    ],
    "year": {
-    "bench": 0.0306,
-    "excess": -0.0267,
-    "excess_delayed": -0.0033,
-    "gap": 0.0193,
-    "median_lag_days": 18,
-    "ret": 0.0039,
-    "ret_delayed": 0.0232,
-    "trades": 39
+    "bench": 0.03,
+    "excess": -0.0066,
+    "excess_delayed": 0.0192,
+    "gap": 0.0184,
+    "median_lag_days": 21,
+    "ret": 0.0234,
+    "ret_delayed": 0.0418,
+    "trades": 36
    }
   },
   {
@@ -80923,7 +80953,7 @@
    "district": "AL",
    "global": {
     "bench": 0.3124,
-    "excess": -0.1713,
+    "excess": -0.1712,
     "excess_delayed": 0.1769,
     "invested": 1481547,
     "ret": 0.1412,
@@ -80934,7 +80964,7 @@
    "name": "Tommy Tuberville",
    "overlap_pct_12m": 0.129,
    "party": "R",
-   "portfolio_usd": 1261530,
+   "portfolio_usd": 1261599,
    "recent_trades": [
     {
      "amountLabel": "$15,001 - $50,000",
@@ -81310,7 +81340,7 @@
     },
     {
      "ticker": "RYCEY",
-     "value": 113321
+     "value": 113383
     },
     {
      "ticker": "SBLK",
@@ -81874,7 +81904,7 @@
    },
    "last_disclosure": "2026-11-05",
    "name": "Shelley Moore Capito",
-   "overlap_pct_12m": 0.667,
+   "overlap_pct_12m": 0.69,
    "party": "R",
    "portfolio_usd": 2681524,
    "recent_trades": [
@@ -83250,6 +83280,321 @@
    }
   },
   {
+   "chamber": "senate",
+   "checks": {
+    "active": false,
+    "beats_index": false,
+    "copyable": true,
+    "history": true,
+    "portfolio": false
+   },
+   "committees": [],
+   "coverage_start": "2022-06-30",
+   "district": "SC",
+   "global": {
+    "bench": 0.1657,
+    "excess": -0.1749,
+    "excess_delayed": -0.1547,
+    "invested": 337506,
+    "ret": -0.0092,
+    "ret_delayed": -0.0125,
+    "trades": 6
+   },
+   "last_disclosure": "2026-01-06",
+   "name": "Lindsey Graham",
+   "overlap_pct_12m": 0.0,
+   "party": "R",
+   "portfolio_usd": 334406,
+   "recent_trades": [
+    {
+     "amountLabel": "$15,001 - $50,000",
+     "assetDescription": "iShares iBonds Dec 2025 Term Corporate ETF",
+     "assetType": "ETF",
+     "disclosureDate": "2026-01-06",
+     "overlap": false,
+     "owner": "Self",
+     "sectors": [],
+     "sourceLink": "https://efdsearch.senate.gov/search/view/ptr/89777dd7-42ff-4095-bc54-7204a14232d4/",
+     "ticker": "IBDQ",
+     "transactionDate": "2025-12-18",
+     "type": "Sale"
+    },
+    {
+     "amountLabel": "$15,001 - $50,000",
+     "assetDescription": "Invesco BulletShares 2026 Corporate Bond ETF",
+     "assetType": "Stock",
+     "disclosureDate": "2026-01-05",
+     "overlap": false,
+     "owner": "Self",
+     "sectors": [],
+     "sourceLink": "https://efdsearch.senate.gov/search/view/ptr/89777dd7-42ff-4095-bc54-7204a14232d4/",
+     "ticker": "BSCQ",
+     "transactionDate": "2025-12-31",
+     "type": "Purchase"
+    },
+    {
+     "amountLabel": "$15,001 - $50,000",
+     "assetDescription": "Dec 2025 Term Corp Ishares Ibonds ETF",
+     "assetType": "Stock",
+     "disclosureDate": "2026-01-05",
+     "overlap": false,
+     "owner": "Self",
+     "sectors": [],
+     "sourceLink": "https://efdsearch.senate.gov/search/view/ptr/89777dd7-42ff-4095-bc54-7204a14232d4/",
+     "ticker": "IBDQ",
+     "transactionDate": "2025-12-18",
+     "type": "Other"
+    },
+    {
+     "amountLabel": "$15,001 - $50,000",
+     "assetDescription": "Invesco BulletShares 2025 Corporate Bond ETF",
+     "assetType": "Stock",
+     "disclosureDate": "2026-01-05",
+     "overlap": false,
+     "owner": "Self",
+     "sectors": [],
+     "sourceLink": "https://efdsearch.senate.gov/search/view/ptr/89777dd7-42ff-4095-bc54-7204a14232d4/",
+     "ticker": "BSCP",
+     "transactionDate": "2025-12-17",
+     "type": "Other"
+    },
+    {
+     "amountLabel": "$100,001 - $250,000",
+     "assetDescription": "VANGUARD US GROWTH FUND",
+     "assetType": "ETF",
+     "disclosureDate": "2025-12-01",
+     "overlap": false,
+     "owner": "Self",
+     "sectors": [],
+     "sourceLink": "https://efdsearch.senate.gov/search/view/ptr/8a072cb0-269a-47d2-a859-c2d730c94064/",
+     "ticker": "VWUSX",
+     "transactionDate": "2025-11-06",
+     "type": "Sale"
+    },
+    {
+     "amountLabel": "$100,001 - $250,000",
+     "assetDescription": "VANGUARD US GROWTH FUND",
+     "assetType": "ETF",
+     "disclosureDate": "2025-12-01",
+     "overlap": false,
+     "owner": "Self",
+     "sectors": [],
+     "sourceLink": "https://efdsearch.senate.gov/search/view/ptr/8a072cb0-269a-47d2-a859-c2d730c94064/",
+     "ticker": "VWUSX",
+     "transactionDate": "2025-11-06",
+     "type": "Purchase"
+    },
+    {
+     "amountLabel": "$100,001 - $250,000",
+     "assetDescription": "Vanguard U.S. Growth Fund Admiral Shares",
+     "assetType": "Stock",
+     "disclosureDate": "2025-11-30",
+     "overlap": false,
+     "owner": "Self",
+     "sectors": [],
+     "sourceLink": "https://efdsearch.senate.gov/search/view/ptr/8a072cb0-269a-47d2-a859-c2d730c94064/",
+     "ticker": "VWUAX",
+     "transactionDate": "2025-11-06",
+     "type": "Purchase"
+    },
+    {
+     "amountLabel": "$100,001 - $250,000",
+     "assetDescription": "Vanguard U.S. Growth Fund",
+     "assetType": "Stock",
+     "disclosureDate": "2025-11-30",
+     "overlap": false,
+     "owner": "Self",
+     "sectors": [],
+     "sourceLink": "https://efdsearch.senate.gov/search/view/ptr/8a072cb0-269a-47d2-a859-c2d730c94064/",
+     "ticker": "VWUSX",
+     "transactionDate": "2025-11-06",
+     "type": "Other"
+    },
+    {
+     "amountLabel": "$15,001 - $50,000",
+     "assetDescription": "BONDBLOXX B O Y T D US T ETF",
+     "assetType": "ETF",
+     "disclosureDate": "2025-07-14",
+     "overlap": false,
+     "owner": "Self",
+     "sectors": [],
+     "sourceLink": "https://efdsearch.senate.gov/search/view/ptr/cbd337a9-544b-45df-81cf-00b0f5df95b8/",
+     "ticker": "XONE",
+     "transactionDate": "2025-06-30",
+     "type": "Purchase"
+    },
+    {
+     "amountLabel": "$15,001 - $50,000",
+     "assetDescription": "INVESCO BULLETSHARES 2031 CORPORATE BOND ETF",
+     "assetType": "ETF",
+     "disclosureDate": "2025-07-14",
+     "overlap": false,
+     "owner": "Self",
+     "sectors": [],
+     "sourceLink": "https://efdsearch.senate.gov/search/view/ptr/cbd337a9-544b-45df-81cf-00b0f5df95b8/",
+     "ticker": "BSCV",
+     "transactionDate": "2025-06-30",
+     "type": "Purchase"
+    },
+    {
+     "amountLabel": "$15,001 - $50,000",
+     "assetDescription": "Invesco BulletShares 2031 Corporate Bond ETF",
+     "assetType": "Stock",
+     "disclosureDate": "2025-07-13",
+     "overlap": false,
+     "owner": "Self",
+     "sectors": [],
+     "sourceLink": "https://efdsearch.senate.gov/search/view/ptr/cbd337a9-544b-45df-81cf-00b0f5df95b8/",
+     "ticker": "BSCV",
+     "transactionDate": "2025-06-30",
+     "type": "Purchase"
+    },
+    {
+     "amountLabel": "$15,001 - $50,000",
+     "assetDescription": "Boxx One Year Target Duration ETF",
+     "assetType": "Stock",
+     "disclosureDate": "2025-07-13",
+     "overlap": false,
+     "owner": "Self",
+     "sectors": [],
+     "sourceLink": "https://efdsearch.senate.gov/search/view/ptr/cbd337a9-544b-45df-81cf-00b0f5df95b8/",
+     "ticker": "XONE",
+     "transactionDate": "2025-06-30",
+     "type": "Purchase"
+    },
+    {
+     "amountLabel": "$15,001 - $50,000",
+     "assetDescription": "Wisdomtree Floating Rate Treasury Fund",
+     "assetType": "Stock",
+     "disclosureDate": "2024-05-07",
+     "overlap": false,
+     "owner": "Self",
+     "sectors": [],
+     "sourceLink": "https://efdsearch.senate.gov/search/view/ptr/950138d9-644e-4216-9e64-46b6f1520074/",
+     "ticker": "USFR",
+     "transactionDate": "2023-12-28",
+     "type": "Purchase"
+    },
+    {
+     "amountLabel": "$15,001 - $50,000",
+     "assetDescription": "Vanguard Div Appreciation ETF",
+     "assetType": "Stock",
+     "disclosureDate": "2024-05-07",
+     "overlap": false,
+     "owner": "Self",
+     "sectors": [],
+     "sourceLink": "https://efdsearch.senate.gov/search/view/ptr/950138d9-644e-4216-9e64-46b6f1520074/",
+     "ticker": "VIG",
+     "transactionDate": "2023-12-28",
+     "type": "Other"
+    },
+    {
+     "amountLabel": "$15,001 - $50,000",
+     "assetDescription": "Vanguard Div Appreciation ETF",
+     "assetType": "Stock",
+     "disclosureDate": "2024-01-25",
+     "overlap": false,
+     "owner": "Self",
+     "sectors": [],
+     "sourceLink": "https://efdsearch.senate.gov/search/view/ptr/756a764d-8cb4-40e7-8a85-5be91a1b7796/",
+     "ticker": "VIG",
+     "transactionDate": "2024-01-26",
+     "type": "Other"
+    },
+    {
+     "amountLabel": "$15,001 - $50,000",
+     "assetDescription": "Wisdomtree Floating Rate Treasury Fund",
+     "assetType": "Stock",
+     "disclosureDate": "2024-01-25",
+     "overlap": false,
+     "owner": "Self",
+     "sectors": [],
+     "sourceLink": "https://efdsearch.senate.gov/search/view/ptr/756a764d-8cb4-40e7-8a85-5be91a1b7796/",
+     "ticker": "USFR",
+     "transactionDate": "2024-01-26",
+     "type": "Purchase"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "iShares iBonds Dec 2023 Term Corporate ETF",
+     "assetType": "Stock",
+     "disclosureDate": "2022-07-12",
+     "overlap": false,
+     "owner": "Self",
+     "sectors": [],
+     "sourceLink": "https://efdsearch.senate.gov/search/view/ptr/5bbb799a-4bef-46a5-863a-eeaad0574157/",
+     "ticker": "IBDO",
+     "transactionDate": "2022-06-30",
+     "type": "Purchase"
+    },
+    {
+     "amountLabel": "$15,001 - $50,000",
+     "assetDescription": "iShares iBonds Dec 2025 Term Corporate ETF",
+     "assetType": "Stock",
+     "disclosureDate": "2022-07-12",
+     "overlap": false,
+     "owner": "Self",
+     "sectors": [],
+     "sourceLink": "https://efdsearch.senate.gov/search/view/ptr/5bbb799a-4bef-46a5-863a-eeaad0574157/",
+     "ticker": "IBDQ",
+     "transactionDate": "2022-06-30",
+     "type": "Purchase"
+    },
+    {
+     "amountLabel": "$15,001 - $50,000",
+     "assetDescription": "Vanguard Short-Term Inflation-Protected Securities",
+     "assetType": "Stock",
+     "disclosureDate": "2022-07-12",
+     "overlap": false,
+     "owner": "Self",
+     "sectors": [],
+     "sourceLink": "https://efdsearch.senate.gov/search/view/ptr/5bbb799a-4bef-46a5-863a-eeaad0574157/",
+     "ticker": "VTIP",
+     "transactionDate": "2022-06-30",
+     "type": "Other"
+    }
+   ],
+   "selected": false,
+   "skipped_trades": 2,
+   "slug": "lindsey-o-graham",
+   "top_positions": [
+    {
+     "ticker": "VWUAX",
+     "value": 159215
+    },
+    {
+     "ticker": "USFR",
+     "value": 73971
+    },
+    {
+     "ticker": "XONE",
+     "value": 34047
+    },
+    {
+     "ticker": "BSCQ",
+     "value": 33685
+    },
+    {
+     "ticker": "BSCV",
+     "value": 33488
+    }
+   ],
+   "tracefour_url": "https://tracefour.com/congress/lindsey-o-graham",
+   "truncated": false,
+   "unknown_type_pct": 0.316,
+   "watched_sectors": [],
+   "year": {
+    "bench": 0.0423,
+    "excess": -0.0059,
+    "excess_delayed": 0.0026,
+    "gap": 0.0003,
+    "median_lag_days": 5,
+    "ret": 0.0364,
+    "ret_delayed": 0.0362,
+    "trades": 1
+   }
+  },
+  {
    "chamber": "house",
    "checks": {
     "active": false,
@@ -83979,321 +84324,6 @@
     "median_lag_days": 36,
     "ret": -0.1044,
     "ret_delayed": -0.3295,
-    "trades": 1
-   }
-  },
-  {
-   "chamber": "senate",
-   "checks": {
-    "active": false,
-    "beats_index": false,
-    "copyable": true,
-    "history": true,
-    "portfolio": false
-   },
-   "committees": [],
-   "coverage_start": "2022-06-30",
-   "district": "SC",
-   "global": {
-    "bench": 0.1657,
-    "excess": -0.1812,
-    "excess_delayed": -0.161,
-    "invested": 337506,
-    "ret": -0.0155,
-    "ret_delayed": -0.0188,
-    "trades": 6
-   },
-   "last_disclosure": "2026-01-06",
-   "name": "Lindsey Graham",
-   "overlap_pct_12m": 0.0,
-   "party": "R",
-   "portfolio_usd": 332281,
-   "recent_trades": [
-    {
-     "amountLabel": "$15,001 - $50,000",
-     "assetDescription": "iShares iBonds Dec 2025 Term Corporate ETF",
-     "assetType": "ETF",
-     "disclosureDate": "2026-01-06",
-     "overlap": false,
-     "owner": "Self",
-     "sectors": [],
-     "sourceLink": "https://efdsearch.senate.gov/search/view/ptr/89777dd7-42ff-4095-bc54-7204a14232d4/",
-     "ticker": "IBDQ",
-     "transactionDate": "2025-12-18",
-     "type": "Sale"
-    },
-    {
-     "amountLabel": "$15,001 - $50,000",
-     "assetDescription": "Invesco BulletShares 2026 Corporate Bond ETF",
-     "assetType": "Stock",
-     "disclosureDate": "2026-01-05",
-     "overlap": false,
-     "owner": "Self",
-     "sectors": [],
-     "sourceLink": "https://efdsearch.senate.gov/search/view/ptr/89777dd7-42ff-4095-bc54-7204a14232d4/",
-     "ticker": "BSCQ",
-     "transactionDate": "2025-12-31",
-     "type": "Purchase"
-    },
-    {
-     "amountLabel": "$15,001 - $50,000",
-     "assetDescription": "Dec 2025 Term Corp Ishares Ibonds ETF",
-     "assetType": "Stock",
-     "disclosureDate": "2026-01-05",
-     "overlap": false,
-     "owner": "Self",
-     "sectors": [],
-     "sourceLink": "https://efdsearch.senate.gov/search/view/ptr/89777dd7-42ff-4095-bc54-7204a14232d4/",
-     "ticker": "IBDQ",
-     "transactionDate": "2025-12-18",
-     "type": "Other"
-    },
-    {
-     "amountLabel": "$15,001 - $50,000",
-     "assetDescription": "Invesco BulletShares 2025 Corporate Bond ETF",
-     "assetType": "Stock",
-     "disclosureDate": "2026-01-05",
-     "overlap": false,
-     "owner": "Self",
-     "sectors": [],
-     "sourceLink": "https://efdsearch.senate.gov/search/view/ptr/89777dd7-42ff-4095-bc54-7204a14232d4/",
-     "ticker": "BSCP",
-     "transactionDate": "2025-12-17",
-     "type": "Other"
-    },
-    {
-     "amountLabel": "$100,001 - $250,000",
-     "assetDescription": "VANGUARD US GROWTH FUND",
-     "assetType": "ETF",
-     "disclosureDate": "2025-12-01",
-     "overlap": false,
-     "owner": "Self",
-     "sectors": [],
-     "sourceLink": "https://efdsearch.senate.gov/search/view/ptr/8a072cb0-269a-47d2-a859-c2d730c94064/",
-     "ticker": "VWUSX",
-     "transactionDate": "2025-11-06",
-     "type": "Sale"
-    },
-    {
-     "amountLabel": "$100,001 - $250,000",
-     "assetDescription": "VANGUARD US GROWTH FUND",
-     "assetType": "ETF",
-     "disclosureDate": "2025-12-01",
-     "overlap": false,
-     "owner": "Self",
-     "sectors": [],
-     "sourceLink": "https://efdsearch.senate.gov/search/view/ptr/8a072cb0-269a-47d2-a859-c2d730c94064/",
-     "ticker": "VWUSX",
-     "transactionDate": "2025-11-06",
-     "type": "Purchase"
-    },
-    {
-     "amountLabel": "$100,001 - $250,000",
-     "assetDescription": "Vanguard U.S. Growth Fund Admiral Shares",
-     "assetType": "Stock",
-     "disclosureDate": "2025-11-30",
-     "overlap": false,
-     "owner": "Self",
-     "sectors": [],
-     "sourceLink": "https://efdsearch.senate.gov/search/view/ptr/8a072cb0-269a-47d2-a859-c2d730c94064/",
-     "ticker": "VWUAX",
-     "transactionDate": "2025-11-06",
-     "type": "Purchase"
-    },
-    {
-     "amountLabel": "$100,001 - $250,000",
-     "assetDescription": "Vanguard U.S. Growth Fund",
-     "assetType": "Stock",
-     "disclosureDate": "2025-11-30",
-     "overlap": false,
-     "owner": "Self",
-     "sectors": [],
-     "sourceLink": "https://efdsearch.senate.gov/search/view/ptr/8a072cb0-269a-47d2-a859-c2d730c94064/",
-     "ticker": "VWUSX",
-     "transactionDate": "2025-11-06",
-     "type": "Other"
-    },
-    {
-     "amountLabel": "$15,001 - $50,000",
-     "assetDescription": "BONDBLOXX B O Y T D US T ETF",
-     "assetType": "ETF",
-     "disclosureDate": "2025-07-14",
-     "overlap": false,
-     "owner": "Self",
-     "sectors": [],
-     "sourceLink": "https://efdsearch.senate.gov/search/view/ptr/cbd337a9-544b-45df-81cf-00b0f5df95b8/",
-     "ticker": "XONE",
-     "transactionDate": "2025-06-30",
-     "type": "Purchase"
-    },
-    {
-     "amountLabel": "$15,001 - $50,000",
-     "assetDescription": "INVESCO BULLETSHARES 2031 CORPORATE BOND ETF",
-     "assetType": "ETF",
-     "disclosureDate": "2025-07-14",
-     "overlap": false,
-     "owner": "Self",
-     "sectors": [],
-     "sourceLink": "https://efdsearch.senate.gov/search/view/ptr/cbd337a9-544b-45df-81cf-00b0f5df95b8/",
-     "ticker": "BSCV",
-     "transactionDate": "2025-06-30",
-     "type": "Purchase"
-    },
-    {
-     "amountLabel": "$15,001 - $50,000",
-     "assetDescription": "Invesco BulletShares 2031 Corporate Bond ETF",
-     "assetType": "Stock",
-     "disclosureDate": "2025-07-13",
-     "overlap": false,
-     "owner": "Self",
-     "sectors": [],
-     "sourceLink": "https://efdsearch.senate.gov/search/view/ptr/cbd337a9-544b-45df-81cf-00b0f5df95b8/",
-     "ticker": "BSCV",
-     "transactionDate": "2025-06-30",
-     "type": "Purchase"
-    },
-    {
-     "amountLabel": "$15,001 - $50,000",
-     "assetDescription": "Boxx One Year Target Duration ETF",
-     "assetType": "Stock",
-     "disclosureDate": "2025-07-13",
-     "overlap": false,
-     "owner": "Self",
-     "sectors": [],
-     "sourceLink": "https://efdsearch.senate.gov/search/view/ptr/cbd337a9-544b-45df-81cf-00b0f5df95b8/",
-     "ticker": "XONE",
-     "transactionDate": "2025-06-30",
-     "type": "Purchase"
-    },
-    {
-     "amountLabel": "$15,001 - $50,000",
-     "assetDescription": "Wisdomtree Floating Rate Treasury Fund",
-     "assetType": "Stock",
-     "disclosureDate": "2024-05-07",
-     "overlap": false,
-     "owner": "Self",
-     "sectors": [],
-     "sourceLink": "https://efdsearch.senate.gov/search/view/ptr/950138d9-644e-4216-9e64-46b6f1520074/",
-     "ticker": "USFR",
-     "transactionDate": "2023-12-28",
-     "type": "Purchase"
-    },
-    {
-     "amountLabel": "$15,001 - $50,000",
-     "assetDescription": "Vanguard Div Appreciation ETF",
-     "assetType": "Stock",
-     "disclosureDate": "2024-05-07",
-     "overlap": false,
-     "owner": "Self",
-     "sectors": [],
-     "sourceLink": "https://efdsearch.senate.gov/search/view/ptr/950138d9-644e-4216-9e64-46b6f1520074/",
-     "ticker": "VIG",
-     "transactionDate": "2023-12-28",
-     "type": "Other"
-    },
-    {
-     "amountLabel": "$15,001 - $50,000",
-     "assetDescription": "Vanguard Div Appreciation ETF",
-     "assetType": "Stock",
-     "disclosureDate": "2024-01-25",
-     "overlap": false,
-     "owner": "Self",
-     "sectors": [],
-     "sourceLink": "https://efdsearch.senate.gov/search/view/ptr/756a764d-8cb4-40e7-8a85-5be91a1b7796/",
-     "ticker": "VIG",
-     "transactionDate": "2024-01-26",
-     "type": "Other"
-    },
-    {
-     "amountLabel": "$15,001 - $50,000",
-     "assetDescription": "Wisdomtree Floating Rate Treasury Fund",
-     "assetType": "Stock",
-     "disclosureDate": "2024-01-25",
-     "overlap": false,
-     "owner": "Self",
-     "sectors": [],
-     "sourceLink": "https://efdsearch.senate.gov/search/view/ptr/756a764d-8cb4-40e7-8a85-5be91a1b7796/",
-     "ticker": "USFR",
-     "transactionDate": "2024-01-26",
-     "type": "Purchase"
-    },
-    {
-     "amountLabel": "$1,001 - $15,000",
-     "assetDescription": "iShares iBonds Dec 2023 Term Corporate ETF",
-     "assetType": "Stock",
-     "disclosureDate": "2022-07-12",
-     "overlap": false,
-     "owner": "Self",
-     "sectors": [],
-     "sourceLink": "https://efdsearch.senate.gov/search/view/ptr/5bbb799a-4bef-46a5-863a-eeaad0574157/",
-     "ticker": "IBDO",
-     "transactionDate": "2022-06-30",
-     "type": "Purchase"
-    },
-    {
-     "amountLabel": "$15,001 - $50,000",
-     "assetDescription": "iShares iBonds Dec 2025 Term Corporate ETF",
-     "assetType": "Stock",
-     "disclosureDate": "2022-07-12",
-     "overlap": false,
-     "owner": "Self",
-     "sectors": [],
-     "sourceLink": "https://efdsearch.senate.gov/search/view/ptr/5bbb799a-4bef-46a5-863a-eeaad0574157/",
-     "ticker": "IBDQ",
-     "transactionDate": "2022-06-30",
-     "type": "Purchase"
-    },
-    {
-     "amountLabel": "$15,001 - $50,000",
-     "assetDescription": "Vanguard Short-Term Inflation-Protected Securities",
-     "assetType": "Stock",
-     "disclosureDate": "2022-07-12",
-     "overlap": false,
-     "owner": "Self",
-     "sectors": [],
-     "sourceLink": "https://efdsearch.senate.gov/search/view/ptr/5bbb799a-4bef-46a5-863a-eeaad0574157/",
-     "ticker": "VTIP",
-     "transactionDate": "2022-06-30",
-     "type": "Other"
-    }
-   ],
-   "selected": false,
-   "skipped_trades": 2,
-   "slug": "lindsey-o-graham",
-   "top_positions": [
-    {
-     "ticker": "VWUAX",
-     "value": 157090
-    },
-    {
-     "ticker": "USFR",
-     "value": 73971
-    },
-    {
-     "ticker": "XONE",
-     "value": 34047
-    },
-    {
-     "ticker": "BSCQ",
-     "value": 33685
-    },
-    {
-     "ticker": "BSCV",
-     "value": 33488
-    }
-   ],
-   "tracefour_url": "https://tracefour.com/congress/lindsey-o-graham",
-   "truncated": false,
-   "unknown_type_pct": 0.316,
-   "watched_sectors": [],
-   "year": {
-    "bench": 0.0423,
-    "excess": -0.0059,
-    "excess_delayed": 0.0026,
-    "gap": 0.0003,
-    "median_lag_days": 5,
-    "ret": 0.0364,
-    "ret_delayed": 0.0362,
     "trades": 1
    }
   },
@@ -90599,7 +90629,7 @@
    "name": "Susie Lee",
    "overlap_pct_12m": 0.0,
    "party": "D",
-   "portfolio_usd": 1213230,
+   "portfolio_usd": 1213225,
    "recent_trades": [
     {
      "amountLabel": "$1,001 - $15,000",
@@ -91870,7 +91900,7 @@
    "name": "Steve Cohen",
    "overlap_pct_12m": 0.182,
    "party": "D",
-   "portfolio_usd": 891883,
+   "portfolio_usd": 891882,
    "recent_trades": [
     {
      "amountLabel": "$1,001 - $15,000",
@@ -92266,7 +92296,7 @@
     },
     {
      "ticker": "DURA",
-     "value": 46694
+     "value": 46693
     }
    ],
    "tracefour_url": "https://tracefour.com/congress/steve-cohen",
@@ -93725,463 +93755,6 @@
     "beats_index": false,
     "copyable": null,
     "history": true,
-    "portfolio": false
-   },
-   "committees": [
-    {
-     "code": "HSWM",
-     "name": "House Committee on Ways and Means"
-    }
-   ],
-   "coverage_start": "2017-07-11",
-   "district": "FL04",
-   "global": {
-    "bench": 0.5682,
-    "excess": -0.3865,
-    "excess_delayed": -0.3509,
-    "invested": 280532,
-    "ret": 0.1817,
-    "ret_delayed": 0.1257,
-    "trades": 61
-   },
-   "last_disclosure": "2023-08-02",
-   "name": "John H. Rutherford",
-   "overlap_pct_12m": null,
-   "party": "R",
-   "portfolio_usd": 258989,
-   "recent_trades": [
-    {
-     "amountLabel": "$1,001 - $15,000",
-     "assetDescription": "DNB ASA SP/ADR",
-     "assetType": "Stock",
-     "disclosureDate": "2023-08-02",
-     "overlap": false,
-     "owner": "Other",
-     "sectors": [],
-     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2023/20023426.pdf",
-     "ticker": "DNBBY",
-     "transactionDate": "2022-03-16",
-     "type": "Sale"
-    },
-    {
-     "amountLabel": "$1,001 - $15,000",
-     "assetDescription": "NN GROUP NV UNSP/ADR",
-     "assetType": "Stock",
-     "disclosureDate": "2023-08-02",
-     "overlap": false,
-     "owner": "Other",
-     "sectors": [],
-     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2023/20023426.pdf",
-     "ticker": "NNGRY",
-     "transactionDate": "2022-03-16",
-     "type": "Sale"
-    },
-    {
-     "amountLabel": "$1,001 - $15,000",
-     "assetDescription": "Dow Inc",
-     "assetType": "Stock",
-     "disclosureDate": "2022-04-19",
-     "overlap": false,
-     "owner": "Other",
-     "sectors": [
-      "materials_mining"
-     ],
-     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20020828.pdf",
-     "ticker": "DOW",
-     "transactionDate": "2022-03-23",
-     "type": "Sale"
-    },
-    {
-     "amountLabel": "$1,001 - $15,000",
-     "assetDescription": "Intel Corp",
-     "assetType": "Stock",
-     "disclosureDate": "2022-04-19",
-     "overlap": false,
-     "owner": "Other",
-     "sectors": [
-      "tech"
-     ],
-     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20020828.pdf",
-     "ticker": "INTC",
-     "transactionDate": "2022-03-16",
-     "type": "Sale"
-    },
-    {
-     "amountLabel": "$1,001 - $15,000",
-     "assetDescription": "Johnson & Johnson",
-     "assetType": "Stock",
-     "disclosureDate": "2022-04-19",
-     "overlap": true,
-     "owner": "Other",
-     "sectors": [
-      "health"
-     ],
-     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20020828.pdf",
-     "ticker": "JNJ",
-     "transactionDate": "2022-03-16",
-     "type": "Sale"
-    },
-    {
-     "amountLabel": "$1,001 - $15,000",
-     "assetDescription": "KeyCorp",
-     "assetType": "Stock",
-     "disclosureDate": "2022-04-19",
-     "overlap": true,
-     "owner": "Other",
-     "sectors": [
-      "finance"
-     ],
-     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20020828.pdf",
-     "ticker": "KEY",
-     "transactionDate": "2022-03-16",
-     "type": "Sale"
-    },
-    {
-     "amountLabel": "$1,001 - $15,000",
-     "assetDescription": "Kinder Morgan Inc",
-     "assetType": "Stock",
-     "disclosureDate": "2022-04-19",
-     "overlap": false,
-     "owner": "Other",
-     "sectors": [
-      "energy",
-      "utilities"
-     ],
-     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20020828.pdf",
-     "ticker": "KMI",
-     "transactionDate": "2022-03-16",
-     "type": "Sale"
-    },
-    {
-     "amountLabel": "$1,001 - $15,000",
-     "assetDescription": "McDonald's Corp",
-     "assetType": "Stock",
-     "disclosureDate": "2022-04-19",
-     "overlap": false,
-     "owner": "Other",
-     "sectors": [
-      "retail_consumer"
-     ],
-     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20020828.pdf",
-     "ticker": "MCD",
-     "transactionDate": "2022-03-16",
-     "type": "Sale"
-    },
-    {
-     "amountLabel": "$1,001 - $15,000",
-     "assetDescription": "Medtronic PLC",
-     "assetType": "Stock",
-     "disclosureDate": "2022-04-19",
-     "overlap": true,
-     "owner": "Other",
-     "sectors": [
-      "health"
-     ],
-     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20020828.pdf",
-     "ticker": "MDT",
-     "transactionDate": "2022-03-16",
-     "type": "Sale"
-    },
-    {
-     "amountLabel": "$1,001 - $15,000",
-     "assetDescription": "Merck & Co Inc",
-     "assetType": "Stock",
-     "disclosureDate": "2022-04-19",
-     "overlap": true,
-     "owner": "Other",
-     "sectors": [
-      "health"
-     ],
-     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20020828.pdf",
-     "ticker": "MRK",
-     "transactionDate": "2022-03-16",
-     "type": "Sale"
-    },
-    {
-     "amountLabel": "$1,001 - $15,000",
-     "assetDescription": "Caterpillar Inc",
-     "assetType": "Stock",
-     "disclosureDate": "2022-04-19",
-     "overlap": false,
-     "owner": "Other",
-     "sectors": [
-      "industrial"
-     ],
-     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20020828.pdf",
-     "ticker": "CAT",
-     "transactionDate": "2022-03-16",
-     "type": "Sale"
-    },
-    {
-     "amountLabel": "$1,001 - $15,000",
-     "assetDescription": "Broadcom Inc",
-     "assetType": "Stock",
-     "disclosureDate": "2022-04-19",
-     "overlap": false,
-     "owner": "Other",
-     "sectors": [
-      "tech"
-     ],
-     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20020828.pdf",
-     "ticker": "AVGO",
-     "transactionDate": "2022-03-16",
-     "type": "Sale"
-    },
-    {
-     "amountLabel": "$1,001 - $15,000",
-     "assetDescription": "Chevron Corp",
-     "assetType": "Stock",
-     "disclosureDate": "2022-04-19",
-     "overlap": false,
-     "owner": "Other",
-     "sectors": [
-      "energy"
-     ],
-     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20020828.pdf",
-     "ticker": "CVX",
-     "transactionDate": "2022-03-16",
-     "type": "Sale"
-    },
-    {
-     "amountLabel": "$1,001 - $15,000",
-     "assetDescription": "Prologis Inc",
-     "assetType": "Stock",
-     "disclosureDate": "2022-04-19",
-     "overlap": true,
-     "owner": "Other",
-     "sectors": [
-      "finance"
-     ],
-     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20020828.pdf",
-     "ticker": "PLD",
-     "transactionDate": "2022-03-16",
-     "type": "Sale"
-    },
-    {
-     "amountLabel": "$1,001 - $15,000",
-     "assetDescription": "Metlife Inc",
-     "assetType": "Stock",
-     "disclosureDate": "2022-04-19",
-     "overlap": true,
-     "owner": "Other",
-     "sectors": [
-      "finance"
-     ],
-     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20020828.pdf",
-     "ticker": "MET",
-     "transactionDate": "2022-03-16",
-     "type": "Sale"
-    },
-    {
-     "amountLabel": "$1,001 - $15,000",
-     "assetDescription": "Volvo AB",
-     "assetType": "Stock",
-     "disclosureDate": "2022-04-19",
-     "overlap": false,
-     "owner": "Other",
-     "sectors": [],
-     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20020828.pdf",
-     "ticker": "VOLVY",
-     "transactionDate": "2022-03-16",
-     "type": "Sale"
-    },
-    {
-     "amountLabel": "$1,001 - $15,000",
-     "assetDescription": "BRITVIC PLC",
-     "assetType": "Stock",
-     "disclosureDate": "2022-04-19",
-     "overlap": false,
-     "owner": "Other",
-     "sectors": [],
-     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20020828.pdf",
-     "ticker": "BTVCY",
-     "transactionDate": "2022-03-16",
-     "type": "Sale"
-    },
-    {
-     "amountLabel": "$1,001 - $15,000",
-     "assetDescription": "British American Tobacco PLC",
-     "assetType": "Stock",
-     "disclosureDate": "2022-04-19",
-     "overlap": false,
-     "owner": "Other",
-     "sectors": [
-      "agriculture_food"
-     ],
-     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20020828.pdf",
-     "ticker": "BTI",
-     "transactionDate": "2022-03-16",
-     "type": "Sale"
-    },
-    {
-     "amountLabel": "$1,001 - $15,000",
-     "assetDescription": "Persimmon PLC",
-     "assetType": "Stock",
-     "disclosureDate": "2022-04-19",
-     "overlap": false,
-     "owner": "Other",
-     "sectors": [],
-     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20020828.pdf",
-     "ticker": "PSMMY",
-     "transactionDate": "2022-03-16",
-     "type": "Sale"
-    },
-    {
-     "amountLabel": "$1,001 - $15,000",
-     "assetDescription": "PepsiCo Inc",
-     "assetType": "Stock",
-     "disclosureDate": "2022-04-19",
-     "overlap": false,
-     "owner": "Other",
-     "sectors": [
-      "agriculture_food"
-     ],
-     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20020828.pdf",
-     "ticker": "PEP",
-     "transactionDate": "2022-03-16",
-     "type": "Sale"
-    },
-    {
-     "amountLabel": "$1,001 - $15,000",
-     "assetDescription": "Nippon Telegraph & Telephone Corp Ntt",
-     "assetType": "Stock",
-     "disclosureDate": "2022-04-19",
-     "overlap": false,
-     "owner": "Other",
-     "sectors": [],
-     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20020828.pdf",
-     "ticker": "NTT",
-     "transactionDate": "2022-03-16",
-     "type": "Sale"
-    },
-    {
-     "amountLabel": "$15,001 - $50,000",
-     "assetDescription": "Celanese Corp",
-     "assetType": "Stock",
-     "disclosureDate": "2022-04-19",
-     "overlap": false,
-     "owner": "Other",
-     "sectors": [
-      "materials_mining"
-     ],
-     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20020828.pdf",
-     "ticker": "CE",
-     "transactionDate": "2022-03-16",
-     "type": "Sale"
-    },
-    {
-     "amountLabel": "$1,001 - $15,000",
-     "assetDescription": "Nestle SA, Cham Und Vevey",
-     "assetType": "Stock",
-     "disclosureDate": "2022-04-19",
-     "overlap": false,
-     "owner": "Other",
-     "sectors": [],
-     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20020828.pdf",
-     "ticker": "NSRGY",
-     "transactionDate": "2022-03-16",
-     "type": "Sale"
-    },
-    {
-     "amountLabel": "$1,001 - $15,000",
-     "assetDescription": "Muenchener Rueckversicherungs-Gesellschaft Aktiengesellschaft In Muenchen",
-     "assetType": "Stock",
-     "disclosureDate": "2022-04-19",
-     "overlap": false,
-     "owner": "Other",
-     "sectors": [],
-     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20020828.pdf",
-     "ticker": "MURGY",
-     "transactionDate": "2022-03-16",
-     "type": "Sale"
-    },
-    {
-     "amountLabel": "$1,001 - $15,000",
-     "assetDescription": "Raytheon Technologies Corporation",
-     "assetType": "Stock",
-     "disclosureDate": "2022-04-19",
-     "overlap": false,
-     "owner": "Other",
-     "sectors": [
-      "defense",
-      "transport"
-     ],
-     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20020828.pdf",
-     "ticker": "RTX",
-     "transactionDate": "2022-03-16",
-     "type": "Sale"
-    }
-   ],
-   "selected": false,
-   "skipped_trades": 124,
-   "slug": "john-henry-rutherford",
-   "top_positions": [
-    {
-     "ticker": "TPR",
-     "value": 37156
-    },
-    {
-     "ticker": "NCLH",
-     "value": 33807
-    },
-    {
-     "ticker": "SFTBY",
-     "value": 23046
-    },
-    {
-     "ticker": "SGAPY",
-     "value": 17338
-    },
-    {
-     "ticker": "VTR",
-     "value": 16604
-    },
-    {
-     "ticker": "CAT",
-     "value": 16309
-    },
-    {
-     "ticker": "BHKLY",
-     "value": 13974
-    },
-    {
-     "ticker": "VALE",
-     "value": 13320
-    },
-    {
-     "ticker": "BMY",
-     "value": 12584
-    },
-    {
-     "ticker": "SO",
-     "value": 9921
-    }
-   ],
-   "tracefour_url": "https://tracefour.com/congress/john-henry-rutherford",
-   "truncated": false,
-   "unknown_type_pct": 0.019,
-   "watched_sectors": [
-    "finance",
-    "health"
-   ],
-   "year": {
-    "bench": null,
-    "excess": null,
-    "excess_delayed": null,
-    "gap": null,
-    "median_lag_days": null,
-    "ret": null,
-    "ret_delayed": null,
-    "trades": 0
-   }
-  },
-  {
-   "chamber": "house",
-   "checks": {
-    "active": false,
-    "beats_index": false,
-    "copyable": null,
-    "history": true,
     "portfolio": true
    },
    "committees": [
@@ -94209,7 +93782,7 @@
    "name": "Marie Newman",
    "overlap_pct_12m": null,
    "party": "D",
-   "portfolio_usd": 700142,
+   "portfolio_usd": 700140,
    "recent_trades": [
     {
      "amountLabel": "$1,001 - $15,000",
@@ -94635,6 +94208,463 @@
     "defense",
     "health",
     "tech"
+   ],
+   "year": {
+    "bench": null,
+    "excess": null,
+    "excess_delayed": null,
+    "gap": null,
+    "median_lag_days": null,
+    "ret": null,
+    "ret_delayed": null,
+    "trades": 0
+   }
+  },
+  {
+   "chamber": "house",
+   "checks": {
+    "active": false,
+    "beats_index": false,
+    "copyable": null,
+    "history": true,
+    "portfolio": false
+   },
+   "committees": [
+    {
+     "code": "HSWM",
+     "name": "House Committee on Ways and Means"
+    }
+   ],
+   "coverage_start": "2017-07-11",
+   "district": "FL04",
+   "global": {
+    "bench": 0.5682,
+    "excess": -0.3869,
+    "excess_delayed": -0.3512,
+    "invested": 280532,
+    "ret": 0.1813,
+    "ret_delayed": 0.1254,
+    "trades": 61
+   },
+   "last_disclosure": "2023-08-02",
+   "name": "John H. Rutherford",
+   "overlap_pct_12m": null,
+   "party": "R",
+   "portfolio_usd": 258760,
+   "recent_trades": [
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "DNB ASA SP/ADR",
+     "assetType": "Stock",
+     "disclosureDate": "2023-08-02",
+     "overlap": false,
+     "owner": "Other",
+     "sectors": [],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2023/20023426.pdf",
+     "ticker": "DNBBY",
+     "transactionDate": "2022-03-16",
+     "type": "Sale"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "NN GROUP NV UNSP/ADR",
+     "assetType": "Stock",
+     "disclosureDate": "2023-08-02",
+     "overlap": false,
+     "owner": "Other",
+     "sectors": [],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2023/20023426.pdf",
+     "ticker": "NNGRY",
+     "transactionDate": "2022-03-16",
+     "type": "Sale"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "Dow Inc",
+     "assetType": "Stock",
+     "disclosureDate": "2022-04-19",
+     "overlap": false,
+     "owner": "Other",
+     "sectors": [
+      "materials_mining"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20020828.pdf",
+     "ticker": "DOW",
+     "transactionDate": "2022-03-23",
+     "type": "Sale"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "Intel Corp",
+     "assetType": "Stock",
+     "disclosureDate": "2022-04-19",
+     "overlap": false,
+     "owner": "Other",
+     "sectors": [
+      "tech"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20020828.pdf",
+     "ticker": "INTC",
+     "transactionDate": "2022-03-16",
+     "type": "Sale"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "Johnson & Johnson",
+     "assetType": "Stock",
+     "disclosureDate": "2022-04-19",
+     "overlap": true,
+     "owner": "Other",
+     "sectors": [
+      "health"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20020828.pdf",
+     "ticker": "JNJ",
+     "transactionDate": "2022-03-16",
+     "type": "Sale"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "KeyCorp",
+     "assetType": "Stock",
+     "disclosureDate": "2022-04-19",
+     "overlap": true,
+     "owner": "Other",
+     "sectors": [
+      "finance"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20020828.pdf",
+     "ticker": "KEY",
+     "transactionDate": "2022-03-16",
+     "type": "Sale"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "Kinder Morgan Inc",
+     "assetType": "Stock",
+     "disclosureDate": "2022-04-19",
+     "overlap": false,
+     "owner": "Other",
+     "sectors": [
+      "energy",
+      "utilities"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20020828.pdf",
+     "ticker": "KMI",
+     "transactionDate": "2022-03-16",
+     "type": "Sale"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "McDonald's Corp",
+     "assetType": "Stock",
+     "disclosureDate": "2022-04-19",
+     "overlap": false,
+     "owner": "Other",
+     "sectors": [
+      "retail_consumer"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20020828.pdf",
+     "ticker": "MCD",
+     "transactionDate": "2022-03-16",
+     "type": "Sale"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "Medtronic PLC",
+     "assetType": "Stock",
+     "disclosureDate": "2022-04-19",
+     "overlap": true,
+     "owner": "Other",
+     "sectors": [
+      "health"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20020828.pdf",
+     "ticker": "MDT",
+     "transactionDate": "2022-03-16",
+     "type": "Sale"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "Merck & Co Inc",
+     "assetType": "Stock",
+     "disclosureDate": "2022-04-19",
+     "overlap": true,
+     "owner": "Other",
+     "sectors": [
+      "health"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20020828.pdf",
+     "ticker": "MRK",
+     "transactionDate": "2022-03-16",
+     "type": "Sale"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "Caterpillar Inc",
+     "assetType": "Stock",
+     "disclosureDate": "2022-04-19",
+     "overlap": false,
+     "owner": "Other",
+     "sectors": [
+      "industrial"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20020828.pdf",
+     "ticker": "CAT",
+     "transactionDate": "2022-03-16",
+     "type": "Sale"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "Broadcom Inc",
+     "assetType": "Stock",
+     "disclosureDate": "2022-04-19",
+     "overlap": false,
+     "owner": "Other",
+     "sectors": [
+      "tech"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20020828.pdf",
+     "ticker": "AVGO",
+     "transactionDate": "2022-03-16",
+     "type": "Sale"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "Chevron Corp",
+     "assetType": "Stock",
+     "disclosureDate": "2022-04-19",
+     "overlap": false,
+     "owner": "Other",
+     "sectors": [
+      "energy"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20020828.pdf",
+     "ticker": "CVX",
+     "transactionDate": "2022-03-16",
+     "type": "Sale"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "Prologis Inc",
+     "assetType": "Stock",
+     "disclosureDate": "2022-04-19",
+     "overlap": true,
+     "owner": "Other",
+     "sectors": [
+      "finance"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20020828.pdf",
+     "ticker": "PLD",
+     "transactionDate": "2022-03-16",
+     "type": "Sale"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "Metlife Inc",
+     "assetType": "Stock",
+     "disclosureDate": "2022-04-19",
+     "overlap": true,
+     "owner": "Other",
+     "sectors": [
+      "finance"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20020828.pdf",
+     "ticker": "MET",
+     "transactionDate": "2022-03-16",
+     "type": "Sale"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "Volvo AB",
+     "assetType": "Stock",
+     "disclosureDate": "2022-04-19",
+     "overlap": false,
+     "owner": "Other",
+     "sectors": [],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20020828.pdf",
+     "ticker": "VOLVY",
+     "transactionDate": "2022-03-16",
+     "type": "Sale"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "BRITVIC PLC",
+     "assetType": "Stock",
+     "disclosureDate": "2022-04-19",
+     "overlap": false,
+     "owner": "Other",
+     "sectors": [],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20020828.pdf",
+     "ticker": "BTVCY",
+     "transactionDate": "2022-03-16",
+     "type": "Sale"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "British American Tobacco PLC",
+     "assetType": "Stock",
+     "disclosureDate": "2022-04-19",
+     "overlap": false,
+     "owner": "Other",
+     "sectors": [
+      "agriculture_food"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20020828.pdf",
+     "ticker": "BTI",
+     "transactionDate": "2022-03-16",
+     "type": "Sale"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "Persimmon PLC",
+     "assetType": "Stock",
+     "disclosureDate": "2022-04-19",
+     "overlap": false,
+     "owner": "Other",
+     "sectors": [],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20020828.pdf",
+     "ticker": "PSMMY",
+     "transactionDate": "2022-03-16",
+     "type": "Sale"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "PepsiCo Inc",
+     "assetType": "Stock",
+     "disclosureDate": "2022-04-19",
+     "overlap": false,
+     "owner": "Other",
+     "sectors": [
+      "agriculture_food"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20020828.pdf",
+     "ticker": "PEP",
+     "transactionDate": "2022-03-16",
+     "type": "Sale"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "Nippon Telegraph & Telephone Corp Ntt",
+     "assetType": "Stock",
+     "disclosureDate": "2022-04-19",
+     "overlap": false,
+     "owner": "Other",
+     "sectors": [],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20020828.pdf",
+     "ticker": "NTT",
+     "transactionDate": "2022-03-16",
+     "type": "Sale"
+    },
+    {
+     "amountLabel": "$15,001 - $50,000",
+     "assetDescription": "Celanese Corp",
+     "assetType": "Stock",
+     "disclosureDate": "2022-04-19",
+     "overlap": false,
+     "owner": "Other",
+     "sectors": [
+      "materials_mining"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20020828.pdf",
+     "ticker": "CE",
+     "transactionDate": "2022-03-16",
+     "type": "Sale"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "Nestle SA, Cham Und Vevey",
+     "assetType": "Stock",
+     "disclosureDate": "2022-04-19",
+     "overlap": false,
+     "owner": "Other",
+     "sectors": [],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20020828.pdf",
+     "ticker": "NSRGY",
+     "transactionDate": "2022-03-16",
+     "type": "Sale"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "Muenchener Rueckversicherungs-Gesellschaft Aktiengesellschaft In Muenchen",
+     "assetType": "Stock",
+     "disclosureDate": "2022-04-19",
+     "overlap": false,
+     "owner": "Other",
+     "sectors": [],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20020828.pdf",
+     "ticker": "MURGY",
+     "transactionDate": "2022-03-16",
+     "type": "Sale"
+    },
+    {
+     "amountLabel": "$1,001 - $15,000",
+     "assetDescription": "Raytheon Technologies Corporation",
+     "assetType": "Stock",
+     "disclosureDate": "2022-04-19",
+     "overlap": false,
+     "owner": "Other",
+     "sectors": [
+      "defense",
+      "transport"
+     ],
+     "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20020828.pdf",
+     "ticker": "RTX",
+     "transactionDate": "2022-03-16",
+     "type": "Sale"
+    }
+   ],
+   "selected": false,
+   "skipped_trades": 124,
+   "slug": "john-henry-rutherford",
+   "top_positions": [
+    {
+     "ticker": "TPR",
+     "value": 37156
+    },
+    {
+     "ticker": "NCLH",
+     "value": 33807
+    },
+    {
+     "ticker": "SFTBY",
+     "value": 22982
+    },
+    {
+     "ticker": "SGAPY",
+     "value": 17279
+    },
+    {
+     "ticker": "VTR",
+     "value": 16604
+    },
+    {
+     "ticker": "CAT",
+     "value": 16309
+    },
+    {
+     "ticker": "BHKLY",
+     "value": 13860
+    },
+    {
+     "ticker": "VALE",
+     "value": 13320
+    },
+    {
+     "ticker": "BMY",
+     "value": 12584
+    },
+    {
+     "ticker": "SO",
+     "value": 9921
+    }
+   ],
+   "tracefour_url": "https://tracefour.com/congress/john-henry-rutherford",
+   "truncated": false,
+   "unknown_type_pct": 0.019,
+   "watched_sectors": [
+    "finance",
+    "health"
    ],
    "year": {
     "bench": null,
@@ -95327,7 +95357,7 @@
    "name": "Peter Welch",
    "overlap_pct_12m": null,
    "party": "D",
-   "portfolio_usd": 280737,
+   "portfolio_usd": 280726,
    "recent_trades": [
     {
      "amountLabel": "$1,001 - $15,000",
@@ -95733,7 +95763,7 @@
     },
     {
      "ticker": "KUBTY",
-     "value": 2714
+     "value": 2703
     }
    ],
    "tracefour_url": "https://tracefour.com/congress/peter-welch",
@@ -96674,18 +96704,18 @@
    "district": "MT00",
    "global": {
     "bench": 1.2794,
-    "excess": -0.5715,
-    "excess_delayed": -0.571,
+    "excess": -0.5716,
+    "excess_delayed": -0.5712,
     "invested": 8310203,
-    "ret": 0.708,
-    "ret_delayed": 0.6561,
+    "ret": 0.7078,
+    "ret_delayed": 0.6559,
     "trades": 240
    },
    "last_disclosure": "2020-12-29",
    "name": "Greg Gianforte",
    "overlap_pct_12m": null,
    "party": "R",
-   "portfolio_usd": 18481567,
+   "portfolio_usd": 18479774,
    "recent_trades": [
     {
      "amountLabel": "$100,001 - $250,000",
@@ -97043,7 +97073,7 @@
     },
     {
      "ticker": "SBGSY",
-     "value": 882376
+     "value": 882194
     },
     {
      "ticker": "MSM",
@@ -97059,7 +97089,7 @@
     },
     {
      "ticker": "SCGLY",
-     "value": 410072
+     "value": 410651
     },
     {
      "ticker": "LYG",
@@ -99618,18 +99648,18 @@
    "district": "AL05",
    "global": {
     "bench": 1.2621,
-    "excess": -0.7533,
-    "excess_delayed": -0.641,
+    "excess": -0.7534,
+    "excess_delayed": -0.6412,
     "invested": 267015,
-    "ret": 0.5088,
-    "ret_delayed": 0.4457,
+    "ret": 0.5087,
+    "ret_delayed": 0.4456,
     "trades": 19
    },
    "last_disclosure": "2022-08-17",
    "name": "Mo Brooks",
    "overlap_pct_12m": null,
    "party": "R",
-   "portfolio_usd": 873827,
+   "portfolio_usd": 873796,
    "recent_trades": [
     {
      "amountLabel": "$1,001 - $15,000",
@@ -100025,7 +100055,7 @@
     },
     {
      "ticker": "AATC",
-     "value": 18384
+     "value": 18352
     },
     {
      "ticker": "LEE",
@@ -101263,7 +101293,7 @@
    "name": "John Hoeven",
    "overlap_pct_12m": null,
    "party": "R",
-   "portfolio_usd": 13292909,
+   "portfolio_usd": 13295132,
    "recent_trades": [
     {
      "amountLabel": "$100,001 - $250,000",
@@ -108481,7 +108511,7 @@
    "name": "Donna E. Shalala",
    "overlap_pct_12m": null,
    "party": "D",
-   "portfolio_usd": 775870,
+   "portfolio_usd": 775743,
    "recent_trades": [
     {
      "amountLabel": "$1,001 - $15,000",
@@ -108881,7 +108911,7 @@
     },
     {
      "ticker": "CHGCY",
-     "value": 33965
+     "value": 33860
     },
     {
      "ticker": "AOS",
@@ -114942,7 +114972,7 @@
    "name": "Joseph D. Morelle",
    "overlap_pct_12m": null,
    "party": "D",
-   "portfolio_usd": 14079,
+   "portfolio_usd": 14065,
    "recent_trades": [
     {
      "amountLabel": "$1,001 - $15,000",
@@ -115230,7 +115260,7 @@
     },
     {
      "ticker": "SFTBY",
-     "value": 5169
+     "value": 5155
     }
    ],
    "tracefour_url": "https://tracefour.com/congress/joseph-morelle",
@@ -118415,7 +118445,7 @@
    "name": "Mark Meadows",
    "overlap_pct_12m": null,
    "party": "R",
-   "portfolio_usd": 45293,
+   "portfolio_usd": 45278,
    "recent_trades": [
     {
      "amountLabel": "$1,001 - $15,000",
@@ -118518,7 +118548,7 @@
     },
     {
      "ticker": "LVMUY",
-     "value": 11434
+     "value": 11418
     },
     {
      "ticker": "GIS",
@@ -123258,7 +123288,7 @@
    "name": "Thomas MacArthur",
    "overlap_pct_12m": null,
    "party": "R",
-   "portfolio_usd": 118529,
+   "portfolio_usd": 118491,
    "recent_trades": [
     {
      "amountLabel": "$15,001 - $50,000",
@@ -123616,7 +123646,7 @@
     },
     {
      "ticker": "ACSAY",
-     "value": 22876
+     "value": 22838
     },
     {
      "ticker": "CRL",
