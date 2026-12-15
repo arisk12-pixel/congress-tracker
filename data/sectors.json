@@ -4979,6 +4979,11 @@
   "name": "Gen Digital Inc.",
   "sic": 7372
  },
+ "GENI": {
+  "cik": 1834489,
+  "name": "Genius Sports Ltd",
+  "sic": 7990
+ },
  "GEV": {
   "cik": 1996810,
   "name": "GE Vernova Inc.",
@@ -7028,6 +7033,11 @@
   "cik": 1868159,
   "name": "Lineage, Inc.",
   "sic": 6798
+ },
+ "LION": {
+  "cik": 2052959,
+  "name": "Lionsgate Studios Corp.",
+  "sic": 7812
  },
  "LITE": {
   "cik": 1633978,

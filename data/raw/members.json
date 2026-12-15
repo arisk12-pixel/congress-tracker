@@ -8,6 +8,13 @@
  },
  {
   "chamber": "house",
+  "district": "CA17",
+  "name": "Ro Khanna",
+  "slug": "ro-khanna",
+  "url": "https://tracefour.com/trackers/khanna"
+ },
+ {
+  "chamber": "house",
   "district": "OH02",
   "name": "David J. Taylor",
   "slug": "david-taylor",
@@ -215,13 +222,6 @@
   "name": "Nancy Pelosi",
   "slug": "nancy-pelosi",
   "url": "https://tracefour.com/trackers/pelosi"
- },
- {
-  "chamber": "house",
-  "district": "CA17",
-  "name": "Ro Khanna",
-  "slug": "ro-khanna",
-  "url": "https://tracefour.com/trackers/khanna"
  },
  {
   "chamber": "house",
