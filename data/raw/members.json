@@ -1,5 +1,19 @@
 [
  {
+  "chamber": "senate",
+  "district": "KY",
+  "name": "Mitch McConnell",
+  "slug": "mitch-mcconnell",
+  "url": "https://tracefour.com/congress/mitch-mcconnell"
+ },
+ {
+  "chamber": "house",
+  "district": "IL01",
+  "name": "Jonathan L. Jackson",
+  "slug": "jonathan-jackson",
+  "url": "https://tracefour.com/congress/jonathan-jackson"
+ },
+ {
   "chamber": "house",
   "district": "MA04",
   "name": "Jake Auchincloss",
@@ -169,13 +183,6 @@
  },
  {
   "chamber": "house",
-  "district": "IL01",
-  "name": "Jonathan L. Jackson",
-  "slug": "jonathan-jackson",
-  "url": "https://tracefour.com/congress/jonathan-jackson"
- },
- {
-  "chamber": "house",
   "district": "FL19",
   "name": "Byron Donalds",
   "slug": "byron-donalds",
@@ -299,13 +306,6 @@
   "name": "Harold Rogers",
   "slug": "harold-dallas-rogers",
   "url": "https://tracefour.com/congress/harold-dallas-rogers"
- },
- {
-  "chamber": "senate",
-  "district": "KY",
-  "name": "Mitch McConnell",
-  "slug": "mitch-mcconnell",
-  "url": "https://tracefour.com/congress/mitch-mcconnell"
  },
  {
   "chamber": "house",
