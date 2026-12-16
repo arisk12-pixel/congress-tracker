@@ -1,10 +1,24 @@
 [
  {
+  "chamber": "house",
+  "district": "SC-04",
+  "name": "William R. Timmons IV",
+  "slug": "william-timmons",
+  "url": "https://tracefour.com/congress/william-timmons"
+ },
+ {
   "chamber": "senate",
   "district": "KY",
   "name": "Mitch McConnell",
   "slug": "mitch-mcconnell",
   "url": "https://tracefour.com/congress/mitch-mcconnell"
+ },
+ {
+  "chamber": "house",
+  "district": "NJ05",
+  "name": "Josh Gottheimer",
+  "slug": "josh-gottheimer",
+  "url": "https://tracefour.com/congress/josh-gottheimer"
  },
  {
   "chamber": "house",
@@ -238,13 +252,6 @@
   "url": "https://tracefour.com/congress/daniel-meuser"
  },
  {
-  "chamber": "house",
-  "district": "NJ05",
-  "name": "Josh Gottheimer",
-  "slug": "josh-gottheimer",
-  "url": "https://tracefour.com/congress/josh-gottheimer"
- },
- {
   "chamber": "senate",
   "district": "WV",
   "name": "Shelley Moore Capito",
@@ -453,13 +460,6 @@
   "name": "Jerry Moran",
   "slug": "jerry-moran",
   "url": "https://tracefour.com/congress/jerry-moran"
- },
- {
-  "chamber": "house",
-  "district": "SC04",
-  "name": "William R. Timmons IV",
-  "slug": "william-timmons",
-  "url": "https://tracefour.com/congress/william-timmons"
  },
  {
   "chamber": "house",
