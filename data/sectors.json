@@ -534,6 +534,11 @@
   "name": "Alkermes plc.",
   "sic": 2834
  },
+ "ALKT": {
+  "cik": 1529274,
+  "name": "ALKAMI TECHNOLOGY, INC.",
+  "sic": 7372
+ },
  "ALL": {
   "cik": 899051,
   "name": "ALLSTATE CORP",
@@ -2319,6 +2324,11 @@
   "name": "Celanese Corp",
   "sic": 2820
  },
+ "CECO": {
+  "cik": 3197,
+  "name": "CECO ENVIRONMENTAL CORP",
+  "sic": 3564
+ },
  "CEF": {
   "cik": 1726122,
   "name": "Sprott Physical Gold & Silver Trust",
@@ -2425,6 +2435,11 @@
   "sic": 8082
  },
  "CHEOY": {
+  "cik": null,
+  "name": null,
+  "sic": null
+ },
+ "CHGCF": {
   "cik": null,
   "name": null,
   "sic": null

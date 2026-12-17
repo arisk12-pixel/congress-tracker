@@ -119187,5 +119187,546 @@
    "transactionDate": "2026-11-12",
    "type": "Sale"
   }
+ ],
+ "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf": [
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "assetCode": "ST",
+   "ticker": "ACN",
+   "transactionDate": "2026-11-20",
+   "type": "Purchase"
+  },
+  {
+   "amountLabel": "$15,001 - $50,000",
+   "assetCode": "ST",
+   "ticker": "ADBE",
+   "transactionDate": "2026-11-12",
+   "type": "Sale (Partial)"
+  },
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "assetCode": "ST",
+   "ticker": "AEIS",
+   "transactionDate": "2026-11-12",
+   "type": "Sale (Partial)"
+  },
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "assetCode": "ST",
+   "ticker": "AMD",
+   "transactionDate": "2026-11-20",
+   "type": "Purchase"
+  },
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "assetCode": "ST",
+   "ticker": "ARE",
+   "transactionDate": "2026-11-20",
+   "type": "Sale (Partial)"
+  },
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "assetCode": "ST",
+   "ticker": "ALKT",
+   "transactionDate": "2026-11-05",
+   "type": "Sale"
+  },
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "assetCode": "ST",
+   "ticker": "APP",
+   "transactionDate": "2026-11-20",
+   "type": "Purchase"
+  },
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "assetCode": "ST",
+   "ticker": "ANET",
+   "transactionDate": "2026-11-12",
+   "type": "Sale (Partial)"
+  },
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "assetCode": "ST",
+   "ticker": "ANET",
+   "transactionDate": "2026-11-20",
+   "type": "Sale (Partial)"
+  },
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "assetCode": "ST",
+   "ticker": "AZTA",
+   "transactionDate": "2026-12-01",
+   "type": "Purchase"
+  },
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "assetCode": "ST",
+   "ticker": "BNS",
+   "transactionDate": "2026-12-01",
+   "type": "Purchase"
+  },
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "assetCode": "ST",
+   "ticker": "BE",
+   "transactionDate": "2026-11-20",
+   "type": "Purchase"
+  },
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "assetCode": "ST",
+   "ticker": "BE",
+   "transactionDate": "2026-11-09",
+   "type": "Sale (Partial)"
+  },
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "assetCode": "ST",
+   "ticker": "BOOT",
+   "transactionDate": "2026-12-01",
+   "type": "Purchase"
+  },
+  {
+   "amountLabel": "$15,001 - $50,000",
+   "assetCode": "ST",
+   "ticker": "HZN",
+   "transactionDate": "2026-11-16",
+   "type": "Exchange"
+  },
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "assetCode": "ST",
+   "ticker": "KMX",
+   "transactionDate": "2026-11-17",
+   "type": "Purchase"
+  },
+  {
+   "amountLabel": "$15,001 - $50,000",
+   "assetCode": "ST",
+   "ticker": "CECO",
+   "transactionDate": "2026-11-12",
+   "type": "Sale"
+  },
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "assetCode": "ST",
+   "ticker": "CF",
+   "transactionDate": "2026-11-20",
+   "type": "Sale (Partial)"
+  },
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "assetCode": "ST",
+   "ticker": "CHGCF",
+   "transactionDate": "2026-11-13",
+   "type": "Purchase"
+  },
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "assetCode": "ST",
+   "ticker": "CSCO",
+   "transactionDate": "2026-11-20",
+   "type": "Sale (Partial)"
+  },
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "assetCode": "ST",
+   "ticker": "COHR",
+   "transactionDate": "2026-11-20",
+   "type": "Purchase"
+  },
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "assetCode": "ST",
+   "ticker": "COIN",
+   "transactionDate": "2026-11-20",
+   "type": "Purchase"
+  },
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "assetCode": "ST",
+   "ticker": "CMCSA",
+   "transactionDate": "2026-11-20",
+   "type": "Purchase"
+  },
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "assetCode": "ST",
+   "ticker": "COMP",
+   "transactionDate": "2026-12-01",
+   "type": "Purchase"
+  },
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "assetCode": "ST",
+   "ticker": "COST",
+   "transactionDate": "2026-11-09",
+   "type": "Purchase"
+  },
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "assetCode": "ST",
+   "ticker": "CRWD",
+   "transactionDate": "2026-11-20",
+   "type": "Purchase"
+  },
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "assetCode": "ST",
+   "ticker": "CYTK",
+   "transactionDate": "2026-12-01",
+   "type": "Purchase"
+  },
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "assetCode": "ST",
+   "ticker": "DELL",
+   "transactionDate": "2026-11-20",
+   "type": "Purchase"
+  },
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "assetCode": "ST",
+   "ticker": "DB",
+   "transactionDate": "2026-11-17",
+   "type": "Purchase"
+  },
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "assetCode": "ST",
+   "ticker": "ETN",
+   "transactionDate": "2026-12-01",
+   "type": "Sale (Partial)"
+  },
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "assetCode": "ST",
+   "ticker": "ENPH",
+   "transactionDate": "2026-11-12",
+   "type": "Sale"
+  },
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "assetCode": "ST",
+   "ticker": "FDS",
+   "transactionDate": "2026-11-20",
+   "type": "Purchase"
+  },
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "assetCode": "ST",
+   "ticker": "FIS",
+   "transactionDate": "2026-11-20",
+   "type": "Sale"
+  },
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "assetCode": "ST",
+   "ticker": "FOXA",
+   "transactionDate": "2026-11-20",
+   "type": "Sale"
+  },
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "assetCode": "ST",
+   "ticker": "GIS",
+   "transactionDate": "2026-11-20",
+   "type": "Purchase"
+  },
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "assetCode": "ST",
+   "ticker": "PODD",
+   "transactionDate": "2026-11-20",
+   "type": "Sale"
+  },
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "assetCode": "ST",
+   "ticker": "IBM",
+   "transactionDate": "2026-11-20",
+   "type": "Sale"
+  },
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "assetCode": "ST",
+   "ticker": "IP",
+   "transactionDate": "2026-11-20",
+   "type": "Purchase"
+  },
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "assetCode": "ST",
+   "ticker": "KLAC",
+   "transactionDate": "2026-11-20",
+   "type": "Purchase"
+  },
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "assetCode": "ST",
+   "ticker": "FINMF",
+   "transactionDate": "2026-11-27",
+   "type": "Sale"
+  },
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "assetCode": "ST",
+   "ticker": "LITE",
+   "transactionDate": "2026-11-20",
+   "type": "Sale"
+  },
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "assetCode": "ST",
+   "ticker": "MRVL",
+   "transactionDate": "2026-11-20",
+   "type": "Sale"
+  },
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "assetCode": "ST",
+   "ticker": "MRNA",
+   "transactionDate": "2026-11-20",
+   "type": "Sale"
+  },
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "assetCode": "ST",
+   "ticker": "MOG.A",
+   "transactionDate": "2026-11-12",
+   "type": "Sale (Partial)"
+  },
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "assetCode": "ST",
+   "ticker": "MOS",
+   "transactionDate": "2026-11-20",
+   "type": "Purchase"
+  },
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "assetCode": "ST",
+   "ticker": "MRAAF",
+   "transactionDate": "2026-11-13",
+   "type": "Sale"
+  },
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "assetCode": "ST",
+   "ticker": "NHI",
+   "transactionDate": "2026-11-12",
+   "type": "Purchase"
+  },
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "assetCode": "ST",
+   "ticker": "NEO",
+   "transactionDate": "2026-11-12",
+   "type": "Purchase"
+  },
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "assetCode": "ST",
+   "ticker": "NWS",
+   "transactionDate": "2026-11-20",
+   "type": "Sale"
+  },
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "assetCode": "ST",
+   "ticker": "NVS",
+   "transactionDate": "2026-11-23",
+   "type": "Purchase"
+  },
+  {
+   "amountLabel": "$15,001 - $50,000",
+   "assetCode": "ST",
+   "ticker": "NVDA",
+   "transactionDate": "2026-11-20",
+   "type": "Sale (Partial)"
+  },
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "assetCode": "ST",
+   "ticker": "NVDA",
+   "transactionDate": "2026-11-13",
+   "type": "Sale (Partial)"
+  },
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "assetCode": "ST",
+   "ticker": "NVDA",
+   "transactionDate": "2026-11-20",
+   "type": "Sale (Partial)"
+  },
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "assetCode": "ST",
+   "ticker": "OKTA",
+   "transactionDate": "2026-11-20",
+   "type": "Purchase"
+  },
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "assetCode": "ST",
+   "ticker": "PBT",
+   "transactionDate": "2026-11-23",
+   "type": "Purchase"
+  },
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "assetCode": "ST",
+   "ticker": "PWR",
+   "transactionDate": "2026-11-20",
+   "type": "Sale (Partial)"
+  },
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "assetCode": "ST",
+   "ticker": "RVTY",
+   "transactionDate": "2026-11-17",
+   "type": "Sale (Partial)"
+  },
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "assetCode": "ST",
+   "ticker": "HOOD",
+   "transactionDate": "2026-11-20",
+   "type": "Sale"
+  },
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "assetCode": "ST",
+   "ticker": "SHAK",
+   "transactionDate": "2026-12-01",
+   "type": "Purchase"
+  },
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "assetCode": "ST",
+   "ticker": "SKYD",
+   "transactionDate": "2026-11-20",
+   "type": "Purchase"
+  },
+  {
+   "amountLabel": "$15,001 - $50,000",
+   "assetCode": "ST",
+   "ticker": "SUPN",
+   "transactionDate": "2026-11-02",
+   "type": "Exchange"
+  },
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "assetCode": "ST",
+   "ticker": "TTWO",
+   "transactionDate": "2026-11-20",
+   "type": "Purchase"
+  },
+  {
+   "amountLabel": "$15,001 - $50,000",
+   "assetCode": "ST",
+   "ticker": "TDY",
+   "transactionDate": "2026-11-23",
+   "type": "Sale (Partial)"
+  },
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "assetCode": "ST",
+   "ticker": "TSLA",
+   "transactionDate": "2026-11-20",
+   "type": "Purchase"
+  },
+  {
+   "amountLabel": "$15,001 - $50,000",
+   "assetCode": "ST",
+   "ticker": "COO",
+   "transactionDate": "2026-11-17",
+   "type": "Purchase"
+  },
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "assetCode": "ST",
+   "ticker": "DSGX",
+   "transactionDate": "2026-12-01",
+   "type": "Purchase"
+  },
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "assetCode": "ST",
+   "ticker": "DSGX",
+   "transactionDate": "2026-11-12",
+   "type": "Purchase"
+  },
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "assetCode": "ST",
+   "ticker": "UFPI",
+   "transactionDate": "2026-12-01",
+   "type": "Purchase"
+  },
+  {
+   "amountLabel": "$15,001 - $50,000",
+   "assetCode": "ST",
+   "ticker": "UTZ",
+   "transactionDate": "2026-11-23",
+   "type": "Sale"
+  },
+  {
+   "amountLabel": "$15,001 - $50,000",
+   "assetCode": "ST",
+   "ticker": "VLTO",
+   "transactionDate": "2026-11-17",
+   "type": "Sale (Partial)"
+  },
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "assetCode": "ST",
+   "ticker": "VZ",
+   "transactionDate": "2026-11-20",
+   "type": "Sale (Partial)"
+  },
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "assetCode": "ST",
+   "ticker": "VRT",
+   "transactionDate": "2026-11-09",
+   "type": "Sale (Partial)"
+  },
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "assetCode": "ST",
+   "ticker": "WFC",
+   "transactionDate": "2026-11-20",
+   "type": "Sale (Partial)"
+  },
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "assetCode": "ST",
+   "ticker": "WDC",
+   "transactionDate": "2026-11-20",
+   "type": "Purchase"
+  },
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "assetCode": "ST",
+   "ticker": "WDAY",
+   "transactionDate": "2026-11-20",
+   "type": "Sale"
+  },
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "assetCode": "ST",
+   "ticker": "WUXIF",
+   "transactionDate": "2026-11-13",
+   "type": "Purchase"
+  },
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "assetCode": "ST",
+   "ticker": "YETI",
+   "transactionDate": "2026-11-12",
+   "type": "Purchase"
+  }
  ]
 }
