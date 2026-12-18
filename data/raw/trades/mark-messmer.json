@@ -1,0 +1,36 @@
+{
+ "member": {
+  "chamber": "house",
+  "district": "IN-08",
+  "firstSeen": "2026-12-16",
+  "lastSeen": "2026-12-16",
+  "lifetimeFilings": 1,
+  "memberName": "Mark B. Messmer",
+  "party": "R",
+  "slug": "mark-messmer"
+ },
+ "trades": [
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "amountMax": 15000,
+   "amountMid": 8001,
+   "amountMin": 1001,
+   "assetDescription": "SVB&T CORP",
+   "assetType": "Stock",
+   "chamber": "house",
+   "disclosureDate": "2026-12-16",
+   "district": "IN-08",
+   "filingId": "mark-messmer|SVBT|2026-11-20|Sale|$1,001 - $15,000||Stock",
+   "ingestedAt": "2026-12-17T18:01:55.014Z",
+   "memberName": "Mark Messmer",
+   "memberSlug": "mark-messmer",
+   "owner": "Other",
+   "party": "R",
+   "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037968.pdf",
+   "ticker": "SVBT",
+   "transactionDate": "2026-11-20",
+   "type": "Sale"
+  }
+ ],
+ "truncated": false
+}
