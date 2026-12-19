@@ -1,6 +1,13 @@
 [
  {
   "chamber": "house",
+  "district": "NJ07",
+  "name": "Thomas H. Kean, Jr.",
+  "slug": "thomas-kean",
+  "url": "https://tracefour.com/congress/thomas-kean"
+ },
+ {
+  "chamber": "house",
   "district": "IN-08",
   "name": "Mark B. Messmer",
   "slug": "mark-messmer",
@@ -173,13 +180,6 @@
   "name": "Jennifer L. McClellan",
   "slug": "jennifer-mcclellan",
   "url": "https://tracefour.com/congress/jennifer-mcclellan"
- },
- {
-  "chamber": "house",
-  "district": "NJ07",
-  "name": "Thomas H. Kean, Jr.",
-  "slug": "thomas-kean",
-  "url": "https://tracefour.com/congress/thomas-kean"
  },
  {
   "chamber": "house",

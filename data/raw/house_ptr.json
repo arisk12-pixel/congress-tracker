@@ -119728,5 +119728,56 @@
    "transactionDate": "2026-11-12",
    "type": "Purchase"
   }
+ ],
+ "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038047.pdf": [
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "assetCode": "ST",
+   "ticker": "AKAM",
+   "transactionDate": "2026-11-25",
+   "type": "Purchase"
+  },
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "assetCode": "ST",
+   "ticker": "ESAB",
+   "transactionDate": "2026-11-12",
+   "type": "Sale (Partial)"
+  },
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "assetCode": "ST",
+   "ticker": "FIS",
+   "transactionDate": "2026-11-10",
+   "type": "Sale"
+  },
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "assetCode": "ST",
+   "ticker": "MTZ",
+   "transactionDate": "2026-11-03",
+   "type": "Purchase"
+  },
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "assetCode": "ST",
+   "ticker": "NVT",
+   "transactionDate": "2026-11-03",
+   "type": "Sale (Partial)"
+  },
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "assetCode": "ST",
+   "ticker": "SYK",
+   "transactionDate": "2026-11-30",
+   "type": "Sale (Partial)"
+  },
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "assetCode": "ST",
+   "ticker": "TLN",
+   "transactionDate": "2026-11-10",
+   "type": "Purchase"
+  }
  ]
 }
