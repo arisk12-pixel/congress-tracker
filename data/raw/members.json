@@ -1,6 +1,20 @@
 [
  {
   "chamber": "house",
+  "district": "MI10",
+  "name": "John James",
+  "slug": "john-james",
+  "url": "https://tracefour.com/congress/john-james"
+ },
+ {
+  "chamber": "house",
+  "district": "WA04",
+  "name": "Dan Newhouse",
+  "slug": "dan-newhouse",
+  "url": "https://tracefour.com/congress/dan-newhouse"
+ },
+ {
+  "chamber": "house",
   "district": "NJ07",
   "name": "Thomas H. Kean, Jr.",
   "slug": "thomas-kean",
@@ -474,13 +488,6 @@
   "name": "Jerry Moran",
   "slug": "jerry-moran",
   "url": "https://tracefour.com/congress/jerry-moran"
- },
- {
-  "chamber": "house",
-  "district": "WA04",
-  "name": "Dan Newhouse",
-  "slug": "dan-newhouse",
-  "url": "https://tracefour.com/congress/dan-newhouse"
  },
  {
   "chamber": "house",
@@ -1111,13 +1118,6 @@
   "name": "Suzan K. DelBene",
   "slug": "suzan-k-delbene",
   "url": "https://tracefour.com/congress/suzan-k-delbene"
- },
- {
-  "chamber": "house",
-  "district": "MI10",
-  "name": "John James",
-  "slug": "john-james",
-  "url": "https://tracefour.com/congress/john-james"
  },
  {
   "chamber": "house",
