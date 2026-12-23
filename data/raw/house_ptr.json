@@ -119188,6 +119188,267 @@
    "type": "Sale"
   }
  ],
+ "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037985.pdf": [
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "assetCode": "ST",
+   "ticker": "GOOG",
+   "transactionDate": "2026-11-06",
+   "type": "Purchase"
+  },
+  {
+   "amountLabel": "$100,001 - $250,000",
+   "assetCode": "ST",
+   "ticker": "AMZN",
+   "transactionDate": "2026-11-06",
+   "type": "Sale (Partial)"
+  },
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "assetCode": "ST",
+   "ticker": "AMZN",
+   "transactionDate": "2026-11-06",
+   "type": "Sale (Partial)"
+  },
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "assetCode": "ST",
+   "ticker": "AXP",
+   "transactionDate": "2026-11-06",
+   "type": "Purchase"
+  },
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "assetCode": "ST",
+   "ticker": "ANT",
+   "transactionDate": "2026-11-27",
+   "type": "Purchase"
+  },
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "assetCode": "ST",
+   "ticker": "ANT",
+   "transactionDate": "2026-11-27",
+   "type": "Purchase"
+  },
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "assetCode": "ST",
+   "ticker": "ANT",
+   "transactionDate": "2026-11-25",
+   "type": "Purchase"
+  },
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "assetCode": "ST",
+   "ticker": "AMAT",
+   "transactionDate": "2026-11-06",
+   "type": "Sale"
+  },
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "assetCode": "ST",
+   "ticker": "AMAT",
+   "transactionDate": "2026-11-20",
+   "type": "Sale"
+  },
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "assetCode": "ST",
+   "ticker": "BRK.B",
+   "transactionDate": "2026-11-06",
+   "type": "Purchase"
+  },
+  {
+   "amountLabel": "$15,001 - $50,000",
+   "assetCode": "ST",
+   "ticker": "AVGO",
+   "transactionDate": "2026-11-06",
+   "type": "Sale"
+  },
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "assetCode": "ST",
+   "ticker": "CASY",
+   "transactionDate": "2026-11-20",
+   "type": "Purchase"
+  },
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "assetCode": "ST",
+   "ticker": "CASY",
+   "transactionDate": "2026-11-25",
+   "type": "Purchase"
+  },
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "assetCode": "ST",
+   "ticker": "CASY",
+   "transactionDate": "2026-11-27",
+   "type": "Purchase"
+  },
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "assetCode": "ST",
+   "ticker": "CTAS",
+   "transactionDate": "2026-11-25",
+   "type": "Purchase"
+  },
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "assetCode": "ST",
+   "ticker": "KO",
+   "transactionDate": "2026-11-20",
+   "type": "Purchase"
+  },
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "assetCode": "ST",
+   "ticker": "KO",
+   "transactionDate": "2026-11-27",
+   "type": "Purchase"
+  },
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "assetCode": "ST",
+   "ticker": "HCA",
+   "transactionDate": "2026-11-06",
+   "type": "Purchase"
+  },
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "assetCode": "ST",
+   "ticker": "HONA",
+   "transactionDate": "2026-11-06",
+   "type": "Sale (Partial)"
+  },
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "assetCode": "ST",
+   "ticker": "HONA",
+   "transactionDate": "2026-11-20",
+   "type": "Sale (Partial)"
+  },
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "assetCode": "ST",
+   "ticker": "HONA",
+   "transactionDate": "2026-11-20",
+   "type": "Sale (Partial)"
+  },
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "assetCode": "ST",
+   "ticker": "LUMN",
+   "transactionDate": "2026-11-06",
+   "type": "Sale"
+  },
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "assetCode": "ST",
+   "ticker": "MNST",
+   "transactionDate": "2026-11-06",
+   "type": "Purchase"
+  },
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "assetCode": "ST",
+   "ticker": "PANW",
+   "transactionDate": "2026-11-27",
+   "type": "Purchase"
+  },
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "assetCode": "ST",
+   "ticker": "PANW",
+   "transactionDate": "2026-11-27",
+   "type": "Purchase"
+  },
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "assetCode": "ST",
+   "ticker": "CRM",
+   "transactionDate": "2026-11-06",
+   "type": "Sale"
+  },
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "assetCode": "ST",
+   "ticker": "SEIC",
+   "transactionDate": "2026-11-27",
+   "type": "Purchase"
+  },
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "assetCode": "ST",
+   "ticker": "SEIC",
+   "transactionDate": "2026-11-20",
+   "type": "Purchase"
+  },
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "assetCode": "ST",
+   "ticker": "SEIC",
+   "transactionDate": "2026-11-25",
+   "type": "Purchase"
+  },
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "assetCode": "ST",
+   "ticker": "SPCX",
+   "transactionDate": "2026-11-25",
+   "type": "Purchase"
+  },
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "assetCode": "ST",
+   "ticker": "SPCX",
+   "transactionDate": "2026-11-25",
+   "type": "Purchase"
+  },
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "assetCode": "ST",
+   "ticker": "SPCX",
+   "transactionDate": "2026-11-27",
+   "type": "Purchase"
+  },
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "assetCode": "ST",
+   "ticker": "TRV",
+   "transactionDate": "2026-11-27",
+   "type": "Purchase"
+  },
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "assetCode": "ST",
+   "ticker": "TRV",
+   "transactionDate": "2026-11-25",
+   "type": "Purchase"
+  },
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "assetCode": "ST",
+   "ticker": "TRV",
+   "transactionDate": "2026-11-20",
+   "type": "Purchase"
+  },
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "assetCode": "ST",
+   "ticker": "TRV",
+   "transactionDate": "2026-11-20",
+   "type": "Purchase"
+  },
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "assetCode": "ST",
+   "ticker": "UNH",
+   "transactionDate": "2026-11-06",
+   "type": "Sale"
+  }
+ ],
  "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf": [
   {
    "amountLabel": "$1,001 - $15,000",

@@ -1,5 +1,19 @@
 [
  {
+  "chamber": "senate",
+  "district": "AR",
+  "name": "John Boozman",
+  "slug": "john-boozman",
+  "url": "https://tracefour.com/congress/john-boozman"
+ },
+ {
+  "chamber": "house",
+  "district": "FL23",
+  "name": "Jared Moskowitz",
+  "slug": "jared-moskowitz",
+  "url": "https://tracefour.com/congress/jared-moskowitz"
+ },
+ {
   "chamber": "house",
   "district": "MI10",
   "name": "John James",
@@ -217,13 +231,6 @@
   "url": "https://tracefour.com/congress/steve-cohen"
  },
  {
-  "chamber": "senate",
-  "district": "AR",
-  "name": "John Boozman",
-  "slug": "john-boozman",
-  "url": "https://tracefour.com/congress/john-boozman"
- },
- {
   "chamber": "house",
   "district": "AR02",
   "name": "J. French Hill",
@@ -397,13 +404,6 @@
   "name": "Richard Blumenthal",
   "slug": "richard-blumenthal",
   "url": "https://tracefour.com/congress/richard-blumenthal"
- },
- {
-  "chamber": "house",
-  "district": "FL23",
-  "name": "Jared Moskowitz",
-  "slug": "jared-moskowitz",
-  "url": "https://tracefour.com/congress/jared-moskowitz"
  },
  {
   "chamber": "house",

@@ -105,12 +105,6 @@
    "rank": 9
   },
   {
-   "bioguide": "G000585",
-   "name": "Jimmy Gomez",
-   "party": "minority",
-   "rank": 9
-  },
-  {
    "bioguide": "J000304",
    "name": "Ronny Jackson",
    "party": "majority",
@@ -172,13 +166,6 @@
    "party": "majority",
    "rank": 1,
    "title": "Chairman"
-  },
-  {
-   "bioguide": "G000585",
-   "name": "Jimmy Gomez",
-   "party": "minority",
-   "rank": 1,
-   "title": "Ranking Member"
   },
   {
    "bioguide": "L000585",
@@ -401,12 +388,6 @@
    "bioguide": "P000605",
    "name": "Scott Perry",
    "party": "majority",
-   "rank": 4
-  },
-  {
-   "bioguide": "G000585",
-   "name": "Jimmy Gomez",
-   "party": "minority",
    "rank": 4
   },
   {
@@ -7070,12 +7051,6 @@
    "rank": 17
   },
   {
-   "bioguide": "B000825",
-   "name": "Lauren Boebert",
-   "party": "majority",
-   "rank": 18
-  },
-  {
    "bioguide": "W000831",
    "name": "James R. Walkinshaw",
    "party": "minority",
@@ -7204,12 +7179,6 @@
    "name": "Scott Perry",
    "party": "majority",
    "rank": 5
-  },
-  {
-   "bioguide": "B000825",
-   "name": "Lauren Boebert",
-   "party": "majority",
-   "rank": 6
   }
  ],
  "HSGO06": [
@@ -7426,12 +7395,6 @@
    "name": "Jasmine Crockett",
    "party": "minority",
    "rank": 5
-  },
-  {
-   "bioguide": "B000825",
-   "name": "Lauren Boebert",
-   "party": "majority",
-   "rank": 6
   },
   {
    "bioguide": "S001230",
@@ -7666,12 +7629,6 @@
    "name": "Christian D. Menefee",
    "party": "minority",
    "rank": 5
-  },
-  {
-   "bioguide": "B000825",
-   "name": "Lauren Boebert",
-   "party": "majority",
-   "rank": 6
   },
   {
    "bioguide": "J000311",
@@ -9754,12 +9711,6 @@
    "rank": 9
   },
   {
-   "bioguide": "B000825",
-   "name": "Lauren Boebert",
-   "party": "majority",
-   "rank": 10
-  },
-  {
    "bioguide": "H001103",
    "name": "Pablo José Hernández",
    "party": "minority",
@@ -10230,12 +10181,6 @@
    "rank": 5
   },
   {
-   "bioguide": "B000825",
-   "name": "Lauren Boebert",
-   "party": "majority",
-   "rank": 6
-  },
-  {
    "bioguide": "M001241",
    "name": "Dave Min",
    "party": "minority",
@@ -10341,13 +10286,6 @@
    "party": "minority",
    "rank": 1,
    "title": "Ranking Member"
-  },
-  {
-   "bioguide": "B000825",
-   "name": "Lauren Boebert",
-   "party": "majority",
-   "rank": 2,
-   "title": "Vice Chair"
   },
   {
    "bioguide": "A000381",
@@ -14712,12 +14650,6 @@
    "rank": 16
   },
   {
-   "bioguide": "G000585",
-   "name": "Jimmy Gomez",
-   "party": "minority",
-   "rank": 16
-  },
-  {
    "bioguide": "F000470",
    "name": "Michelle Fischbach",
    "party": "majority",
@@ -15054,12 +14986,6 @@
    "rank": 5
   },
   {
-   "bioguide": "G000585",
-   "name": "Jimmy Gomez",
-   "party": "minority",
-   "rank": 5
-  },
-  {
    "bioguide": "M001224",
    "name": "Nathaniel Moran",
    "party": "majority",
@@ -15263,12 +15189,6 @@
    "bioguide": "E000298",
    "name": "Ron Estes",
    "party": "majority",
-   "rank": 5
-  },
-  {
-   "bioguide": "G000585",
-   "name": "Jimmy Gomez",
-   "party": "minority",
    "rank": 5
   },
   {
