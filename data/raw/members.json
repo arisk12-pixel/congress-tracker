@@ -1,5 +1,12 @@
 [
  {
+  "chamber": "house",
+  "district": "GA07",
+  "name": "Lucy McBath",
+  "slug": "lucia-kay-ms-mcbath",
+  "url": "https://tracefour.com/congress/lucia-kay-ms-mcbath"
+ },
+ {
   "chamber": "senate",
   "district": "AR",
   "name": "John Boozman",
