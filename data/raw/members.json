@@ -1,6 +1,13 @@
 [
  {
   "chamber": "house",
+  "district": "PA03",
+  "name": "Dwight Evans",
+  "slug": "dwight-evans",
+  "url": "https://tracefour.com/congress/dwight-evans"
+ },
+ {
+  "chamber": "house",
   "district": "GA07",
   "name": "Lucy McBath",
   "slug": "lucia-kay-ms-mcbath",
@@ -572,13 +579,6 @@
   "name": "Greg Stanton",
   "slug": "greg-stanton",
   "url": "https://tracefour.com/congress/greg-stanton"
- },
- {
-  "chamber": "house",
-  "district": "PA02",
-  "name": "Dwight Evans",
-  "slug": "dwight-evans",
-  "url": "https://tracefour.com/congress/dwight-evans"
  },
  {
   "chamber": "house",

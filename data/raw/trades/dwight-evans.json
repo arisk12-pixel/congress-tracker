@@ -1,15 +1,36 @@
 {
  "member": {
   "chamber": "house",
-  "district": "PA02",
+  "district": "PA03",
   "firstSeen": "2018-09-26",
-  "lastSeen": "2026-06-25",
-  "lifetimeFilings": 122,
+  "lastSeen": "2026-12-23",
+  "lifetimeFilings": 123,
   "memberName": "Dwight Evans",
   "party": "D",
   "slug": "dwight-evans"
  },
  "trades": [
+  {
+   "amountLabel": "$1,001 - $15,000",
+   "amountMax": 15000,
+   "amountMid": 8001,
+   "amountMin": 1001,
+   "assetDescription": "NVIDIA Corporation",
+   "assetType": "Stock",
+   "chamber": "house",
+   "disclosureDate": "2026-12-23",
+   "district": "PA03",
+   "filingId": "dwight-evans|NVDA|2026-12-11|Sale|$1,001 - $15,000||Stock",
+   "ingestedAt": "2026-12-24T17:01:41.604Z",
+   "memberName": "Dwight Evans",
+   "memberSlug": "dwight-evans",
+   "owner": "Other",
+   "party": "D",
+   "sourceLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038106.pdf",
+   "ticker": "NVDA",
+   "transactionDate": "2026-12-11",
+   "type": "Sale"
+  },
   {
    "amountLabel": "$1,001 - $15,000",
    "amountMax": 15000,
