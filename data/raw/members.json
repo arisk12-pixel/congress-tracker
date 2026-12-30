@@ -1,6 +1,13 @@
 [
  {
   "chamber": "house",
+  "district": "OH02",
+  "name": "David J. Taylor",
+  "slug": "david-taylor",
+  "url": "https://tracefour.com/congress/david-taylor"
+ },
+ {
+  "chamber": "house",
   "district": "PA03",
   "name": "Dwight Evans",
   "slug": "dwight-evans",
@@ -110,13 +117,6 @@
   "name": "Ro Khanna",
   "slug": "ro-khanna",
   "url": "https://tracefour.com/trackers/khanna"
- },
- {
-  "chamber": "house",
-  "district": "OH02",
-  "name": "David J. Taylor",
-  "slug": "david-taylor",
-  "url": "https://tracefour.com/congress/david-taylor"
  },
  {
   "chamber": "house",
