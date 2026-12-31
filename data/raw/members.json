@@ -1,5 +1,12 @@
 [
  {
+  "chamber": "senate",
+  "district": "CT",
+  "name": "Richard Blumenthal",
+  "slug": "richard-blumenthal",
+  "url": "https://tracefour.com/congress/richard-blumenthal"
+ },
+ {
   "chamber": "house",
   "district": "OH02",
   "name": "David J. Taylor",
@@ -411,13 +418,6 @@
   "name": "Cory A. Booker",
   "slug": "cory-booker",
   "url": "https://tracefour.com/congress/cory-booker"
- },
- {
-  "chamber": "senate",
-  "district": "CT",
-  "name": "Richard Blumenthal",
-  "slug": "richard-blumenthal",
-  "url": "https://tracefour.com/congress/richard-blumenthal"
  },
  {
   "chamber": "house",
